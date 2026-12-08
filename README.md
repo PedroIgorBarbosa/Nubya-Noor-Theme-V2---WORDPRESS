@@ -7,8 +7,8 @@ Native WordPress block theme for an editorial publication. Implementation in pro
 - Identity: Paper `#FFFFFF`, Ink `#181615`, Ruby Red `#9B111E`. Fonts pending visual approval.
 - Native templates, parts, patterns, modular CSS/PHP/JS. Core and plugins own durable business behavior.
 - Every authored text file is limited to 300 lines. Do not minify to evade this policy.
-- Native templates and editorial patterns are implemented. Conditional modules remain inactive without verified use cases. The PNG is a placeholder, not an approved theme screenshot.
-- Only `theme/nubya-noor/` will be packaged after all release gates pass. Do not activate the scaffold in production.
+- Native templates and editorial patterns are implemented. Conditional modules remain inactive without verified use cases. The source PNG is a placeholder and is omitted from the staging preview.
+- Release packaging remains blocked. A separately named staging-only preview can be built for review; do not activate on production.
 
 ## Validation
 
@@ -32,6 +32,10 @@ The skills live in the explicitly requested `.agents/skill/` directory (see [ind
 ## Local development (provisional)
 
 Use Node 22, Docker, PHP 8.3, Composer and Python 3.12. Run npm install, composer install, npm run wp:start, then npx wp-env run cli wp theme activate nubya-noor and npm run wp:seed in the isolated fixture. Run python scripts/validate.py before commits and composer test, npx playwright install --with-deps chromium firefox webkit, npm run test:frontend. Do not activate production. Dependency locks, production inventory, final font selection and manual editorial/visual review remain release blockers. Packaging is fail-closed by policy.
+
+## Development preview
+
+Run `python scripts/package-preview.py` or download the artifact from **Build staging preview**. The ZIP uses `nubya-noor-v2-preview/` so it does not overwrite the currently active `nubya-noor` theme. Use only on local/staging. Browser and lab performance suites now run manually at the owner's request; previous failures are not treated as passing evidence. Architecture, PHP, unit and isolated integration workflows remain automatic. Production packaging is still blocked.
 
 ## Directory tree
 
@@ -134,7 +138,7 @@ Nubya-Noor-Theme-V2---WORDPRESS/
 │               └── test_audit.py, test_policy.py
 ├── .github/
 │   └── workflows/
-│       ├── architecture.yml, frontend-tests.yml, integration-tests.yml, package-theme.yml, performance.yml
+│       ├── architecture.yml, frontend-tests.yml, integration-tests.yml, package-theme.yml, performance.yml, preview-theme.yml
 │       └── php-quality.yml, unit-tests.yml
 ├── config/
 │   ├── architecture.json, line-limit.json, performance-budget.json, quality-gates.json, supported-browsers.json
@@ -155,7 +159,7 @@ Nubya-Noor-Theme-V2---WORDPRESS/
 │       └── acceptance-criteria.md, quality-gates.md, test-strategy.md, migration-rollback.md, release-evidence.json
 ├── scripts/
 │   ├── build-theme.py, check-asset-references.py, check-design-tokens.py, check-line-limit.py, check-patterns.py
-│   ├── check-performance-budget.py, check-theme-json.py, check-theme-structure.py, package-theme.py, seed-test-content.php
+│   ├── check-performance-budget.py, check-theme-json.py, check-theme-structure.py, package-theme.py, seed-test-content.php, package-preview.py
 │   └── validate.py
 ├── tests/
 │   ├── bootstrap.php

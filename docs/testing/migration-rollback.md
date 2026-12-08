@@ -17,3 +17,14 @@ If critical regressions occur, reactivate the previous theme, restore configurat
 
 ## Evidence
 Record environment, commit, package checksum, backups/restoration evidence, pre/post comparison, screenshots, reviewer and decision. No live migration or rollback rehearsal has yet been verified.
+
+## Preview without overwriting the current theme
+
+The current active theme uses slug nubya-noor. The development preview ZIP
+must contain only nubya-noor-v2-preview/ and identify itself as a preview.
+Install on a separate local or staging WordPress, never over the existing
+production directory. Template overrides and Global Styles stored for the old
+stylesheet are not automatically migrated. Preserve the existing navigation
+post and explicitly select or create the intended menu in Site Editor.
+Compare the legacy article's inline images, contents anchors, tables and
+affiliate links before approving migration. Do not delete old theme or posts.

@@ -44,8 +44,9 @@ function nubya_noor_related_query( $query, $block ) {
 	if ( ! in_array( 'nn-related-items', $classes, true ) || ! is_singular( 'post' ) ) {
 		return $query;
 	}
-	$post_id = get_queried_object_id();
-	return nubya_noor_related_args( $query, $post_id, wp_get_post_categories( $post_id ) );
+	$post_id    = get_queried_object_id();
+	$categories = array_diff( wp_get_post_categories( $post_id ), array( nubya_noor_generic_category_id() ) );
+	return nubya_noor_related_args( $query, $post_id, array_values( $categories ) );
 }
 add_filter( 'query_loop_block_query_vars', 'nubya_noor_related_query', 10, 2 );
 

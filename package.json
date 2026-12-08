@@ -5,10 +5,11 @@
   "scripts": {
     "wp:start": "wp-env start",
     "wp:stop": "wp-env stop",
-    "wp:seed": "wp-env run cli wp eval-file wp-content/nn-scripts/seed-test-content.php",
+    "wp:seed": "wp-env run cli wp eval-file wp-content/nn-scripts/seed-test-content.php && wp-env run cli wp rewrite flush --hard",
     "test:frontend": "playwright test",
     "test:performance": "playwright test tests/performance",
-    "test:visual": "playwright test tests/visual"
+    "test:visual": "playwright test tests/visual",
+    "theme:preview": "python scripts/package-preview.py"
   },
   "devDependencies": {
     "@wordpress/env": "10.39.0",

@@ -15,4 +15,5 @@
 @media (min-width: 38rem) {
   .nn-product-card-horizontal:has(.nn-product-media img) { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
 }
-.nn-product-card-horizontal .nn-product-media:not(:has(img)) { display: none; }
+body.nn-theme .nn-product-card-horizontal .nn-product-media:not(:has(img)) { display: none; }
+.editor-styles-wrapper .nn-product-media { display: block; }

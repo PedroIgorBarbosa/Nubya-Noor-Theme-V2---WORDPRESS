@@ -10,7 +10,7 @@
 - Preserve existing posts, metadata, URLs and integrations. Do not activate or deploy the theme without authorization.
 - Work in bounded modules. Reuse approved components. Implement tests and verify actual behavior; do not count placeholders or skipped tests as passing.
 - This branch implements the plan incrementally; pending gates block release. Do not register planned patterns or load planned modules until they are implemented and tested.
-- Run `python scripts/validate.py` before committing. All full release gates must pass before packaging or deployment.
+- Run `python scripts/validate.py` before committing. All full release gates must pass before release packaging or deployment; the separate staging-only preview is not a release.
 - Update the directory tree in AGENTS.md and README.md when paths change. Keep both files within 300 lines.
 - Binary media and font files are exempt from line counting; Git .gitkeep files retain otherwise empty directories.
 
@@ -26,6 +26,10 @@ The skills live in the explicitly requested `.agents/skill/` directory (see [ind
 
 
 Work in the planned F00–F08 sequence. Tests and fixture data never imply production approval. Generated lockfile policy requires a decision; do not bypass the 300-line limit.
+
+## Development decision
+
+At the owner's request, continue implementation without repeating the failing browser and lab performance suites automatically. Preserve those tests for manual execution and report missing evidence accurately. The staging preview may be built under a distinct directory slug; no production release or activation.
 
 ## Directory tree
 
@@ -128,7 +132,7 @@ Nubya-Noor-Theme-V2---WORDPRESS/
 │               └── test_audit.py, test_policy.py
 ├── .github/
 │   └── workflows/
-│       ├── architecture.yml, frontend-tests.yml, integration-tests.yml, package-theme.yml, performance.yml
+│       ├── architecture.yml, frontend-tests.yml, integration-tests.yml, package-theme.yml, performance.yml, preview-theme.yml
 │       └── php-quality.yml, unit-tests.yml
 ├── config/
 │   ├── architecture.json, line-limit.json, performance-budget.json, quality-gates.json, supported-browsers.json
@@ -149,7 +153,7 @@ Nubya-Noor-Theme-V2---WORDPRESS/
 │       └── acceptance-criteria.md, quality-gates.md, test-strategy.md, migration-rollback.md, release-evidence.json
 ├── scripts/
 │   ├── build-theme.py, check-asset-references.py, check-design-tokens.py, check-line-limit.py, check-patterns.py
-│   ├── check-performance-budget.py, check-theme-json.py, check-theme-structure.py, package-theme.py, seed-test-content.php
+│   ├── check-performance-budget.py, check-theme-json.py, check-theme-structure.py, package-theme.py, seed-test-content.php, package-preview.py
 │   └── validate.py
 ├── tests/
 │   ├── bootstrap.php

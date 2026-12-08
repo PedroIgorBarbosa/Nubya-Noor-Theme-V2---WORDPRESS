@@ -1,0 +1,22 @@
+name: Build staging preview
+on:
+  push:
+    branches: ['feat/nubya-theme-v2-implementation']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/package-preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nubya-noor-v2-preview
+          path: dist/nubya-noor-v2-preview.zip
+          retention-days: 14
+          if-no-files-found: error
