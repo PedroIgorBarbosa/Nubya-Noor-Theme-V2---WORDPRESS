@@ -7,7 +7,7 @@ Native WordPress block theme for an editorial publication. Implementation in pro
 - Identity: Paper `#FFFFFF`, Ink `#181615`, Ruby Red `#9B111E`. Fonts pending visual approval.
 - Native templates, parts, patterns, modular CSS/PHP/JS. Core and plugins own durable business behavior.
 - Every authored text file is limited to 300 lines. Do not minify to evade this policy.
-- Initial native block templates and baseline checks are present. Other files are reserved for development, not completed features. The PNG is a placeholder, not the final theme screenshot.
+- Native templates and editorial patterns are implemented. Conditional modules remain inactive without verified use cases. The PNG is a placeholder, not an approved theme screenshot.
 - Only `theme/nubya-noor/` will be packaged after all release gates pass. Do not activate the scaffold in production.
 
 ## Validation
@@ -16,7 +16,7 @@ Native WordPress block theme for an editorial publication. Implementation in pro
 python scripts/validate.py
 ```
 
-The architecture workflow checks line limits, required theme paths and approved token values. Other test/CI files are pending; no full WordPress, accessibility, SEO or performance validation is claimed. See `AGENTS.md`, `config/quality-gates.json` and `docs/`.
+The architecture workflow checks line limits, required theme paths and approved token values. WordPress integration, browser, accessibility, SEO and lab performance workflows execute against isolated synthetic fixtures. Consult actual Actions results; implemented tests are not passing evidence until executed. See `AGENTS.md`, `config/quality-gates.json` and `docs/`.
 
 ## Project skills
 
@@ -31,7 +31,7 @@ The skills live in the explicitly requested `.agents/skill/` directory (see [ind
 
 ## Local development (provisional)
 
-Use Node 22, Docker, PHP 8.3, Composer and Python 3.12. Run npm install, composer install, npm run wp:start, then npx wp-env run cli wp theme activate nubya-noor and npm run wp:seed in the isolated fixture. Run python scripts/validate.py before commits and composer test, npm run test:frontend as implemented. Do not activate production. Dependency locks and production inventory remain release blockers.
+Use Node 22, Docker, PHP 8.3, Composer and Python 3.12. Run npm install, composer install, npm run wp:start, then npx wp-env run cli wp theme activate nubya-noor and npm run wp:seed in the isolated fixture. Run python scripts/validate.py before commits and composer test, npx playwright install --with-deps chromium firefox webkit, npm run test:frontend. Do not activate production. Dependency locks, production inventory, final font selection and manual editorial/visual review remain release blockers. Packaging is fail-closed by policy.
 
 ## Directory tree
 
@@ -152,7 +152,7 @@ Nubya-Noor-Theme-V2---WORDPRESS/
 │   ├── performance/
 │   │   └── asset-loading.md, caching-strategy.md, image-optimization.md, resource-budget.md
 │   └── testing/
-│       └── acceptance-criteria.md, quality-gates.md, test-strategy.md
+│       └── acceptance-criteria.md, quality-gates.md, test-strategy.md, migration-rollback.md, release-evidence.json
 ├── scripts/
 │   ├── build-theme.py, check-asset-references.py, check-design-tokens.py, check-line-limit.py, check-patterns.py
 │   ├── check-performance-budget.py, check-theme-json.py, check-theme-structure.py, package-theme.py, seed-test-content.php
@@ -164,7 +164,7 @@ Nubya-Noor-Theme-V2---WORDPRESS/
 │   │   └── semantic-html.spec.ts
 │   ├── architecture/
 │   │   ├── asset-reference-test.py, dependency-boundary-test.py, directory-structure-test.py, file-size-test.py, pattern-registration-test.py
-│   │   └── template-reference-test.py, theme-json-test.py
+│   │   └── template-reference-test.py, theme-json-test.py, release-gate-test.py
 │   ├── e2e/
 │   │   ├── affiliate-links.spec.ts, article.spec.ts, category.spec.ts, comparison-table.spec.ts, homepage.spec.ts
 │   │   └── navigation.spec.ts, newsletter.spec.ts, search.spec.ts, site-editor.spec.ts

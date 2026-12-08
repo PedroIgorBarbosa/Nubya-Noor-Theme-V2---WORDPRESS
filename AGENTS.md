@@ -146,7 +146,7 @@ Nubya-Noor-Theme-V2---WORDPRESS/
 │   ├── performance/
 │   │   └── asset-loading.md, caching-strategy.md, image-optimization.md, resource-budget.md
 │   └── testing/
-│       └── acceptance-criteria.md, quality-gates.md, test-strategy.md
+│       └── acceptance-criteria.md, quality-gates.md, test-strategy.md, migration-rollback.md, release-evidence.json
 ├── scripts/
 │   ├── build-theme.py, check-asset-references.py, check-design-tokens.py, check-line-limit.py, check-patterns.py
 │   ├── check-performance-budget.py, check-theme-json.py, check-theme-structure.py, package-theme.py, seed-test-content.php
@@ -158,7 +158,7 @@ Nubya-Noor-Theme-V2---WORDPRESS/
 │   │   └── semantic-html.spec.ts
 │   ├── architecture/
 │   │   ├── asset-reference-test.py, dependency-boundary-test.py, directory-structure-test.py, file-size-test.py, pattern-registration-test.py
-│   │   └── template-reference-test.py, theme-json-test.py
+│   │   └── template-reference-test.py, theme-json-test.py, release-gate-test.py
 │   ├── e2e/
 │   │   ├── affiliate-links.spec.ts, article.spec.ts, category.spec.ts, comparison-table.spec.ts, homepage.spec.ts
 │   │   └── navigation.spec.ts, newsletter.spec.ts, search.spec.ts, site-editor.spec.ts
