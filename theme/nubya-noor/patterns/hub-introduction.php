@@ -1,7 +1,2 @@
 <?php
-/**
- * Title: hub introduction (planned)
- * Slug: nubya-noor/hub-introduction
- * Inserter: no
- */
-// Reserved for implementation. Do not reference until reviewed and tested.
+/** Reserved pattern: hub-introduction. No registration until implemented. */

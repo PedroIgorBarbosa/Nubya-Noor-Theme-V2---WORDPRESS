@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<ruleset name="Nubya Noor">
+  <description>WordPress coding and security standards.</description>
+  <file>theme/nubya-noor</file>
+  <arg name="extensions" value="php"/>
+  <arg name="parallel" value="4"/>
+  <rule ref="WordPress"/>
+  <rule ref="WordPress-Extra"/>
+  <rule ref="WordPress.WP.I18n">
+    <properties><property name="text_domain" value="nubya-noor"/></properties>
+  </rule>
+</ruleset>

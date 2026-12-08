@@ -1,7 +1,2 @@
 <?php
-/**
- * Title: post card horizontal (planned)
- * Slug: nubya-noor/post-card-horizontal
- * Inserter: no
- */
-// Reserved for implementation. Do not reference until reviewed and tested.
+/** Reserved pattern: post-card-horizontal. No registration until implemented. */

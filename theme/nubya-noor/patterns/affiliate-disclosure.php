@@ -1,7 +1,2 @@
 <?php
-/**
- * Title: affiliate disclosure (planned)
- * Slug: nubya-noor/affiliate-disclosure
- * Inserter: no
- */
-// Reserved for implementation. Do not reference until reviewed and tested.
+/** Reserved pattern: affiliate-disclosure. No registration until implemented. */

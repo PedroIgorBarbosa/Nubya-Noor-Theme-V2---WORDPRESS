@@ -1,0 +1,23 @@
+{
+  "notice": "Synthetic local QA content only",
+  "posts": [
+    {
+      "slug": "nn-fixture-guide",
+      "title": "QA fixture: how to choose a moisturizer",
+      "category": "nn-fixture-beauty",
+      "content": "<!-- wp:paragraph --><p>Local QA fixture. Not an editorial claim.</p><!-- /wp:paragraph --><!-- wp:heading {\"anchor\":\"criteria\"} --><h2 class=\"wp-block-heading\" id=\"criteria\">Selection criteria</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Compare ingredients, format and suitability. This paragraph tests reading layout.</p><!-- /wp:paragraph -->"
+    },
+    {
+      "slug": "nn-fixture-long",
+      "title": "QA fixture: an exceptionally long editorial headline that must wrap naturally at narrow viewport widths without hiding any information",
+      "category": "nn-fixture-beauty",
+      "content": "<!-- wp:paragraph --><p>Long content fixture.</p><!-- /wp:paragraph -->"
+    },
+    {
+      "slug": "nn-fixture-legacy",
+      "title": "QA fixture: legacy HTML content",
+      "category": "nn-fixture-lifestyle",
+      "content": "<p>Legacy HTML fixture.</p><h2>Details</h2><table><caption>Local QA comparison</caption><thead><tr><th scope=\"col\">Attribute</th><th scope=\"col\">Option A</th><th scope=\"col\">Option B</th></tr></thead><tbody><tr><th scope=\"row\">Format</th><td>Sample</td><td>Sample</td></tr></tbody></table>"
+    }
+  ]
+}

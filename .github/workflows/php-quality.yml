@@ -1,12 +1,19 @@
-name: php quality (planned)
+name: PHP quality
 on:
+  push:
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  pending:
+  php:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          echo "::error::Gate not implemented; no release approval."
-          exit 1
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          tools: composer
+      - run: find theme tests scripts -name '*.php' -print0 | xargs -0 -n1 php -l
+      - run: composer install --no-interaction --prefer-dist
+      - run: composer lint

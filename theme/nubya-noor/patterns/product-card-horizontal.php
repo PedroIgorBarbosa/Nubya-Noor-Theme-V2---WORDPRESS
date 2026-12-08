@@ -1,7 +1,2 @@
 <?php
-/**
- * Title: product card horizontal (planned)
- * Slug: nubya-noor/product-card-horizontal
- * Inserter: no
- */
-// Reserved for implementation. Do not reference until reviewed and tested.
+/** Reserved pattern: product-card-horizontal. No registration until implemented. */

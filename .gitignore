@@ -12,3 +12,7 @@ __pycache__/
 .env.*
 !.env.example
 .DS_Store
+.wp-env.override.json
+.phpunit.cache/
+.pytest_cache/
+.lighthouseci/

@@ -1,7 +1,2 @@
 <?php
-/**
- * Title: article conclusion (planned)
- * Slug: nubya-noor/article-conclusion
- * Inserter: no
- */
-// Reserved for implementation. Do not reference until reviewed and tested.
+/** Reserved pattern: article-conclusion. No registration until implemented. */

@@ -6,7 +6,7 @@ on:
 permissions:
   contents: read
 jobs:
-  scaffold-checks:
+  static:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -14,3 +14,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/validate.py
+      - run: |
+          for test in tests/architecture/*-test.py tests/unit/*-test.py; do
+            python "$test" -v || exit 1
+          done

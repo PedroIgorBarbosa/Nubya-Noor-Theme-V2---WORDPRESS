@@ -1,7 +1,2 @@
 <?php
-/**
- * Title: post card compact (planned)
- * Slug: nubya-noor/post-card-compact
- * Inserter: no
- */
-// Reserved for implementation. Do not reference until reviewed and tested.
+/** Reserved pattern: post-card-compact. No registration until implemented. */

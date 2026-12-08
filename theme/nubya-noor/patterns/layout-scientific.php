@@ -1,7 +1,2 @@
 <?php
-/**
- * Title: layout scientific (planned)
- * Slug: nubya-noor/layout-scientific
- * Inserter: no
- */
-// Reserved for implementation. Do not reference until reviewed and tested.
+/** Reserved pattern: layout-scientific. No registration until implemented. */
