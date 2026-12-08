@@ -7,6 +7,7 @@
  *
  * @package NubyaNoor
  */
+
 ?>
 <!-- wp:group {"className":"nn-post-card nn-post-card-compact","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-post-card nn-post-card-compact">

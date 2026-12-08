@@ -1,9 +1,10 @@
 <?php
 /**
- * assets / asset version.
+ * Assets / asset version.
  *
  * @package NubyaNoor
  */
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }

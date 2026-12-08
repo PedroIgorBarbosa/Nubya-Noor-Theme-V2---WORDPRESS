@@ -7,6 +7,7 @@
  *
  * @package NubyaNoor
  */
+
 ?>
 <!-- wp:group {"className":"nn-error nn-stack","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-error nn-stack">

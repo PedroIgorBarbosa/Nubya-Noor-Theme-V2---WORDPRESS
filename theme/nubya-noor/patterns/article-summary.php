@@ -7,6 +7,7 @@
  *
  * @package NubyaNoor
  */
+
 ?>
 <!-- wp:group {"className":"nn-article-summary","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-article-summary">

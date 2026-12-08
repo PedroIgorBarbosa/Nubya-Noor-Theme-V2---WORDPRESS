@@ -1,9 +1,10 @@
 <?php
 /**
- * setup / image sizes.
+ * Setup / image sizes.
  *
  * @package NubyaNoor
  */
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }

@@ -1,9 +1,10 @@
 <?php
 /**
- * assets / enqueue editor.
+ * Assets / enqueue editor.
  *
  * @package NubyaNoor
  */
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
@@ -18,7 +19,7 @@ function nubya_noor_enqueue_editor() {
 			array( 'editor/editor', 'editor/editor-overrides' )
 		)
 	);
-	$paths = array();
+	$paths   = array();
 	foreach ( $modules as $module ) {
 		$relative = 'assets/css/' . $module . '.css';
 		if ( is_file( get_theme_file_path( $relative ) ) ) {

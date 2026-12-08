@@ -7,6 +7,7 @@
  *
  * @package NubyaNoor
  */
+
 ?>
 <!-- wp:group {"className":"nn-product-shortlist","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-product-shortlist">

@@ -7,6 +7,7 @@
  *
  * @package NubyaNoor
  */
+
 ?>
 <!-- wp:group {"className":"nn-specifications","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-specifications">

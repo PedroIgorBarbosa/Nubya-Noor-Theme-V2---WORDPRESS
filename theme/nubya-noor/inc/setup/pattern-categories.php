@@ -1,9 +1,10 @@
 <?php
 /**
- * setup / pattern categories.
+ * Setup / pattern categories.
  *
  * @package NubyaNoor
  */
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }

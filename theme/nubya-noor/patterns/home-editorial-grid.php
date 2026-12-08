@@ -7,6 +7,7 @@
  *
  * @package NubyaNoor
  */
+
 ?>
 <!-- wp:query {"queryId":11,"query":{"perPage":7,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"ignore","inherit":false},"className":"nn-editorial-grid"} -->
 <div class="wp-block-query nn-editorial-grid">
@@ -25,6 +26,11 @@
 </div>
 <!-- /wp:group -->
 <!-- /wp:post-template -->
+<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+<!-- wp:query-pagination-previous {"label":"Previous"} /-->
+<!-- wp:query-pagination-numbers /-->
+<!-- wp:query-pagination-next {"label":"Next"} /-->
+<!-- /wp:query-pagination -->
 <!-- wp:query-no-results -->
 <!-- wp:group {"className":"nn-empty","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-empty">

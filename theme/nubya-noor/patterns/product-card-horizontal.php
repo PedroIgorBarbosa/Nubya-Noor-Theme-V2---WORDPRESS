@@ -7,11 +7,13 @@
  *
  * @package NubyaNoor
  */
+
 ?>
 <!-- wp:group {"className":"nn-product-card nn-product-card-horizontal","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-product-card nn-product-card-horizontal">
 <!-- wp:group {"className":"nn-product-media","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-product-media">
+<!-- wp:image /-->
 <!-- wp:paragraph -->
 <p></p>
 <!-- /wp:paragraph -->

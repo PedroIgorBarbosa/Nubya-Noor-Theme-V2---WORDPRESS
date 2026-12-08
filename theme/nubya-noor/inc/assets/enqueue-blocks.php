@@ -1,17 +1,29 @@
 <?php
 /**
- * assets / enqueue blocks.
+ * Assets / enqueue blocks.
  *
  * @package NubyaNoor
  */
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 /** Core block styles load on demand and in the editor. */
 function nubya_noor_enqueue_blocks() {
 	$blocks = array(
-		'navigation', 'query', 'post-template', 'post-title', 'post-featured-image',
-		'image', 'gallery', 'table', 'quote', 'details', 'button', 'search', 'embed',
+		'navigation',
+		'query',
+		'post-template',
+		'post-title',
+		'post-featured-image',
+		'image',
+		'gallery',
+		'table',
+		'quote',
+		'details',
+		'button',
+		'search',
+		'embed',
 	);
 	foreach ( $blocks as $block ) {
 		$relative = 'assets/css/blocks/core-' . $block . '.css';

@@ -1,3 +1,3 @@
 # Publishing guide
 
-Preserve English editorial content, validated sources, unique value, accurate metadata and links. Preview posts in the editor and on mobile. No mass publishing without editorial checks.
+Choose the article type and native template. Insert useful patterns only, complete fields, add actual media, accessible alt/captions and links. Verify disclosure and sponsored links; do not publish empty outlines. Review mobile and desktop editor, headings, sources, metadata and tables. The homepage uses a single recent-post query with real pagination and categories. Alternative standalone featured/latest patterns are not meant to be combined with the default home loop. A static front page's previous content is preserved in the database but not automatically inserted into the new editorial homepage; review before migration.

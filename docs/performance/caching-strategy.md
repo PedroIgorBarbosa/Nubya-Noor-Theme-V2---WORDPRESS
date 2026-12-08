@@ -1,3 +1,3 @@
-# Caching strategy
+# Caching
 
-Page and browser caching, compression and CDN as appropriate. Configure hosting and plugin caches outside the theme. Never cache private responses improperly; measure before adding object-cache services.
+No production changes are included. Inventory host page cache, CDN, compression and OPcache; verify anonymous HIT/MISS and invalidation on publish, authenticated/private exclusions, and cache behavior across consent variants. Redis only after measured object-cache need. Capture warm and cold tests with provider details and rollback.

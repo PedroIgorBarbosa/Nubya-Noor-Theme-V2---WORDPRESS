@@ -1,9 +1,10 @@
 <?php
 /**
- * setup / translations.
+ * Setup / translations.
  *
  * @package NubyaNoor
  */
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }

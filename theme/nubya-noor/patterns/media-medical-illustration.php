@@ -7,9 +7,11 @@
  *
  * @package NubyaNoor
  */
+
 ?>
 <!-- wp:group {"className":"nn-illustration","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-illustration">
+<!-- wp:image /-->
 <!-- wp:paragraph -->
 <p>Illustration caption</p>
 <!-- /wp:paragraph -->

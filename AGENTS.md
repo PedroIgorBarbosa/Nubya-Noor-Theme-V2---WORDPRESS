@@ -182,8 +182,8 @@ Nubya-Noor-Theme-V2---WORDPRESS/
 │   │   ├── canonical.spec.ts, crawlability.spec.ts, indexability.spec.ts, metadata.spec.ts, pagination.spec.ts
 │   │   └── structured-data.spec.ts
 │   ├── unit/
-│   │   ├── asset-loading-test.php, asset-version-test.php, design-tokens-test.py, editorial-query-test.php, image-attributes-test.php
-│   │   └── theme-bootstrap-test.php
+│   │   ├── AssetLoadingTest.php, AssetVersionTest.php, design-tokens-test.py, EditorialQueryTest.php, ImageAttributesTest.php
+│   │   └── ThemeBootstrapTest.php
 │   └── visual/
 │       ├── article.spec.ts, components.spec.ts, homepage.spec.ts
 │       └── screenshots/

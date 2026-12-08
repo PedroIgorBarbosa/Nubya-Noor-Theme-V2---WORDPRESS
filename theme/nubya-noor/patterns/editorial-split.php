@@ -7,6 +7,7 @@
  *
  * @package NubyaNoor
  */
+
 ?>
 <!-- wp:group {"className":"nn-split","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-split">

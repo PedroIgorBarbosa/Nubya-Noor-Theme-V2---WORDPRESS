@@ -1,19 +1,30 @@
 <?php
 /**
- * assets / enqueue global.
+ * Assets / enqueue global.
  *
  * @package NubyaNoor
  */
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 /** Shared front-end assets in dependency order. */
 function nubya_noor_global_modules() {
 	return array(
-		'foundation/reset', 'foundation/semantic-tokens', 'foundation/typography',
-		'foundation/accessibility', 'foundation/motion', 'layout/container',
-		'layout/stack', 'global/header', 'global/masthead', 'global/navigation',
-		'global/footer', 'global/search', 'components/buttons', 'components/links',
+		'foundation/reset',
+		'foundation/semantic-tokens',
+		'foundation/typography',
+		'foundation/accessibility',
+		'foundation/motion',
+		'layout/container',
+		'layout/stack',
+		'global/header',
+		'global/masthead',
+		'global/navigation',
+		'global/footer',
+		'global/search',
+		'components/buttons',
+		'components/links',
 		'components/forms',
 	);
 }
