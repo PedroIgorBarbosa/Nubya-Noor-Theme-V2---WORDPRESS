@@ -14,10 +14,10 @@
 <!-- wp:post-template -->
 <!-- wp:group {"className":"nn-post-card","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-post-card">
-<!-- wp:post-featured-image {"sizeSlug":"large","isLink":false} /-->
+<!-- wp:post-featured-image {"sizeSlug":"large","isLink":false,"className":"nn-card-image"} /-->
 <!-- wp:group {"className":"nn-post-card-copy","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-post-card-copy">
-<!-- wp:post-terms {"term":"category","className":"nn-meta"} /-->
+<!-- wp:post-terms {"term":"category","className":"nn-meta nn-editorial-taxonomy"} /-->
 <!-- wp:post-title {"level":2,"isLink":true} /-->
 <!-- wp:post-excerpt {"excerptLength":22,"moreText":"","showMoreOnNewLine":false} /-->
 <!-- wp:post-date {"format":"M j, Y","className":"nn-meta"} /-->

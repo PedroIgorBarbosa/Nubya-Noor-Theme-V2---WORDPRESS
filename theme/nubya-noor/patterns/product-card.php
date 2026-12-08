@@ -21,5 +21,12 @@
 <!-- wp:paragraph -->
 <p></p>
 <!-- /wp:paragraph -->
+<!-- wp:buttons {"className":"nn-product-action"} -->
+<div class="wp-block-buttons nn-product-action">
+<!-- wp:button {"className":"is-style-nn-affiliate"} -->
+<div class="wp-block-button is-style-nn-affiliate"><a class="wp-block-button__link wp-element-button">View product</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
 </div>
 <!-- /wp:group -->

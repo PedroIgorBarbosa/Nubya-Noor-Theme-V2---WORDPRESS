@@ -1,5 +1,43 @@
-.nn-comparison-table, .nn-spec-table { max-inline-size: 100%; overflow-x: auto; margin-inline: 0; }
-.nn-comparison-table table { min-inline-size: 34rem; font-family: var(--nn-interface); font-size: 1rem; }
-.nn-comparison-table img { max-inline-size: 6rem; block-size: auto; object-fit: contain; }
-.nn-comparison-table :is(th,td) { padding: .75rem; vertical-align: middle; }
-.nn-comparison-table th { border-block-end: 2px solid var(--nn-ink); }
+.nn-comparison-table, .nn-spec-table,
+.nn-prose .nn-skincare101 .table-scroll {
+  max-inline-size: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  margin-inline: 0;
+}
+.nn-comparison-table table,
+.nn-prose .nn-skincare101 .table-scroll table {
+  inline-size: 100%;
+  min-inline-size: 34rem;
+  border-collapse: collapse;
+  font-family: var(--nn-interface);
+  font-size: var(--wp--preset--font-size--small);
+  line-height: 1.55;
+}
+.nn-comparison-table :is(th,td),
+.nn-prose .nn-skincare101 .table-scroll :is(th,td) {
+  padding: .9rem .75rem;
+  vertical-align: middle;
+  text-align: start;
+  border: 0;
+  border-block-end: 1px solid var(--nn-border);
+  background: transparent;
+}
+.nn-comparison-table thead th,
+.nn-prose .nn-skincare101 .table-scroll thead th {
+  border-block-end: 2px solid var(--nn-ink);
+  font-weight: 700;
+}
+.nn-comparison-table td:first-child { inline-size: 43%; font-weight: 600; }
+.nn-comparison-table td:first-child img {
+  float: inline-start;
+  inline-size: 4.5rem;
+  max-block-size: 5.5rem;
+  object-fit: contain;
+  margin: 0 .9rem .35rem 0;
+}
+.nn-comparison-table td:last-child { font-variant-numeric: tabular-nums; background: transparent; }
+.nn-comparison-table caption,
+.nn-prose .nn-skincare101 .table-scroll caption { text-align: start; font-weight: 700; padding-block-end: .65rem; }
+.nn-comparison-table:focus-visible,
+.nn-prose .nn-skincare101 .table-scroll:focus-visible { outline: 2px solid var(--nn-ruby); outline-offset: 3px; }

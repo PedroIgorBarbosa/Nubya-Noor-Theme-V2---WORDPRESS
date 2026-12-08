@@ -14,15 +14,6 @@
 <!-- wp:heading -->
 <h2 class="wp-block-heading">Our picks</h2>
 <!-- /wp:heading -->
-<!-- wp:group {"className":"nn-product-card","layout":{"type":"default"}} -->
-<div class="wp-block-group nn-product-card">
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Product name</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p></p>
-<!-- /wp:paragraph -->
-</div>
-<!-- /wp:group -->
+<!-- wp:pattern {"slug":"nubya-noor/product-card-horizontal"} /-->
 </div>
 <!-- /wp:group -->

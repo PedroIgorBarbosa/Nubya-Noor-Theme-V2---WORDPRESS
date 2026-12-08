@@ -11,7 +11,7 @@
 ?>
 <!-- wp:group {"className":"nn-post-card","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-post-card">
-<!-- wp:post-featured-image {"sizeSlug":"nn-editorial","isLink":false} /-->
+<!-- wp:post-featured-image {"sizeSlug":"nn-editorial","isLink":false,"className":"nn-card-image"} /-->
 <!-- wp:group {"className":"nn-post-card-copy","layout":{"type":"default"}} -->
 <div class="wp-block-group nn-post-card-copy">
 <!-- wp:post-title {"level":2,"isLink":true} /-->

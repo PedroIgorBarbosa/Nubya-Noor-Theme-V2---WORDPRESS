@@ -22,7 +22,14 @@ function nubya_noor_affiliate_button( $content, $block ) {
 		return $content;
 	}
 	$processor = new WP_HTML_Tag_Processor( $content );
-	if ( $processor->next_tag( 'A' ) && $processor->get_attribute( 'href' ) ) {
+	if ( ! $processor->next_tag( 'A' ) ) {
+		return '';
+	}
+	$href = trim( (string) $processor->get_attribute( 'href' ) );
+	if ( ! preg_match( '#^https?://#i', $href ) || ! wp_parse_url( $href, PHP_URL_HOST ) ) {
+		return '';
+	}
+	if ( $href ) {
 		$tokens   = preg_split( '/\s+/', trim( (string) $processor->get_attribute( 'rel' ) ), -1, PREG_SPLIT_NO_EMPTY );
 		$tokens[] = 'sponsored';
 		if ( '_blank' === $processor->get_attribute( 'target' ) ) {
@@ -60,3 +67,19 @@ function nubya_noor_accessible_table( $content, $block ) {
 	return $processor->get_updated_html();
 }
 add_filter( 'render_block_core/table', 'nubya_noor_accessible_table', 10, 2 );
+
+/**
+ * Do not render empty product action groups from incomplete editor patterns.
+ *
+ * @param string $content Rendered Buttons block.
+ * @param array  $block Parsed block.
+ * @return string
+ */
+function nubya_noor_product_actions( $content, $block ) {
+	$classes = explode( ' ', $block['attrs']['className'] ?? '' );
+	if ( in_array( 'nn-product-action', $classes, true ) && false === strpos( $content, '<a ' ) ) {
+		return '';
+	}
+	return $content;
+}
+add_filter( 'render_block_core/buttons', 'nubya_noor_product_actions', 10, 2 );

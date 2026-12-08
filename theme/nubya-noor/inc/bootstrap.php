@@ -22,6 +22,7 @@ $nubya_noor_modules = array(
 	'assets/enqueue-editor.php',
 	'editor/block-styles.php',
 	'rendering/editorial-queries.php',
+	'rendering/featured-articles.php',
 	'rendering/image-attributes.php',
 	'integrations/affiliate-presentation.php',
 );

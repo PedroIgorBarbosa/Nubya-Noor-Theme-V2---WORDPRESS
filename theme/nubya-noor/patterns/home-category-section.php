@@ -14,6 +14,6 @@
 <!-- wp:heading -->
 <h2 class="wp-block-heading">Explore topics</h2>
 <!-- /wp:heading -->
-<!-- wp:categories {"showHierarchy":true,"showPostCounts":false,"className":"nn-category-list"} /-->
+<!-- wp:categories {"showHierarchy":false,"showPostCounts":false,"className":"nn-category-list"} /-->
 </div>
 <!-- /wp:group -->

@@ -1,5 +1,16 @@
-.nn-masthead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .75rem 1rem; }
-.nn-masthead .wp-block-site-title { margin: 0; }
+.nn-masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 2rem;
+  padding-block: .85rem 1.1rem;
+}
+.nn-masthead .wp-block-site-title { margin: 0; letter-spacing: -.045em; }
 .nn-masthead .wp-block-site-title a { color: var(--nn-ink); text-decoration: none; }
 .nn-masthead .wp-block-site-title a:hover { color: var(--nn-ruby); }
 .nn-masthead .wp-block-search { margin: 0; max-inline-size: 100%; }
+@media (max-width: 35rem) {
+  .nn-masthead { align-items: start; }
+  .nn-masthead .wp-block-site-title { font-size: clamp(2rem, 8vw, 3rem); }
+}
