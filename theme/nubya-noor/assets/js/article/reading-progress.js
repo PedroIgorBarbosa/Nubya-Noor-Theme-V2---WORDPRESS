@@ -1,1 +1,1 @@
-/* reading progress: planned. No implementation or test coverage yet. */
+/* Not loaded. Contextual decision: not necessary for reading. */

@@ -242,30 +242,24 @@
     }
   },
   "templateParts": [
-    {
-      "name": "header",
-      "title": "Header",
-      "area": "header"
-    },
-    {
-      "name": "masthead",
-      "title": "Masthead",
-      "area": "uncategorized"
-    },
-    {
-      "name": "navigation",
-      "title": "Navigation",
-      "area": "uncategorized"
-    },
-    {
-      "name": "footer",
-      "title": "Footer",
-      "area": "footer"
-    },
-    {
-      "name": "footer-navigation",
-      "title": "Footer navigation",
-      "area": "uncategorized"
-    }
+    {"name": "header", "title": "Header", "area": "header"},
+    {"name": "masthead", "title": "Masthead", "area": "uncategorized"},
+    {"name": "navigation", "title": "Navigation", "area": "uncategorized"},
+    {"name": "footer", "title": "Footer", "area": "footer"},
+    {"name": "footer-navigation", "title": "Footer navigation", "area": "uncategorized"},
+    {"name": "article-header", "title": "Article header", "area": "uncategorized"},
+    {"name": "article-meta", "title": "Article meta", "area": "uncategorized"},
+    {"name": "article-author", "title": "Article author", "area": "uncategorized"},
+    {"name": "article-footer", "title": "Article footer", "area": "uncategorized"},
+    {"name": "article-navigation", "title": "Article navigation", "area": "uncategorized"},
+    {"name": "archive-header", "title": "Archive header", "area": "uncategorized"},
+    {"name": "comments", "title": "Comments", "area": "uncategorized"}
+  ],
+  "customTemplates": [
+    {"name": "article-buying-guide", "title": "Buying guide", "postTypes": ["post"]},
+    {"name": "article-review", "title": "Product review", "postTypes": ["post"]},
+    {"name": "article-comparison", "title": "Comparison article", "postTypes": ["post"]},
+    {"name": "article-tutorial", "title": "Tutorial", "postTypes": ["post"]},
+    {"name": "topic-hub", "title": "Topic hub", "postTypes": ["page"]}
   ]
 }

@@ -1,1 +1,5 @@
-/* comparison table: planned. No implementation or test coverage yet. */
+.nn-comparison-table, .nn-spec-table { max-inline-size: 100%; overflow-x: auto; margin-inline: 0; }
+.nn-comparison-table table { min-inline-size: 34rem; font-family: var(--nn-interface); font-size: 1rem; }
+.nn-comparison-table img { max-inline-size: 6rem; block-size: auto; object-fit: contain; }
+.nn-comparison-table :is(th,td) { padding: .75rem; vertical-align: middle; }
+.nn-comparison-table th { border-block-end: 2px solid var(--nn-ink); }

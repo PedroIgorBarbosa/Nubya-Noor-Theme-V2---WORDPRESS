@@ -1,1 +1,1 @@
-/* dom: planned. No implementation or test coverage yet. */
+/* Not loaded. Contextual decision: no custom consumers. */

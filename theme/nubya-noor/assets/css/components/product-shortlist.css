@@ -1,1 +1,2 @@
-/* product shortlist: planned. No implementation or test coverage yet. */
+.nn-product-shortlist { padding-block-start: .75rem; border-block-start: 2px solid var(--nn-ink); }
+.nn-product-shortlist .nn-product-card { padding-block: .85rem; }

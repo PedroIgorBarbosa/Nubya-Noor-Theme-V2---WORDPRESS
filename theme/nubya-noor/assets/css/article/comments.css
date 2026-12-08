@@ -1,1 +1,3 @@
-/* comments: planned. No implementation or test coverage yet. */
+.nn-comments { border-block-start: 1px solid var(--nn-border); margin-block-start: 2rem; padding-block-start: 1rem; }
+.nn-comment { padding-block: .75rem; border-block-end: 1px solid var(--nn-border); }
+.nn-comments :where(input,textarea) { max-inline-size: 100%; }

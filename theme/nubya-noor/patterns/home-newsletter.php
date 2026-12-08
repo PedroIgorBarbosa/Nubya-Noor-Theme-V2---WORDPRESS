@@ -1,2 +1,6 @@
 <?php
-/** Reserved pattern: home-newsletter. No registration until implemented. */
+/**
+ * Reserved: Newsletter provider is not verified; never display a fake form.
+ *
+ * @package NubyaNoor
+ */

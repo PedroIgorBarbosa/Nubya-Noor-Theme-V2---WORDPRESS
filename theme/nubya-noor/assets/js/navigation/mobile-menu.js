@@ -1,1 +1,1 @@
-/* mobile menu: planned. No implementation or test coverage yet. */
+/* Not loaded. Contextual decision: native navigation overlay. */

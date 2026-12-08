@@ -1,5 +1,6 @@
 <?php
 /**
- * featured articles.
- * Status: planned. Implement and validate before enabling this module.
+ * Reserved: Native Query Loop and its first result implement the home feature; no second query.
+ *
+ * @package NubyaNoor
  */

@@ -1,1 +1,1 @@
-/* comparison table: planned. No implementation or test coverage yet. */
+/* Not loaded. Contextual decision: semantic tables and local CSS scrolling suffice. */

@@ -1,1 +1,8 @@
-/* home: planned. No implementation or test coverage yet. */
+.nn-home { padding-block: clamp(1.25rem,3vw,2.5rem) clamp(2rem,5vw,4rem); }
+.nn-home > h1 { font-size: var(--wp--preset--font-size--section); margin-block: 0 1.25rem; }
+.nn-home .nn-editorial-grid .nn-post-card .wp-block-post-terms { margin-block: .65rem .2rem; }
+.nn-home .nn-editorial-grid > .wp-block-post-template > li:first-child img { aspect-ratio: 16/10; }
+.nn-home .nn-editorial-grid > .wp-block-post-template > li:only-child { grid-column: 1/-1; grid-row: auto; }
+.nn-home-categories { margin-block-start: 3rem; padding-block-start: 1.25rem; border-block-start: 2px solid var(--nn-ink); }
+.nn-category-list { display: flex; flex-wrap: wrap; gap: .75rem 2rem; list-style: none; padding: 0; }
+.nn-category-list a { color: var(--nn-ink); }

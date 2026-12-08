@@ -1,1 +1,2 @@
-/* quotations: planned. No implementation or test coverage yet. */
+.nn-prose blockquote { margin-inline: 0; padding-inline-start: 1.25rem; border-inline-start: 3px solid var(--nn-ruby); }
+.nn-prose blockquote p:last-child { margin-bottom: 0; }

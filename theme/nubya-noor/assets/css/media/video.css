@@ -1,1 +1,2 @@
-/* video: planned. No implementation or test coverage yet. */
+.nn-prose :where(video,.wp-block-video) { max-inline-size: 100%; }
+.nn-prose video { background: var(--nn-ink); }

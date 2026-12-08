@@ -1,10 +1,12 @@
 <!-- wp:template-part {"slug":"header","tagName":"header"} /-->
 
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
-<main class="wp-block-group">
-<!-- wp:post-title {"level":1} /-->
-<!-- wp:post-featured-image /-->
-<!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+<!-- wp:group {"tagName":"main","className":"nn-content nn-article","layout":{"type":"default"}} -->
+<main class="wp-block-group nn-content nn-article">
+<!-- wp:template-part {"slug":"article-header","tagName":"header"} /-->
+<!-- wp:post-content {"className":"nn-prose","layout":{"type":"default"}} /-->
+<!-- wp:pattern {"slug":"nubya-noor/article-related-posts"} /-->
+<!-- wp:template-part {"slug":"article-footer","tagName":"footer"} /-->
+<!-- wp:template-part {"slug":"comments","tagName":"div"} /-->
 </main>
 <!-- /wp:group -->
 

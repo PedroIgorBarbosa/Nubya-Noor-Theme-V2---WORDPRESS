@@ -1,1 +1,2 @@
-/* error 404: planned. No implementation or test coverage yet. */
+.nn-error-page { padding-block: clamp(2rem,8vw,6rem); }
+.nn-error .wp-block-search { max-inline-size: 32rem; }

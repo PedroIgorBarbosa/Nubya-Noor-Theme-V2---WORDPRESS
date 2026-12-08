@@ -1,5 +1,6 @@
 <?php
 /**
- * affiliate presentation.
- * Status: planned. Implement and validate before enabling this module.
+ * Reserved: Commercial patterns are editable; provider compatibility unverified.
+ *
+ * @package NubyaNoor
  */

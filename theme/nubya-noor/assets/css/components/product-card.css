@@ -1,1 +1,6 @@
-/* product card: planned. No implementation or test coverage yet. */
+.nn-product-card { border-block-start: 1px solid var(--nn-border); padding-block: 1.25rem; font-family: var(--nn-interface); }
+.nn-product-card > :first-child { margin-block-start: 0; }
+.nn-product-card img { object-fit: contain; max-block-size: 14rem; }
+.nn-product-card-horizontal { display: grid; gap: 1.25rem; }
+@media(min-width: 38rem) { .nn-product-card-horizontal { grid-template-columns: minmax(0,1fr) minmax(0,2fr); } }
+.nn-product-card-horizontal > * { min-width: 0; }

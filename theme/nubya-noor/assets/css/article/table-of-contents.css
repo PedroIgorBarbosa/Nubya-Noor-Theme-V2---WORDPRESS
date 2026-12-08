@@ -1,1 +1,4 @@
-/* table of contents: planned. No implementation or test coverage yet. */
+.nn-toc { background: var(--nn-subtle); padding: var(--wp--preset--spacing--50); }
+.nn-toc > :first-child { margin-block-start: 0; }
+.nn-toc :where(ul,ol) { margin-block-end: 0; }
+.nn-toc a { text-decoration: underline; }

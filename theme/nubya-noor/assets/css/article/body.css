@@ -1,1 +1,4 @@
-/* body: planned. No implementation or test coverage yet. */
+.nn-article { padding-block-end: clamp(2rem,5vw,4rem); }
+.nn-prose { font-family: var(--nn-editorial); font-size: var(--wp--preset--font-size--reading); line-height: 1.7; }
+.nn-prose > * { min-inline-size: 0; }
+.nn-prose > table { display: block; overflow-x: auto; max-inline-size: 100%; }

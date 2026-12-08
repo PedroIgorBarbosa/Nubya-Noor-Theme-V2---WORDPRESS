@@ -1,1 +1,2 @@
-/* images: planned. No implementation or test coverage yet. */
+.nn-prose img { max-inline-size: 100%; block-size: auto; }
+.nn-prose :where(.wp-block-image,figure) { max-inline-size: 100%; }

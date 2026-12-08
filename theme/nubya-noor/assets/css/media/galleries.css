@@ -1,1 +1,2 @@
-/* galleries: planned. No implementation or test coverage yet. */
+.nn-prose .wp-block-gallery { max-inline-size: 100%; }
+.nn-prose .wp-block-gallery figure { margin-block: 0; }

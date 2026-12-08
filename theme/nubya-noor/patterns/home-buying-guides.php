@@ -1,2 +1,6 @@
 <?php
-/** Reserved pattern: home-buying-guides. No registration until implemented. */
+/**
+ * Reserved: Buying-guide taxonomy is not verified.
+ *
+ * @package NubyaNoor
+ */

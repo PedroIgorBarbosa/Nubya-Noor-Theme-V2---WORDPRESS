@@ -1,2 +1,6 @@
 <?php
-/** Reserved pattern: media-image-gallery. No registration until implemented. */
+/**
+ * Reserved: Use the native Gallery block; do not duplicate its inserter.
+ *
+ * @package NubyaNoor
+ */

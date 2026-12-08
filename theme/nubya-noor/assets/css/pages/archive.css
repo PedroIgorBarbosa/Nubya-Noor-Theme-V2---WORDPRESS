@@ -1,1 +1,3 @@
-/* archive: planned. No implementation or test coverage yet. */
+.nn-archive { padding-block: clamp(1.5rem,4vw,3rem); }
+.nn-archive-header { border-block-end: 1px solid var(--nn-border); padding-block-end: 1rem; margin-block-end: 1.5rem; }
+.nn-archive-header > * { margin-block-start: 0; }

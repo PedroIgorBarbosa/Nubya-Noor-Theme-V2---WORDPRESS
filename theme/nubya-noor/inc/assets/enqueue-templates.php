@@ -1,36 +1,87 @@
 <?php
 /**
- * assets / enqueue templates.
+ * Assets / enqueue templates.
  *
  * @package NubyaNoor
  */
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
+
 /**
- * Return the currently implemented route-dependent style modules.
+ * Select route-specific style modules.
  *
  * @param string $route Route group.
- * @return string[]
+ * @return array
  */
 function nubya_noor_template_modules( $route ) {
-	$listing = array( 'layout/grid', 'components/post-card', 'components/post-card-horizontal', 'components/pagination', 'components/empty-state' );
 	switch ( $route ) {
 		case 'front':
-			return array_merge( $listing, array( 'layout/editorial-grid', 'layout/split' ) );
+			return array(
+				'layout/grid',
+				'components/post-card',
+				'components/post-card-horizontal',
+				'components/pagination',
+				'components/empty-state',
+				'layout/editorial-grid',
+				'layout/split',
+				'pages/home',
+			);
 		case 'listing':
-			return $listing;
+			return array(
+				'layout/grid',
+				'components/post-card',
+				'components/post-card-horizontal',
+				'components/pagination',
+				'components/empty-state',
+				'pages/archive',
+				'pages/category',
+				'pages/author',
+				'pages/search',
+			);
 		case 'article':
 		case 'page':
-			return array( 'layout/manuscript', 'layout/split' );
+			return array(
+				'layout/manuscript',
+				'layout/split',
+				'components/post-card',
+				'article/header',
+				'article/body',
+				'article/metadata',
+				'article/author',
+				'article/headings',
+				'article/lists',
+				'article/quotations',
+				'article/references',
+				'article/table-of-contents',
+				'article/related-posts',
+				'article/comments',
+				'components/product-card',
+				'components/product-shortlist',
+				'components/comparison-table',
+				'components/specifications',
+				'components/pros-cons',
+				'components/disclosure',
+				'media/images',
+				'media/figures',
+				'media/galleries',
+				'media/illustrations',
+				'media/video',
+				'pages/buying-guide',
+				'pages/review',
+				'pages/comparison',
+				'pages/tutorial',
+				'pages/topic-hub',
+			);
 		case 'error':
-			return array( 'components/empty-state' );
+			return array( 'components/empty-state', 'pages/error-404' );
 		default:
 			return array();
 	}
 }
 
-/** Load modules only for the actual request. */
+/** Load the current route's styles. */
 function nubya_noor_enqueue_templates() {
 	$route = 'listing';
 	if ( is_front_page() ) {
