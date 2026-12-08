@@ -18,6 +18,12 @@
       "title": "QA fixture: legacy HTML content",
       "category": "nn-fixture-lifestyle",
       "content": "<p>Legacy HTML fixture.</p><h2>Details</h2><table><caption>Local QA comparison</caption><thead><tr><th scope=\"col\">Attribute</th><th scope=\"col\">Option A</th><th scope=\"col\">Option B</th></tr></thead><tbody><tr><th scope=\"row\">Format</th><td>Sample</td><td>Sample</td></tr></tbody></table>"
+    },
+    {
+      "slug": "nn-fixture-comparison",
+      "title": "QA fixture: product comparison",
+      "category": "nn-fixture-beauty",
+      "content": "<!-- wp:paragraph --><p>Synthetic commercial test content.</p><!-- /wp:paragraph -->\n<!-- wp:buttons --><div class=\"wp-block-buttons\"><!-- wp:button {\"className\":\"is-style-nn-affiliate\"} --><div class=\"wp-block-button is-style-nn-affiliate\"><a class=\"wp-block-button__link wp-element-button\" href=\"https://example.test/qa-a\" target=\"_blank\" rel=\"nofollow\">Compare option A</a></div><!-- /wp:button --></div><!-- /wp:buttons -->\n<!-- wp:table {\"className\":\"nn-comparison-table\"} --><figure class=\"wp-block-table nn-comparison-table\"><table><thead><tr><th>Attribute</th><th>Option A</th><th>Option B</th></tr></thead><tbody><tr><td>Format</td><td>Sample A</td><td>Sample B</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Local QA comparison</figcaption></figure><!-- /wp:table -->"
     }
   ]
 }

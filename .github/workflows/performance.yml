@@ -1,12 +1,32 @@
-name: performance (planned)
+name: Performance
 on:
+  push:
+    branches: ['main', 'feat/**']
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  pending:
+  verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
-      - run: |
-          echo "::error::Gate not implemented; no release approval."
-          exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run wp:start
+      - run: npx wp-env run cli wp theme activate nubya-noor
+      - run: npm run wp:seed
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test tests/performance --project chromium
+      - run: npx lhci autorun --config=tests/performance/lighthouse.config.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: qa-evidence
+          path: test-results/
+          if-no-files-found: warn
+      - if: always()
+        run: npm run wp:stop

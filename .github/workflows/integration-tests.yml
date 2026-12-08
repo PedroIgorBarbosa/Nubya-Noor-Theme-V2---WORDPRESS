@@ -1,12 +1,28 @@
-name: integration tests (planned)
+name: Integration tests
 on:
+  push:
+    branches: ['main', 'feat/**']
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  pending:
+  verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
-      - run: |
-          echo "::error::Gate not implemented; no release approval."
-          exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run wp:start
+      - run: npx wp-env run cli wp theme activate nubya-noor
+      - run: npm run wp:seed
+      - name: WordPress core integration assertions
+        run: |
+          for file in tests/integration/*-test.php; do
+            npx wp-env run cli wp eval-file "wp-content/nn-tests/integration/$(basename "$file")" || exit 1
+          done
+      - if: always()
+        run: npm run wp:stop
