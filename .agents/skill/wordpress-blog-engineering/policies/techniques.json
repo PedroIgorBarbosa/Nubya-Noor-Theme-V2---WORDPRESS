@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "parts": [
+    "techniques/arch.json",
+    "techniques/perf.json",
+    "techniques/cache.json",
+    "techniques/db.json",
+    "techniques/seo.json",
+    "techniques/mon.json",
+    "techniques/ops.json"
+  ],
+  "collection": "rules"
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "UI-08-bad",
+    "rule_id": "UI-08",
+    "context": "Cada benefício com emoji em quadrado pastel e ícone adicional.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "meaningful_symbol": false,
+      "recognition": false,
+      "space_constrained": false,
+      "duplicated_text": true,
+      "mixed_language": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-09-good",
+    "rule_id": "UI-09",
+    "context": "Próximo passo ou acordeão com chevron coerente.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "direction_meaning": true,
+      "external_or_next": true,
+      "navigation_cue": true,
+      "every_link": false,
+      "ambiguous_direction": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-09-bad",
+    "rule_id": "UI-09",
+    "context": "Seta para a direita em todos os links, inclusive excluir.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "direction_meaning": false,
+      "external_or_next": false,
+      "navigation_cue": false,
+      "every_link": true,
+      "ambiguous_direction": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-10-good",
+    "rule_id": "UI-10",
+    "context": "Sombra discreta em menu sobreposto.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "layer_exists": true,
+      "layer_clarity": true,
+      "depth_supports": true,
+      "shadow_everywhere": false,
+      "glow_noise": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-10-bad",
+    "rule_id": "UI-10",
+    "context": "Todo parágrafo em caixa com shadow-xl e glow.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "layer_exists": false,
+      "layer_clarity": false,
+      "depth_supports": false,
+      "shadow_everywhere": true,
+      "glow_noise": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-11-good",
+    "rule_id": "UI-11",
+    "context": "Menu leve sobre fundo controlado e fallback opaco validado.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "background_context": true,
+      "overlay_context": true,
+      "controlled_backdrop": true,
+      "readability_risk": false,
+      "paint_cost": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-11-bad",
+    "rule_id": "UI-11",
+    "context": "Cards translúcidos sobre fotografias aleatórias.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "background_context": false,
+      "overlay_context": false,
+      "controlled_backdrop": false,
+      "readability_risk": true,
+      "paint_cost": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-12-good",
+    "rule_id": "UI-12",
+    "context": "Mapa térmico com legenda ou capa artística deliberada.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "intentional_effect": true,
+      "content_encoded": true,
+      "brand_distinctive": true,
+      "generic_decoration": false,
+      "contrast_variable": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-12-bad",
+    "rule_id": "UI-12",
+    "context": "Gradiente roxo em hero, botões e texto por default.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "intentional_effect": false,
+      "content_encoded": false,
+      "brand_distinctive": false,
+      "generic_decoration": true,
+      "contrast_variable": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-13-good",
+    "rule_id": "UI-13",
+    "context": "Produtos com imagem, preço, volume e indicação comparáveis.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "tabular_relationship": true,
+      "comparison_needed": true,
+      "structured_data": true,
+      "too_many_columns": false,
+      "mobile_unusable": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-13-bad",
+    "rule_id": "UI-13",
+    "context": "Tabela usada para posicionar toda a página.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "tabular_relationship": false,
+      "comparison_needed": false,
+      "structured_data": false,
+      "too_many_columns": true,
+      "mobile_unusable": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-14-good",
+    "rule_id": "UI-14",
+    "context": "Dashboard de estoque com tendência e período selecionável.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "decision_supported": true,
+      "trend_matters": true,
+      "units_clear": true,
+      "ornamental_chart": false,
+      "misleading_scale": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-14-bad",
+    "rule_id": "UI-14",
+    "context": "Home com números 180+ guias e gráfico decorativo sem fonte.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "decision_supported": false,
+      "trend_matters": false,
+      "units_clear": false,
+      "ornamental_chart": true,
+      "misleading_scale": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-15-good",
+    "rule_id": "UI-15",
+    "context": "Fotografia editorial de produto/contexto relevante, com licença.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "visual_role": true,
+      "relevant_subject": true,
+      "brand_story": true,
+      "generic_stock": false,
+      "duplicate_photo": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-15-bad",
+    "rule_id": "UI-15",
+    "context": "Esferas abstratas flutuantes sem relação com a página.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "visual_role": false,
+      "relevant_subject": false,
+      "brand_story": false,
+      "generic_stock": true,
+      "duplicate_photo": true
+    },
+    "expected": "REPLACE"
+  }
+]

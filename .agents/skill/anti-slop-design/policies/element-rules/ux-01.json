@@ -1,0 +1,248 @@
+[
+  {
+    "id": "UX-01",
+    "name": "Carrossel / galeria horizontal",
+    "area": "ux",
+    "purpose": "Navegar mídia relacionada ou espaço horizontal limitado.",
+    "requires": [
+      {
+        "fact": "related_items",
+        "description": "Itens pertencem a sequência ou coleção coerente."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "user_controls",
+        "weight": 3,
+        "description": "Controles explícitos permitem navegar."
+      },
+      {
+        "fact": "space_benefit",
+        "weight": 2,
+        "description": "Resolve limitação de espaço real."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "content_hidden",
+        "weight": 3,
+        "description": "Oculta conteúdo crítico de descoberta."
+      },
+      {
+        "fact": "autoplay",
+        "weight": 3,
+        "description": "Rotação não solicitada prejudica controle."
+      }
+    ],
+    "do": "Galeria de fotos do mesmo produto, operável por teclado.",
+    "dont": "Homepage com destaques essenciais em slides automáticos.",
+    "alternative": "Grid, lista, lead único ou galeria estática.",
+    "verify": "Testar controles, teclado, anúncio de estado e pausa se necessário.",
+    "evidence": "Baymard; W3C; heurística contextual"
+  },
+  {
+    "id": "UX-02",
+    "name": "Modal / drawer",
+    "area": "ux",
+    "purpose": "Resolver uma tarefa contextual sem perder página de origem.",
+    "requires": [
+      {
+        "fact": "context_needed",
+        "description": "A ação se beneficia de permanecer no contexto."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "short_task",
+        "weight": 3,
+        "description": "Tarefa é breve e delimitada."
+      },
+      {
+        "fact": "focus_protects",
+        "weight": 2,
+        "description": "Isolar a interação reduz erro."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "blocks_content",
+        "weight": 3,
+        "description": "Interrompe tarefa sem necessidade."
+      },
+      {
+        "fact": "complex_form",
+        "weight": 2,
+        "description": "Fluxo longo exige espaço e navegação."
+      }
+    ],
+    "do": "Confirmação de ação destrutiva com cancelar e foco restaurado.",
+    "dont": "Popup de newsletter imediatamente após abrir artigo.",
+    "alternative": "Página, painel inline ou expansão.",
+    "verify": "Testar Escape, foco inicial/restaurado, saída e scroll.",
+    "evidence": "Nielsen; W3C APG"
+  },
+  {
+    "id": "UX-03",
+    "name": "Acordeão / tabs",
+    "area": "ux",
+    "purpose": "Organizar conteúdo opcional ou grupos alternativos relacionados.",
+    "requires": [
+      {
+        "fact": "grouped_content",
+        "description": "Conteúdo pode ser agrupado em seções nomeáveis."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "progressive_disclosure",
+        "weight": 3,
+        "description": "Usuário pode escolher detalhe sem perder contexto."
+      },
+      {
+        "fact": "many_related_sections",
+        "weight": 2,
+        "description": "Reduz esforço de navegação."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "essential_hidden",
+        "weight": 3,
+        "description": "Esconde informação indispensável à tarefa."
+      },
+      {
+        "fact": "labels_ambiguous",
+        "weight": 2,
+        "description": "Rótulos dificultam prever conteúdo."
+      }
+    ],
+    "do": "FAQ com details/summary ou abas de configurações distintas.",
+    "dont": "Preço e contraindicações escondidos em abas sem indicação.",
+    "alternative": "Seções visíveis, sumário e âncoras.",
+    "verify": "Testar nomes, teclado, estados e links diretos quando úteis.",
+    "evidence": "Nielsen; W3C APG"
+  },
+  {
+    "id": "UX-04",
+    "name": "Sticky header / CTA",
+    "area": "ux",
+    "purpose": "Manter navegação ou ação frequente disponível.",
+    "requires": [
+      {
+        "fact": "frequent_action",
+        "description": "Ação recorrente precisa estar disponível durante scroll."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "long_page",
+        "weight": 3,
+        "description": "Página longa dificulta retornar ao controle."
+      },
+      {
+        "fact": "small_footprint",
+        "weight": 2,
+        "description": "Barra ocupa pouca área e não cobre conteúdo."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "viewport_loss",
+        "weight": 3,
+        "description": "Barra reduz área de leitura em mobile."
+      },
+      {
+        "fact": "obscured_focus",
+        "weight": 3,
+        "description": "Cobre conteúdo, foco ou âncora."
+      }
+    ],
+    "do": "Sumário compacto em guia longo, com scroll-margin.",
+    "dont": "Três barras fixas e CTA em tela mobile.",
+    "alternative": "Header normal, link voltar ao topo ou ação contextual.",
+    "verify": "Testar teclado, zoom, âncoras e viewport baixo.",
+    "evidence": "WCAG 2.4.11; Nielsen; heurística contextual"
+  },
+  {
+    "id": "UX-05",
+    "name": "Busca e filtros",
+    "area": "ux",
+    "purpose": "Reduzir esforço para localizar itens.",
+    "requires": [
+      {
+        "fact": "searchable_collection",
+        "description": "Há acervo/dados que podem ser pesquisados ou filtrados."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "known_item",
+        "weight": 3,
+        "description": "Usuários procuram itens específicos."
+      },
+      {
+        "fact": "many_items",
+        "weight": 2,
+        "description": "Volume justifica filtragem."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "false_affordance",
+        "weight": 3,
+        "description": "Controles não alteram dados ou fingem integração."
+      },
+      {
+        "fact": "unnecessary_complexity",
+        "weight": 2,
+        "description": "Filtros são excessivos para volume pequeno."
+      }
+    ],
+    "do": "Busca WordPress real, filtros com estado, limpar e vazio útil.",
+    "dont": "Chips que apenas mudam cor e resultados sempre iguais.",
+    "alternative": "Navegação direta, lista curta ou busca simples.",
+    "verify": "Executar consulta, resultado, vazio, limpar e persistência quando exigida.",
+    "evidence": "Nielsen; Baymard; heurística contextual"
+  },
+  {
+    "id": "UX-06",
+    "name": "CTA destacado",
+    "area": "ux",
+    "purpose": "Guiar a próxima ação principal de uma tarefa.",
+    "requires": [
+      {
+        "fact": "real_action",
+        "description": "A ação tem destino ou comportamento real."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "primary_action",
+        "weight": 3,
+        "description": "É a ação mais importante neste grupo."
+      },
+      {
+        "fact": "clear_label",
+        "weight": 2,
+        "description": "Rótulo descreve consequência concreta."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "competing_ctas",
+        "weight": 3,
+        "description": "Várias ações têm o mesmo peso indevido."
+      },
+      {
+        "fact": "interruptive",
+        "weight": 2,
+        "description": "A ação compete com leitura ou tarefa diferente."
+      }
+    ],
+    "do": "Ver guia de compra, salvar alterações, assinar com consentimento.",
+    "dont": "Get started / Discover more em cada seção sem destino específico.",
+    "alternative": "Link textual, ação secundária ou remover.",
+    "verify": "Testar clique, teclado, destino, estados e clareza.",
+    "evidence": "Nielsen; Anthropic; heurística contextual"
+  }
+]

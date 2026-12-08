@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "brand": "Nubya Noor",
+  "public_language": "en",
+  "base_palette": {
+    "paper": "#FFFFFF",
+    "ink": "#181615",
+    "ruby-red": "#9B111E"
+  },
+  "approved_extensions": {},
+  "layout": {
+    "contentSize": "760px",
+    "wideSize": "1320px"
+  },
+  "font_candidates": [
+    "Source Serif 4",
+    "Public Sans"
+  ],
+  "font_status": "pending_approval",
+  "required_files": [
+    "style.css",
+    "theme.json",
+    "templates/index.html",
+    "templates/front-page.html",
+    "templates/home.html",
+    "templates/single.html",
+    "templates/page.html",
+    "templates/archive.html",
+    "templates/search.html",
+    "templates/404.html",
+    "parts/header.html",
+    "parts/footer.html"
+  ],
+  "field_targets": {
+    "lcp_ms": 1800,
+    "inp_ms": 150,
+    "cls": 0.05
+  },
+  "project_gates": [
+    "brand_and_typography_approved",
+    "site_editor_operator_test",
+    "legacy_content_preserved",
+    "url_metadata_diff",
+    "affiliate_integration",
+    "ads_profile_verified",
+    "migration_rollback",
+    "editorial_truthfulness"
+  ],
+  "dimensions": {
+    "performance": 20,
+    "seo": 20,
+    "editorial_ux": 15,
+    "ui_identity": 15,
+    "editability": 10,
+    "accessibility": 10,
+    "security": 5,
+    "maintainability": 5
+  },
+  "threshold": 90,
+  "dimension_min": 4
+}

@@ -1,0 +1,82 @@
+{
+  "environment": "",
+  "target_version": "",
+  "reviewer": "",
+  "gates": {
+    "environment_inventory": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "compatibility_and_schema": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "php_and_static": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "wordpress_integration": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "editor_roundtrip": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "content_stress": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "functional_e2e": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "responsive_a11y": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "seo_http": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "security_privacy": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "cache_invalidation": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "performance_lab": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "visual_review": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "backup_rollback": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "ads": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "newsletter": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "affiliate": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "analytics": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    }
+  },
+  "field_status": "UNKNOWN",
+  "field_evidence": "",
+  "field_correction_plan": ""
+}

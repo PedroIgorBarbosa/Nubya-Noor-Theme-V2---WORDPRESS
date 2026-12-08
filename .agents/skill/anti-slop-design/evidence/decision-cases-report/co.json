@@ -1,0 +1,22 @@
+[
+  {
+    "id": "CO-01-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "CO-01-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "CO-02-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "CO-02-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  }
+]

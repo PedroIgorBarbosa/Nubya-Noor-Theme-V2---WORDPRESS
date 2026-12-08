@@ -1,0 +1,48 @@
+[
+  {
+    "id": "OPS-MIGRATION",
+    "label": "Migração de tema",
+    "required": [
+      "backup_verified",
+      "staging_validated",
+      "rollback_plan",
+      "authorization"
+    ],
+    "blockers": [
+      "url_loss",
+      "content_loss"
+    ],
+    "weights": {
+      "editor_gain": 3,
+      "regression_tests_pass": 3,
+      "unresolved_overrides": -4
+    },
+    "threshold": 2,
+    "alternative": "Corrigir staging, adiar troca",
+    "verification": "Restore ensaiado, URL/metadata diff",
+    "positive": "Migração reversível",
+    "negative": "Ativar direto em produção"
+  },
+  {
+    "id": "OPS-SEARCH",
+    "label": "Busca especializada",
+    "required": [
+      "corpus_known",
+      "index_sync_plan"
+    ],
+    "blockers": [
+      "private_data_indexed"
+    ],
+    "weights": {
+      "relevance_problem_measured": 4,
+      "latency_problem_measured": 3,
+      "budget_pressure": -3,
+      "ops_complexity": -2
+    },
+    "threshold": 2,
+    "alternative": "Busca nativa e taxonomia melhorada",
+    "verification": "Relevância, latência, sincronização",
+    "positive": "Motor externo por demanda medida",
+    "negative": "Elasticsearch sem tráfego/dados"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "unit": "decimal bytes; durations ms; CLS unitless",
+  "profile": "initial-mobile-no-ads",
+  "limits": {
+    "html_bytes": 50000,
+    "theme_css_bytes": 25000,
+    "theme_js_bytes": 20000,
+    "font_bytes": 150000,
+    "lcp_image_bytes": 120000,
+    "initial_transfer_bytes": 500000,
+    "initial_requests": 30,
+    "lcp_ms": 2500,
+    "cls": 0.1,
+    "tbt_ms": 200
+  }
+}

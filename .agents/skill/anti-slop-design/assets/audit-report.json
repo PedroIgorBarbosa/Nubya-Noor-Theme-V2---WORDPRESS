@@ -1,0 +1,71 @@
+{
+  "project": "",
+  "route": "",
+  "environment": "",
+  "gates": {
+    "identity": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "truthfulness": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "critical_interactions": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "accessibility": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "reflow": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "build_runtime": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "security_scope": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    }
+  },
+  "ratings": {
+    "composition": {
+      "score": null,
+      "evidence": ""
+    },
+    "usability": {
+      "score": null,
+      "evidence": ""
+    },
+    "identity": {
+      "score": null,
+      "evidence": ""
+    },
+    "visual_finish": {
+      "score": null,
+      "evidence": ""
+    },
+    "accessibility": {
+      "score": null,
+      "evidence": ""
+    },
+    "responsive": {
+      "score": null,
+      "evidence": ""
+    },
+    "performance": {
+      "score": null,
+      "evidence": ""
+    },
+    "maintainability": {
+      "score": null,
+      "evidence": ""
+    }
+  },
+  "tests": [],
+  "limitations": []
+}

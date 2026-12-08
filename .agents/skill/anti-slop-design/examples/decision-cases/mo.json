@@ -1,0 +1,74 @@
+[
+  {
+    "id": "MO-01-good",
+    "rule_id": "MO-01",
+    "context": "Expansão de painel ou feedback discreto de seleção.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "state_change": true,
+      "clarifies_change": true,
+      "short_and_interruptible": true,
+      "input_delayed": false,
+      "repeated_distraction": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "MO-01-bad",
+    "rule_id": "MO-01",
+    "context": "Todos os cards pulam ao passar mouse.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "state_change": false,
+      "clarifies_change": false,
+      "short_and_interruptible": false,
+      "input_delayed": true,
+      "repeated_distraction": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "MO-02-good",
+    "rule_id": "MO-02",
+    "context": "Visualização de mecanismo com controle e alternativa estática.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "motion_serves_story": true,
+      "spatial_insight": true,
+      "one_moment": true,
+      "scroll_hijack": false,
+      "cost_or_discomfort": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "MO-02-bad",
+    "rule_id": "MO-02",
+    "context": "Fade-up em todas as seções e cards 3D sobrepostos.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "motion_serves_story": false,
+      "spatial_insight": false,
+      "one_moment": false,
+      "scroll_hijack": true,
+      "cost_or_discomfort": true
+    },
+    "expected": "REPLACE"
+  }
+]

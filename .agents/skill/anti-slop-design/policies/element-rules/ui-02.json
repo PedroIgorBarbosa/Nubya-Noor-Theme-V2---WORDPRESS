@@ -1,0 +1,248 @@
+[
+  {
+    "id": "UI-07",
+    "name": "Divisórias, filetes e contornos",
+    "area": "ui",
+    "purpose": "Distinguir grupos semânticos e alinhar dados.",
+    "requires": [
+      {
+        "fact": "separates_groups",
+        "description": "Existe fronteira informacional ou funcional."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "dense_content",
+        "weight": 3,
+        "description": "Separação facilita escanear conteúdo denso."
+      },
+      {
+        "fact": "alignment_help",
+        "weight": 2,
+        "description": "Filete apoia leitura da tabela/lista."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "decorative_lines",
+        "weight": 2,
+        "description": "Filetes repetem espaços já suficientes."
+      },
+      {
+        "fact": "visual_clutter",
+        "weight": 3,
+        "description": "Linhas formam ruído ou falsa hierarquia."
+      }
+    ],
+    "do": "Linhas horizontais entre produtos de uma tabela comparativa.",
+    "dont": "Filete antes/depois de todo título e parágrafo.",
+    "alternative": "Proximidade, espaço ou tipografia.",
+    "verify": "Comparar densidade e legibilidade sem as linhas.",
+    "evidence": "Gestalt; NN/g; Anthropic"
+  },
+  {
+    "id": "UI-08",
+    "name": "Ícones, emojis e fundos de ícone",
+    "area": "ui",
+    "purpose": "Facilitar reconhecimento de ação ou informação.",
+    "requires": [
+      {
+        "fact": "meaningful_symbol",
+        "description": "Símbolo comunica função conhecida ou contexto específico."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "recognition",
+        "weight": 3,
+        "description": "Acelera reconhecimento da ação."
+      },
+      {
+        "fact": "space_constrained",
+        "weight": 2,
+        "description": "Economiza espaço com nome acessível."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "duplicated_text",
+        "weight": 2,
+        "description": "Ícone decorativo repete texto sem benefício."
+      },
+      {
+        "fact": "mixed_language",
+        "weight": 3,
+        "description": "Mistura estilos e símbolos ambíguos."
+      }
+    ],
+    "do": "Lupa com nome acessível na busca; ícone de alerta com texto.",
+    "dont": "Cada benefício com emoji em quadrado pastel e ícone adicional.",
+    "alternative": "Rótulo textual ou sistema consistente de ícones.",
+    "verify": "Verificar nome acessível, compreensão sem ícone, contraste.",
+    "evidence": "Nielsen; Anthropic; W3C"
+  },
+  {
+    "id": "UI-09",
+    "name": "Seta em links e botões",
+    "area": "ui",
+    "purpose": "Comunicar direção, navegação externa ou expansão.",
+    "requires": [
+      {
+        "fact": "direction_meaning",
+        "description": "Direção ou tipo de destino agrega informação."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "external_or_next",
+        "weight": 3,
+        "description": "Diferencia ação de avanço ou destino externo."
+      },
+      {
+        "fact": "navigation_cue",
+        "weight": 2,
+        "description": "Ajuda na descoberta do controle."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "every_link",
+        "weight": 2,
+        "description": "Todas as ações repetem seta sem significado."
+      },
+      {
+        "fact": "ambiguous_direction",
+        "weight": 3,
+        "description": "Seta contradiz a ação real."
+      }
+    ],
+    "do": "Próximo passo ou acordeão com chevron coerente.",
+    "dont": "Seta para a direita em todos os links, inclusive excluir.",
+    "alternative": "Link com sublinhado ou botão com verbo explícito.",
+    "verify": "Verificar ação real e direção RTL quando aplicável.",
+    "evidence": "Anthropic; Nielsen; heurística contextual"
+  },
+  {
+    "id": "UI-10",
+    "name": "Sombras / elevação",
+    "area": "ui",
+    "purpose": "Comunicar empilhamento, foco de camada ou superfície móvel.",
+    "requires": [
+      {
+        "fact": "layer_exists",
+        "description": "Existe relação de elevação ou materialidade justificada."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "layer_clarity",
+        "weight": 3,
+        "description": "Sombra distingue menu/modal da superfície."
+      },
+      {
+        "fact": "depth_supports",
+        "weight": 2,
+        "description": "Profundidade facilita orientação."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "shadow_everywhere",
+        "weight": 3,
+        "description": "Sombra uniforme em todos os blocos."
+      },
+      {
+        "fact": "glow_noise",
+        "weight": 2,
+        "description": "Brilho compete com a leitura."
+      }
+    ],
+    "do": "Sombra discreta em menu sobreposto.",
+    "dont": "Todo parágrafo em caixa com shadow-xl e glow.",
+    "alternative": "Borda, espaço, backdrop simples.",
+    "verify": "Testar contraste e hierarquia com e sem sombra.",
+    "evidence": "Anthropic; heurística contextual"
+  },
+  {
+    "id": "UI-11",
+    "name": "Glassmorphism / transparência",
+    "area": "ui",
+    "purpose": "Manter contexto do fundo em camada sobreposta.",
+    "requires": [
+      {
+        "fact": "background_context",
+        "description": "Ver o fundo durante a interação é relevante."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "overlay_context",
+        "weight": 3,
+        "description": "Camada translúcida preserva contexto útil."
+      },
+      {
+        "fact": "controlled_backdrop",
+        "weight": 2,
+        "description": "Fundo tem variação controlável."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "readability_risk",
+        "weight": 3,
+        "description": "Fundo variável ameaça legibilidade."
+      },
+      {
+        "fact": "paint_cost",
+        "weight": 2,
+        "description": "Efeito aumenta custo de renderização."
+      }
+    ],
+    "do": "Menu leve sobre fundo controlado e fallback opaco validado.",
+    "dont": "Cards translúcidos sobre fotografias aleatórias.",
+    "alternative": "Superfície opaca e elevação discreta.",
+    "verify": "Medir contraste composto nos piores fundos e desempenho.",
+    "evidence": "W3C; heurística contextual"
+  },
+  {
+    "id": "UI-12",
+    "name": "Gradiente, glow ou neon",
+    "area": "ui",
+    "purpose": "Representar transição de dados, material ou identidade específica.",
+    "requires": [
+      {
+        "fact": "intentional_effect",
+        "description": "Efeito comunica fenômeno, material ou direção artística explícita."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "content_encoded",
+        "weight": 3,
+        "description": "Gradiente codifica informação ou fenômeno real."
+      },
+      {
+        "fact": "brand_distinctive",
+        "weight": 2,
+        "description": "Tratamento é distintivo no contexto da marca."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "generic_decoration",
+        "weight": 3,
+        "description": "Adicionado apenas para enfeitar."
+      },
+      {
+        "fact": "contrast_variable",
+        "weight": 3,
+        "description": "Contraste varia sem controle."
+      }
+    ],
+    "do": "Mapa térmico com legenda ou capa artística deliberada.",
+    "dont": "Gradiente roxo em hero, botões e texto por default.",
+    "alternative": "Cor sólida, imagem informativa ou escala semântica.",
+    "verify": "Testar contraste em toda extensão e legenda de dados.",
+    "evidence": "Anthropic; W3C; heurística contextual"
+  }
+]

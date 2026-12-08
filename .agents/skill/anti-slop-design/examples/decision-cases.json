@@ -1,0 +1,11 @@
+{
+  "parts": [
+    "decision-cases/ly.json",
+    "decision-cases/ui-01.json",
+    "decision-cases/ui-02.json",
+    "decision-cases/ux.json",
+    "decision-cases/mo.json",
+    "decision-cases/ty.json",
+    "decision-cases/co.json"
+  ]
+}

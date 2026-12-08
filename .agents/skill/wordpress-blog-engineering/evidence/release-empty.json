@@ -1,0 +1,31 @@
+{
+  "status": "FAIL",
+  "errors": [
+    "missing environment",
+    "missing target_version",
+    "missing reviewer",
+    "environment_inventory: NOT_RUN",
+    "compatibility_and_schema: NOT_RUN",
+    "php_and_static: NOT_RUN",
+    "wordpress_integration: NOT_RUN",
+    "editor_roundtrip: NOT_RUN",
+    "content_stress: NOT_RUN",
+    "functional_e2e: NOT_RUN",
+    "responsive_a11y: NOT_RUN",
+    "seo_http: NOT_RUN",
+    "security_privacy: NOT_RUN",
+    "cache_invalidation: NOT_RUN",
+    "performance_lab: NOT_RUN",
+    "visual_review: NOT_RUN",
+    "backup_rollback: NOT_RUN",
+    "ads: NOT_RUN",
+    "newsletter: NOT_RUN",
+    "affiliate: NOT_RUN",
+    "analytics: NOT_RUN"
+  ],
+  "warnings": [
+    "field CWV pending; staging only"
+  ],
+  "field_status": "UNKNOWN",
+  "scope": "staging evidence checklist, never authorization to deploy"
+}

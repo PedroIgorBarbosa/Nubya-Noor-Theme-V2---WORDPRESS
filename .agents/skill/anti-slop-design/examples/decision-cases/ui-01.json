@@ -1,0 +1,272 @@
+[
+  {
+    "id": "UI-01-good",
+    "rule_id": "UI-01",
+    "context": "Card de reserva com detalhes e ação independente.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "group_has_meaning": true,
+      "independent_item": true,
+      "boundary_helps": true,
+      "nested_cards": false,
+      "visual_noise": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-01-bad",
+    "rule_id": "UI-01",
+    "context": "Parágrafo em card dentro de card dentro de seção.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "group_has_meaning": false,
+      "independent_item": false,
+      "boundary_helps": false,
+      "nested_cards": true,
+      "visual_noise": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-02-good",
+    "rule_id": "UI-02",
+    "context": "Controles com raio moderado e fotos retangulares numa revista.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "radius_has_role": true,
+      "touch_control": true,
+      "brand_geometry": true,
+      "uniform_radius": false,
+      "cropping_harms": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-02-bad",
+    "rule_id": "UI-02",
+    "context": "Todos os cards, imagens, tabelas e inputs com 24px de raio.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "radius_has_role": false,
+      "touch_control": false,
+      "brand_geometry": false,
+      "uniform_radius": true,
+      "cropping_harms": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-03-good",
+    "rule_id": "UI-03",
+    "context": "Filtros selecionáveis com aria-pressed e nome claro.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "compact_role": true,
+      "selection_visible": true,
+      "short_labels": true,
+      "pill_everywhere": false,
+      "wrapping_breaks": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-03-bad",
+    "rule_id": "UI-03",
+    "context": "Todo link, preço e parágrafo embalado em cápsulas.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "compact_role": false,
+      "selection_visible": false,
+      "short_labels": false,
+      "pill_everywhere": true,
+      "wrapping_breaks": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-04-good",
+    "rule_id": "UI-04",
+    "context": "Fora de estoque, patrocínio identificado ou categoria útil.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "meaningful_label": true,
+      "fast_scan": true,
+      "consistent_taxonomy": true,
+      "repeated_label": false,
+      "badge_crowding": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-04-bad",
+    "rule_id": "UI-04",
+    "context": "PREMIUM, HOT e TOP PICK sem evidência em todos os cards.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "meaningful_label": false,
+      "fast_scan": false,
+      "consistent_taxonomy": false,
+      "repeated_label": true,
+      "badge_crowding": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-05-good",
+    "rule_id": "UI-05",
+    "context": "Nome da editoria acima de uma matéria de categoria ambígua.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "adds_context": true,
+      "disambiguates": true,
+      "editorial_rubric": true,
+      "all_sections": false,
+      "redundant_copy": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-05-bad",
+    "rule_id": "UI-05",
+    "context": "THE EXPERIENCE acima de cada seção institucional.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "adds_context": false,
+      "disambiguates": false,
+      "editorial_rubric": false,
+      "all_sections": true,
+      "redundant_copy": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-06-good",
+    "rule_id": "UI-06",
+    "context": "Passos de aplicação e ranking com metodologia.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "ordered_meaning": true,
+      "sequence_needed": true,
+      "reference_needed": true,
+      "ornamental_numbers": false,
+      "ranking_misleading": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-06-bad",
+    "rule_id": "UI-06",
+    "context": "01/02/03 em benefícios independentes.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "ordered_meaning": false,
+      "sequence_needed": false,
+      "reference_needed": false,
+      "ornamental_numbers": true,
+      "ranking_misleading": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-07-good",
+    "rule_id": "UI-07",
+    "context": "Linhas horizontais entre produtos de uma tabela comparativa.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "separates_groups": true,
+      "dense_content": true,
+      "alignment_help": true,
+      "decorative_lines": false,
+      "visual_clutter": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UI-07-bad",
+    "rule_id": "UI-07",
+    "context": "Filete antes/depois de todo título e parágrafo.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "separates_groups": false,
+      "dense_content": false,
+      "alignment_help": false,
+      "decorative_lines": true,
+      "visual_clutter": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UI-08-good",
+    "rule_id": "UI-08",
+    "context": "Lupa com nome acessível na busca; ícone de alerta com texto.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "meaningful_symbol": true,
+      "recognition": true,
+      "space_constrained": true,
+      "duplicated_text": false,
+      "mixed_language": false
+    },
+    "expected": "USE"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "project": "Acervo demonstrativo, sem dados reais",
+  "route": "/archive",
+  "audience": "Leitores que procuram guias de um mesmo nível",
+  "primary_task": "Encontrar guias",
+  "content_source": "Fixtures locais rotuladas",
+  "direction": "Editorial com grade de itens equivalentes",
+  "layout": "Grid intrínseco; 1 coluna estreita",
+  "identity": "Paper, Ink, Ruby; fontes locais fallback",
+  "test_plan": "0/1/muitos itens, teclado, reflow, links reais de fixture",
+  "decisions": [
+    {
+      "id": "archive-grid",
+      "rule_id": "LY-02",
+      "scope": "Lista de artigos na página de arquivo",
+      "purpose": "Facilitar reconhecimento de guias comparáveis",
+      "alternative": "Lista vertical com miniatura",
+      "justification": "Conteúdo de mesma prioridade; testar grade e lista em telas estreitas",
+      "verification": "Inspecionar layout 320/375/1440, títulos longos e itens faltantes",
+      "choice": "use",
+      "facts": {
+        "accessible": true,
+        "functional": true,
+        "truthful": true,
+        "brand_compatible": true,
+        "responsive": true,
+        "comparable_items": true,
+        "scanning": true,
+        "reusable_data": true,
+        "hierarchy_lost": false,
+        "chrome_redundant": false
+      },
+      "evidence": {
+        "accessible": "Premissa de planejamento desta fixture: accessible = True",
+        "functional": "Premissa de planejamento desta fixture: functional = True",
+        "truthful": "Premissa de planejamento desta fixture: truthful = True",
+        "brand_compatible": "Premissa de planejamento desta fixture: brand_compatible = True",
+        "responsive": "Premissa de planejamento desta fixture: responsive = True",
+        "comparable_items": "Premissa de planejamento desta fixture: comparable_items = True",
+        "scanning": "Premissa de planejamento desta fixture: scanning = True",
+        "reusable_data": "Premissa de planejamento desta fixture: reusable_data = True",
+        "hierarchy_lost": "Premissa de planejamento desta fixture: hierarchy_lost = False",
+        "chrome_redundant": "Premissa de planejamento desta fixture: chrome_redundant = False"
+      }
+    }
+  ]
+}

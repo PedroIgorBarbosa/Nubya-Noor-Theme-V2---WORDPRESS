@@ -1,0 +1,86 @@
+[
+  {
+    "id": "MON-AFFILIATE",
+    "facts": {
+      "real_destination": true,
+      "disclosure": true,
+      "network_terms_checked": true,
+      "misleading_price": false,
+      "unqualified_paid_link": false,
+      "commercial_intent": true,
+      "useful_comparison": true,
+      "distracts_reading": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "MON-AFFILIATE",
+    "facts": {
+      "real_destination": true,
+      "disclosure": true,
+      "network_terms_checked": true,
+      "misleading_price": true,
+      "unqualified_paid_link": false,
+      "commercial_intent": true,
+      "useful_comparison": true,
+      "distracts_reading": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "MON-ADS",
+    "facts": {
+      "integration_active": true,
+      "consent_configured": true,
+      "space_reserved": true,
+      "covers_content": false,
+      "unauthorized_ads": false,
+      "monetization_needed": true,
+      "placement_validated": true,
+      "cwv_regression": false,
+      "interrupts_task": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "MON-ADS",
+    "facts": {
+      "integration_active": true,
+      "consent_configured": true,
+      "space_reserved": true,
+      "covers_content": true,
+      "unauthorized_ads": false,
+      "monetization_needed": true,
+      "placement_validated": true,
+      "cwv_regression": false,
+      "interrupts_task": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "MON-NEWSLETTER",
+    "facts": {
+      "handler_verified": true,
+      "privacy_configured": true,
+      "fake_success": false,
+      "pii_leak": false,
+      "retention_goal": true,
+      "valid_consent": true,
+      "interrupts_reading": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "MON-NEWSLETTER",
+    "facts": {
+      "handler_verified": true,
+      "privacy_configured": true,
+      "fake_success": true,
+      "pii_leak": false,
+      "retention_goal": true,
+      "valid_consent": true,
+      "interrupts_reading": false
+    },
+    "expected": "BLOCK"
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "MO-01",
+    "name": "Transição em ação do usuário",
+    "area": "motion",
+    "purpose": "Explicar mudança de estado ou continuidade.",
+    "requires": [
+      {
+        "fact": "state_change",
+        "description": "Há mudança de estado real a comunicar."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "clarifies_change",
+        "weight": 3,
+        "description": "Movimento melhora compreensão do resultado."
+      },
+      {
+        "fact": "short_and_interruptible",
+        "weight": 2,
+        "description": "É breve e não atrasa interação."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "input_delayed",
+        "weight": 3,
+        "description": "Movimento bloqueia ação ou informação."
+      },
+      {
+        "fact": "repeated_distraction",
+        "weight": 2,
+        "description": "Repetição compete com tarefa."
+      }
+    ],
+    "do": "Expansão de painel ou feedback discreto de seleção.",
+    "dont": "Todos os cards pulam ao passar mouse.",
+    "alternative": "Estado instantâneo ou transição só de cor.",
+    "verify": "Testar reduced-motion, interrupção e teclado.",
+    "evidence": "Anthropic; W3C; heurística contextual"
+  },
+  {
+    "id": "MO-02",
+    "name": "Animação de entrada / parallax / 3D",
+    "area": "motion",
+    "purpose": "Construir narrativa, demonstrar relação espacial ou chamar atenção.",
+    "requires": [
+      {
+        "fact": "motion_serves_story",
+        "description": "Movimento tem papel demonstrável na história ou tarefa."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "spatial_insight",
+        "weight": 3,
+        "description": "Movimento explica relação espacial/temporal."
+      },
+      {
+        "fact": "one_moment",
+        "weight": 2,
+        "description": "É um momento focado e não repetitivo."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "scroll_hijack",
+        "weight": 3,
+        "description": "Controla scroll ou atrasa acesso."
+      },
+      {
+        "fact": "cost_or_discomfort",
+        "weight": 3,
+        "description": "Custo ou desconforto não compensa."
+      }
+    ],
+    "do": "Visualização de mecanismo com controle e alternativa estática.",
+    "dont": "Fade-up em todas as seções e cards 3D sobrepostos.",
+    "alternative": "Imagem, sequência estática ou transição pontual.",
+    "verify": "Testar movimento reduzido, fallback, navegação e desempenho.",
+    "evidence": "Anthropic; WCAG; heurística contextual"
+  }
+]

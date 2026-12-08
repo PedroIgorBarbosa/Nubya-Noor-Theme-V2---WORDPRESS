@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "threshold": 2,
+  "global_checks": {
+    "accessible": "Não há falha de acessibilidade conhecida no uso proposto.",
+    "functional": "Comportamento previsto é real ou não aplicável (justificar).",
+    "truthful": "Informação é verificável ou não aplicável (justificar).",
+    "brand_compatible": "Respeita as decisões de marca e escopo aprovadas.",
+    "responsive": "Uso previsto admite conteúdo e tamanhos variáveis."
+  },
+  "parts": [
+    "element-rules/ly-01.json",
+    "element-rules/ly-02.json",
+    "element-rules/ui-01.json",
+    "element-rules/ui-02.json",
+    "element-rules/ui-03.json",
+    "element-rules/ux-01.json",
+    "element-rules/ux-02.json",
+    "element-rules/mo.json",
+    "element-rules/ty.json",
+    "element-rules/co.json"
+  ],
+  "collection": "rules"
+}

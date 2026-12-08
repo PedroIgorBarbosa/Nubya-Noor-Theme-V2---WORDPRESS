@@ -1,0 +1,146 @@
+[
+  {
+    "id": "TY-01-good",
+    "rule_id": "TY-01",
+    "context": "Inter em sistema denso com métricas e consistência já estabelecidas.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "font_fits_role": true,
+      "legibility_verified": true,
+      "system_consistency": true,
+      "generic_by_default": false,
+      "brand_mismatch": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "TY-01-bad",
+    "rule_id": "TY-01",
+    "context": "Inter em toda marca porque é default do gerador.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "font_fits_role": false,
+      "legibility_verified": false,
+      "system_consistency": false,
+      "generic_by_default": true,
+      "brand_mismatch": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "TY-02-good",
+    "rule_id": "TY-02",
+    "context": "Manchete editorial em Source Serif 4; itálico em nome de obra.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "typographic_role": true,
+      "editorial_fit": true,
+      "semantic_emphasis": true,
+      "random_word": false,
+      "luxury_formula": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "TY-02-bad",
+    "rule_id": "TY-02",
+    "context": "Um termo abstrato em itálico e vermelho em todo hero.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "typographic_role": false,
+      "editorial_fit": false,
+      "semantic_emphasis": false,
+      "random_word": true,
+      "luxury_formula": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "TY-03-good",
+    "rule_id": "TY-03",
+    "context": "Terminal, trecho de código e identificador de commit.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "fixed_width_benefit": true,
+      "code_or_ids": true,
+      "alignment_needed": true,
+      "decorative_mono": false,
+      "reading_density": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "TY-03-bad",
+    "rule_id": "TY-03",
+    "context": "Eyebrows mono em maiúsculas em todo blog de beleza.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "fixed_width_benefit": false,
+      "code_or_ids": false,
+      "alignment_needed": false,
+      "decorative_mono": true,
+      "reading_density": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "TY-04-good",
+    "rule_id": "TY-04",
+    "context": "SKU, sigla e marca com capitalização aprovada.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "short_justified_label": true,
+      "acronym_or_brand": true,
+      "brief_wayfinding": true,
+      "all_caps_everywhere": false,
+      "long_text": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "TY-04-bad",
+    "rule_id": "TY-04",
+    "context": "Todo subtítulo em maiúsculas com tracking .3em.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "short_justified_label": false,
+      "acronym_or_brand": false,
+      "brief_wayfinding": false,
+      "all_caps_everywhere": true,
+      "long_text": true
+    },
+    "expected": "REPLACE"
+  }
+]

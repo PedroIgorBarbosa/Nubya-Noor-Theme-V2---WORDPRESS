@@ -14,159 +14,247 @@
 - Update the directory tree in AGENTS.md and README.md when paths change. Keep both files within 300 lines.
 - Binary media and font files are exempt from line counting; Git .gitkeep files retain otherwise empty directories.
 
+## Project skills
+
+The skills live in the explicitly requested `.agents/skill/` directory (see [index](.agents/skill/README.md)).
+- Read `.agents/skill/nubya-noor-theme/SKILL.md` first for theme-specific requirements.
+- Read `.agents/skill/anti-slop-design/SKILL.md` for UI, UX, composition, identity and contextual design decisions.
+- Read `.agents/skill/wordpress-blog-engineering/SKILL.md` for WordPress engineering, SEO, performance and release gates.
+- Load only the relevant supporting modules. The standalone earlier anti-slop manifest is preserved as `anti-slop-design/references/legacy-skill-v1.md`; do not activate it as a duplicate skill.
+- The imported policies and case collections exceeding 300 lines are indexed by family; the included loaders preserve their data and commands. Test evidence covers fixtures, not the production theme.
+- This is the requested singular directory path; use explicit skill paths when automatic discovery expects a different location.
+
 ## Directory tree
 
 Sibling filenames separated by commas represent distinct files.
 
 ```text
 Nubya-Noor-Theme-V2---WORDPRESS/
-├── AGENTS.md, README.md, CHANGELOG.md, .gitignore
-├── theme/
-│   └── nubya-noor/
-│       ├── style.css, theme.json, functions.php, screenshot.png, README.txt
-│       ├── templates/
-│       │   ├── index.html, front-page.html, home.html, single.html, page.html, archive.html, category.html
-│       │   ├── tag.html, author.html, date.html, search.html, 404.html, article-buying-guide.html
-│       │   └── article-review.html, article-comparison.html, article-tutorial.html, topic-hub.html
-│       ├── parts/
-│       │   ├── header.html, masthead.html, navigation.html, footer.html, footer-navigation.html
-│       │   ├── article-header.html, article-meta.html, article-author.html, article-footer.html
-│       │   └── article-navigation.html, archive-header.html, comments.html, sidebar.html
-│       ├── patterns/
-│       │   ├── home-featured.php, home-secondary-stories.php, home-latest-articles.php, home-buying-guides.php
-│       │   ├── home-category-section.php, home-editorial-grid.php, home-newsletter.php, editorial-lead.php
-│       │   ├── editorial-grid.php, editorial-list.php, editorial-split.php, editorial-highlight.php, post-card.php
-│       │   ├── post-card-horizontal.php, post-card-compact.php, article-introduction.php, article-summary.php
-│       │   ├── article-table-of-contents.php, article-key-takeaways.php, article-methodology.php
-│       │   ├── article-references.php, article-faq.php, article-conclusion.php, article-related-posts.php
-│       │   ├── media-image-caption.php, media-image-comparison.php, media-image-gallery.php
-│       │   ├── media-medical-illustration.php, media-video.php, product-card.php, product-card-horizontal.php
-│       │   ├── product-shortlist.php, product-comparison-table.php, product-specifications.php
-│       │   ├── product-pros-cons.php, product-recommendation.php, affiliate-disclosure.php, archive-grid.php
-│       │   ├── archive-list.php, archive-pagination.php, archive-empty.php, search-results.php, search-empty.php
-│       │   ├── hub-introduction.php, hub-topic-grid.php, hub-article-list.php, layout-buying-guide.php
-│       │   ├── layout-product-review.php, layout-comparison.php, layout-informational.php, layout-tutorial.php
-│       │   ├── layout-scientific.php, institutional-about.php, institutional-contact.php
-│       │   └── institutional-editorial-policy.php, error-404.php
-│       ├── assets/
-│       │   ├── css/
-│       │   │   ├── foundation/
-│       │   │   │   └── reset.css, semantic-tokens.css, typography.css, accessibility.css, motion.css
-│       │   │   ├── layout/
-│       │   │   │   └── container.css, grid.css, manuscript.css, editorial-grid.css, split.css, stack.css, sidebar.css
-│       │   │   ├── global/
-│       │   │   │   └── header.css, masthead.css, navigation.css, footer.css, search.css
-│       │   │   ├── components/
-│       │   │   │   ├── buttons.css, links.css, forms.css, post-card.css, post-card-horizontal.css, product-card.css
-│       │   │   │   ├── product-shortlist.css, comparison-table.css, specifications.css, pros-cons.css, breadcrumbs.css
-│       │   │   │   └── pagination.css, newsletter.css, disclosure.css, empty-state.css, ad-slot.css
-│       │   │   ├── article/
-│       │   │   │   ├── header.css, body.css, metadata.css, author.css, headings.css, lists.css, quotations.css
-│       │   │   │   └── references.css, table-of-contents.css, related-posts.css, comments.css
-│       │   │   ├── media/
-│       │   │   │   └── images.css, figures.css, galleries.css, illustrations.css, video.css
-│       │   │   ├── blocks/
-│       │   │   │   ├── core-navigation.css, core-query.css, core-post-template.css, core-post-title.css
-│       │   │   │   ├── core-post-featured-image.css, core-image.css, core-gallery.css, core-table.css, core-quote.css
-│       │   │   │   └── core-details.css, core-button.css, core-search.css, core-embed.css
-│       │   │   ├── pages/
-│       │   │   │   ├── home.css, archive.css, category.css, author.css, search.css, buying-guide.css, review.css
-│       │   │   │   └── comparison.css, tutorial.css, topic-hub.css, error-404.css
-│       │   │   └── editor/
-│       │   │       └── editor.css, editor-overrides.css
-│       │   ├── js/
-│       │   │   ├── navigation/
-│       │   │   │   └── mobile-menu.js
-│       │   │   ├── article/
-│       │   │   │   └── table-of-contents.js, reading-progress.js
-│       │   │   ├── components/
-│       │   │   │   └── comparison-table.js, gallery.js
-│       │   │   └── utilities/
-│       │   │       └── dom.js, focus.js
-│       │   ├── fonts/
-│       │   │   └── .gitkeep
-│       │   ├── icons/
-│       │   │   └── .gitkeep
-│       │   └── images/
-│       │       └── .gitkeep
-│       ├── inc/
-│       │   ├── bootstrap.php
-│       │   ├── setup/
-│       │   │   └── theme-support.php, image-sizes.php, translations.php, pattern-categories.php
+├── .gitignore, AGENTS.md, CHANGELOG.md, README.md
+├── .agents/
+│   └── skill/
+│       ├── README.md
+│       ├── anti-slop-design/
+│       │   ├── README.md, SKILL.md
 │       │   ├── assets/
-│       │   │   ├── register-styles.php, register-scripts.php, enqueue-global.php, enqueue-blocks.php
-│       │   │   └── enqueue-templates.php, enqueue-editor.php, asset-version.php
-│       │   ├── editor/
-│       │   │   └── block-styles.php, editor-settings.php
-│       │   ├── rendering/
-│       │   │   └── editorial-queries.php, featured-articles.php, image-attributes.php
-│       │   └── integrations/
-│       │       ├── seo-presentation.php, affiliate-presentation.php, newsletter-presentation.php
-│       │       └── advertising-presentation.php
-│       └── languages/
-│           └── .gitkeep
+│       │   │   └── audit-report.json, design-contract.json, design-contract.md, nubya-contrast.txt
+│       │   ├── evidence/
+│       │   │   ├── README.md, bad-desktop.png, bad-mobile.png, browser-bad.json, browser-good.json, browser-tests.txt
+│       │   │   ├── contract-report.json, decision-cases-report.json, gallery-1440.png, gallery-375.png, good-desktop.png
+│       │   │   ├── good-mobile.png, unit-tests.txt
+│       │   │   └── decision-cases-report/
+│       │   │       └── co.json, ly.json, mo.json, ty.json, ui.json, ux.json
+│       │   ├── examples/
+│       │   │   ├── README.md, bad.html, contract-example.json, decision-cases.json, gallery.html, good.html
+│       │   │   ├── hero-tradeoff.json, patterns.md
+│       │   │   └── decision-cases/
+│       │   │       └── co.json, ly.json, mo.json, ty.json, ui-01.json, ui-02.json, ux.json
+│       │   ├── policies/
+│       │   │   ├── element-rules.json
+│       │   │   └── element-rules/
+│       │   │       ├── co.json, ly-01.json, ly-02.json, mo.json, ty.json, ui-01.json, ui-02.json, ui-03.json, ux-01.json
+│       │   │       └── ux-02.json
+│       │   ├── references/
+│       │   │   ├── decision-method.md, element-catalog.md, frontend-engineering.md, layout-composition.md, legacy-skill-v1.md
+│       │   │   ├── nubya-noor.md, quality-gates.md, research.md, typography.md, ux-interaction.md, visual-identity.md
+│       │   │   └── element-catalog/
+│       │   │       └── co.md, ly.md, mo.md, ty.md, ui.md, ux.md
+│       │   ├── scripts/
+│       │   │   └── browser_audit.py, check_contrast.py, design_policy.py
+│       │   └── tests/
+│       │       └── test_browser_fixtures.py, test_unit_policy.py
+│       ├── nubya-noor-theme/
+│       │   ├── README.md, SKILL.md
+│       │   ├── assets/
+│       │   │   └── adr-template.md, migration-checklist.md, nubya-release-report.json, task-contract.md, theme-json-base.json
+│       │   ├── evidence/
+│       │   │   └── README.md, release-empty.json, theme-static.json, unit-tests.txt
+│       │   ├── examples/
+│       │   │   ├── README.md
+│       │   │   └── theme-profile-fixture/
+│       │   │       ├── style.css, theme.json
+│       │   │       ├── parts/
+│       │   │       │   └── footer.html, header.html
+│       │   │       └── templates/
+│       │   │           └── 404.html, archive.html, front-page.html, home.html, index.html, page.html, search.html, single.html
+│       │   ├── policies/
+│       │   │   └── budget-desktop-ads-off.json, budget-mobile-ads-off.json, profile.json
+│       │   ├── references/
+│       │   │   ├── acceptance-and-migration.md, brand-and-tokens.md, editor-workflow.md, editorial-and-revenue.md
+│       │   │   └── implementation-plan.md, research.md, theme-spec.md
+│       │   ├── scripts/
+│       │   │   └── nubya_audit.py
+│       │   └── tests/
+│       │       └── test_nubya.py
+│       └── wordpress-blog-engineering/
+│           ├── README.md, SKILL.md
+│           ├── assets/
+│           │   └── release-report.json, technical-contract.md
+│           ├── evidence/
+│           │   ├── README.md, budget-bad.json, budget-good.json, decision-cases.json, html-bad.json, html-good.json
+│           │   └── php-lint.txt, release-empty.json, theme-static.json, unit-tests.txt
+│           ├── examples/
+│           │   ├── bad.html, decision-cases.json, good.html, lcp-facts.json, measurement-bad.json, measurement-good.json
+│           │   ├── recipes.md, recipes.php
+│           │   ├── decision-cases/
+│           │   │   └── arch.json, cache.json, db.json, mon.json, ops.json, perf.json, seo.json
+│           │   └── theme-fixture/
+│           │       ├── style.css, theme.json
+│           │       └── templates/
+│           │           └── index.html
+│           ├── policies/
+│           │   ├── budgets.json, release-gates.json, techniques.json
+│           │   └── techniques/
+│           │       └── arch.json, cache.json, db.json, mon.json, ops.json, perf.json, seo.json
+│           ├── references/
+│           │   ├── architecture.md, decision-method.md, editorial-templates.md, infrastructure.md, media.md, monetization.md
+│           │   └── performance.md, research.md, security-release.md, seo.md, technique-catalog.md, testing.md
+│           ├── scripts/
+│           │   └── wp_audit.py, wp_policy.py
+│           └── tests/
+│               └── test_audit.py, test_policy.py
+├── .github/
+│   └── workflows/
+│       ├── architecture.yml, frontend-tests.yml, integration-tests.yml, package-theme.yml, performance.yml
+│       └── php-quality.yml, unit-tests.yml
 ├── config/
-│   ├── architecture.json, quality-gates.json, performance-budget.json, line-limit.json
-│   └── supported-browsers.json, supported-versions.json
-├── tests/
-│   ├── unit/
-│   │   ├── theme-bootstrap-test.php, asset-version-test.php, asset-loading-test.php, image-attributes-test.php
-│   │   └── editorial-query-test.php, design-tokens-test.py
-│   ├── architecture/
-│   │   ├── file-size-test.py, directory-structure-test.py, template-reference-test.py
-│   │   ├── pattern-registration-test.py, theme-json-test.py, dependency-boundary-test.py
-│   │   └── asset-reference-test.py
-│   ├── integration/
-│   │   ├── template-resolution-test.php, query-loop-test.php, pagination-test.php, search-test.php
-│   │   └── editor-test.php, affiliate-test.php, plugin-compatibility-test.php
-│   ├── e2e/
-│   │   ├── homepage.spec.ts, article.spec.ts, category.spec.ts, search.spec.ts, navigation.spec.ts
-│   │   └── comparison-table.spec.ts, affiliate-links.spec.ts, newsletter.spec.ts, site-editor.spec.ts
-│   ├── accessibility/
-│   │   ├── contrast.spec.ts, keyboard.spec.ts, focus.spec.ts, semantic-html.spec.ts, reflow.spec.ts
-│   │   └── reduced-motion.spec.ts
-│   ├── responsive/
-│   │   └── mobile.spec.ts, tablet.spec.ts, desktop.spec.ts, content-stress.spec.ts
-│   ├── seo/
-│   │   ├── metadata.spec.ts, canonical.spec.ts, structured-data.spec.ts, crawlability.spec.ts
-│   │   └── pagination.spec.ts, indexability.spec.ts
-│   ├── performance/
-│   │   ├── resource-budget.spec.ts, image-loading.spec.ts, font-loading.spec.ts, layout-stability.spec.ts
-│   │   └── lighthouse.config.js
-│   ├── visual/
-│   │   ├── homepage.spec.ts, article.spec.ts, components.spec.ts
-│   │   └── screenshots/
-│   │       └── .gitkeep
-│   └── fixtures/
-│       ├── articles/
-│       │   └── .gitkeep
-│       ├── products/
-│       │   └── .gitkeep
-│       ├── images/
-│       │   └── .gitkeep
-│       └── wordpress/
-│           └── .gitkeep
-├── scripts/
-│   ├── validate.py, check-line-limit.py, check-theme-structure.py, check-theme-json.py, check-patterns.py
-│   ├── check-asset-references.py, check-design-tokens.py, check-performance-budget.py
-│   └── seed-test-content.php, build-theme.py, package-theme.py
+│   ├── architecture.json, line-limit.json, performance-budget.json, quality-gates.json, supported-browsers.json
+│   └── supported-versions.json
 ├── docs/
 │   ├── architecture/
-│   │   └── overview.md, dependency-rules.md, directory-conventions.md, wordpress-integration.md
+│   │   └── dependency-rules.md, directory-conventions.md, overview.md, wordpress-integration.md
+│   ├── decisions/
+│   │   └── ADR-001-block-theme.md, ADR-002-file-line-limit.md, ADR-003-design-tokens.md, ADR-004-asset-loading.md
 │   ├── design-system/
-│   │   └── visual-identity.md, typography.md, colors.md, spacing.md, grid.md, components.md, responsive.md
+│   │   └── colors.md, components.md, grid.md, responsive.md, spacing.md, typography.md, visual-identity.md
 │   ├── editorial/
-│   │   ├── article-types.md, content-blocks.md, comparison-tables.md, affiliate-components.md
-│   │   └── publishing-guide.md
+│   │   └── affiliate-components.md, article-types.md, comparison-tables.md, content-blocks.md, publishing-guide.md
 │   ├── performance/
-│   │   └── resource-budget.md, asset-loading.md, image-optimization.md, caching-strategy.md
-│   ├── testing/
-│   │   └── test-strategy.md, acceptance-criteria.md, quality-gates.md
-│   └── decisions/
-│       ├── ADR-001-block-theme.md, ADR-002-file-line-limit.md, ADR-003-design-tokens.md
-│       └── ADR-004-asset-loading.md
-└── .github/
-    └── workflows/
-        ├── architecture.yml, php-quality.yml, unit-tests.yml, integration-tests.yml, frontend-tests.yml
-        └── performance.yml, package-theme.yml
+│   │   └── asset-loading.md, caching-strategy.md, image-optimization.md, resource-budget.md
+│   └── testing/
+│       └── acceptance-criteria.md, quality-gates.md, test-strategy.md
+├── scripts/
+│   ├── build-theme.py, check-asset-references.py, check-design-tokens.py, check-line-limit.py, check-patterns.py
+│   ├── check-performance-budget.py, check-theme-json.py, check-theme-structure.py, package-theme.py
+│   └── seed-test-content.php, validate.py
+├── tests/
+│   ├── accessibility/
+│   │   ├── contrast.spec.ts, focus.spec.ts, keyboard.spec.ts, reduced-motion.spec.ts, reflow.spec.ts
+│   │   └── semantic-html.spec.ts
+│   ├── architecture/
+│   │   ├── asset-reference-test.py, dependency-boundary-test.py, directory-structure-test.py, file-size-test.py
+│   │   └── pattern-registration-test.py, template-reference-test.py, theme-json-test.py
+│   ├── e2e/
+│   │   ├── affiliate-links.spec.ts, article.spec.ts, category.spec.ts, comparison-table.spec.ts, homepage.spec.ts
+│   │   └── navigation.spec.ts, newsletter.spec.ts, search.spec.ts, site-editor.spec.ts
+│   ├── fixtures/
+│   │   ├── articles/
+│   │   │   └── .gitkeep
+│   │   ├── images/
+│   │   │   └── .gitkeep
+│   │   ├── products/
+│   │   │   └── .gitkeep
+│   │   └── wordpress/
+│   │       └── .gitkeep
+│   ├── integration/
+│   │   ├── affiliate-test.php, editor-test.php, pagination-test.php, plugin-compatibility-test.php
+│   │   └── query-loop-test.php, search-test.php, template-resolution-test.php
+│   ├── performance/
+│   │   ├── font-loading.spec.ts, image-loading.spec.ts, layout-stability.spec.ts, lighthouse.config.js
+│   │   └── resource-budget.spec.ts
+│   ├── responsive/
+│   │   └── content-stress.spec.ts, desktop.spec.ts, mobile.spec.ts, tablet.spec.ts
+│   ├── seo/
+│   │   ├── canonical.spec.ts, crawlability.spec.ts, indexability.spec.ts, metadata.spec.ts, pagination.spec.ts
+│   │   └── structured-data.spec.ts
+│   ├── unit/
+│   │   ├── asset-loading-test.php, asset-version-test.php, design-tokens-test.py, editorial-query-test.php
+│   │   └── image-attributes-test.php, theme-bootstrap-test.php
+│   └── visual/
+│       ├── article.spec.ts, components.spec.ts, homepage.spec.ts
+│       └── screenshots/
+│           └── .gitkeep
+└── theme/
+    └── nubya-noor/
+        ├── README.txt, functions.php, screenshot.png, style.css, theme.json
+        ├── assets/
+        │   ├── css/
+        │   │   ├── article/
+        │   │   │   ├── author.css, body.css, comments.css, header.css, headings.css, lists.css, metadata.css, quotations.css
+        │   │   │   └── references.css, related-posts.css, table-of-contents.css
+        │   │   ├── blocks/
+        │   │   │   ├── core-button.css, core-details.css, core-embed.css, core-gallery.css, core-image.css, core-navigation.css
+        │   │   │   ├── core-post-featured-image.css, core-post-template.css, core-post-title.css, core-query.css, core-quote.css
+        │   │   │   └── core-search.css, core-table.css
+        │   │   ├── components/
+        │   │   │   ├── ad-slot.css, breadcrumbs.css, buttons.css, comparison-table.css, disclosure.css, empty-state.css
+        │   │   │   ├── forms.css, links.css, newsletter.css, pagination.css, post-card-horizontal.css, post-card.css
+        │   │   │   └── product-card.css, product-shortlist.css, pros-cons.css, specifications.css
+        │   │   ├── editor/
+        │   │   │   └── editor-overrides.css, editor.css
+        │   │   ├── foundation/
+        │   │   │   └── accessibility.css, motion.css, reset.css, semantic-tokens.css, typography.css
+        │   │   ├── global/
+        │   │   │   └── footer.css, header.css, masthead.css, navigation.css, search.css
+        │   │   ├── layout/
+        │   │   │   └── container.css, editorial-grid.css, grid.css, manuscript.css, sidebar.css, split.css, stack.css
+        │   │   ├── media/
+        │   │   │   └── figures.css, galleries.css, illustrations.css, images.css, video.css
+        │   │   └── pages/
+        │   │       ├── archive.css, author.css, buying-guide.css, category.css, comparison.css, error-404.css, home.css
+        │   │       └── review.css, search.css, topic-hub.css, tutorial.css
+        │   ├── fonts/
+        │   │   └── .gitkeep
+        │   ├── icons/
+        │   │   └── .gitkeep
+        │   ├── images/
+        │   │   └── .gitkeep
+        │   └── js/
+        │       ├── article/
+        │       │   └── reading-progress.js, table-of-contents.js
+        │       ├── components/
+        │       │   └── comparison-table.js, gallery.js
+        │       ├── navigation/
+        │       │   └── mobile-menu.js
+        │       └── utilities/
+        │           └── dom.js, focus.js
+        ├── inc/
+        │   ├── bootstrap.php
+        │   ├── assets/
+        │   │   ├── asset-version.php, enqueue-blocks.php, enqueue-editor.php, enqueue-global.php, enqueue-templates.php
+        │   │   └── register-scripts.php, register-styles.php
+        │   ├── editor/
+        │   │   └── block-styles.php, editor-settings.php
+        │   ├── integrations/
+        │   │   ├── advertising-presentation.php, affiliate-presentation.php, newsletter-presentation.php
+        │   │   └── seo-presentation.php
+        │   ├── rendering/
+        │   │   └── editorial-queries.php, featured-articles.php, image-attributes.php
+        │   └── setup/
+        │       └── image-sizes.php, pattern-categories.php, theme-support.php, translations.php
+        ├── languages/
+        │   └── .gitkeep
+        ├── parts/
+        │   ├── archive-header.html, article-author.html, article-footer.html, article-header.html, article-meta.html
+        │   ├── article-navigation.html, comments.html, footer-navigation.html, footer.html, header.html, masthead.html
+        │   └── navigation.html, sidebar.html
+        ├── patterns/
+        │   ├── affiliate-disclosure.php, archive-empty.php, archive-grid.php, archive-list.php, archive-pagination.php
+        │   ├── article-conclusion.php, article-faq.php, article-introduction.php, article-key-takeaways.php
+        │   ├── article-methodology.php, article-references.php, article-related-posts.php, article-summary.php
+        │   ├── article-table-of-contents.php, editorial-grid.php, editorial-highlight.php, editorial-lead.php
+        │   ├── editorial-list.php, editorial-split.php, error-404.php, home-buying-guides.php, home-category-section.php
+        │   ├── home-editorial-grid.php, home-featured.php, home-latest-articles.php, home-newsletter.php
+        │   ├── home-secondary-stories.php, hub-article-list.php, hub-introduction.php, hub-topic-grid.php
+        │   ├── institutional-about.php, institutional-contact.php, institutional-editorial-policy.php
+        │   ├── layout-buying-guide.php, layout-comparison.php, layout-informational.php, layout-product-review.php
+        │   ├── layout-scientific.php, layout-tutorial.php, media-image-caption.php, media-image-comparison.php
+        │   ├── media-image-gallery.php, media-medical-illustration.php, media-video.php, post-card-compact.php
+        │   ├── post-card-horizontal.php, post-card.php, product-card-horizontal.php, product-card.php
+        │   ├── product-comparison-table.php, product-pros-cons.php, product-recommendation.php, product-shortlist.php
+        │   └── product-specifications.php, search-empty.php, search-results.php
+        └── templates/
+            ├── 404.html, archive.html, article-buying-guide.html, article-comparison.html, article-review.html
+            ├── article-tutorial.html, author.html, category.html, date.html, front-page.html, home.html, index.html
+            └── page.html, search.html, single.html, tag.html, topic-hub.html
 ```

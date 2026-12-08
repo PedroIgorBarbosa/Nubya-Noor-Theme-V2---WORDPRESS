@@ -1,0 +1,248 @@
+[
+  {
+    "id": "LY-01",
+    "name": "Hero centralizado",
+    "area": "layout",
+    "purpose": "Apresentar uma mensagem ou tarefa única.",
+    "requires": [
+      {
+        "fact": "single_message",
+        "description": "Há uma mensagem/tarefa dominante."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "short_copy",
+        "weight": 3,
+        "description": "Texto cabe em poucas linhas."
+      },
+      {
+        "fact": "presentation_context",
+        "weight": 2,
+        "description": "A página apresenta um assunto, não um acervo."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "competing_items",
+        "weight": 3,
+        "description": "Há várias entradas de conteúdo igualmente relevantes."
+      },
+      {
+        "fact": "pushes_content",
+        "weight": 3,
+        "description": "O hero adia acesso ao conteúdo principal."
+      }
+    ],
+    "do": "Página de lançamento com uma manchete clara e ação específica.",
+    "dont": "Home editorial com frase abstrata, dois botões e tela inteira antes dos artigos.",
+    "alternative": "Lead editorial, layout dividido ou busca em destaque.",
+    "verify": "Na primeira dobra, identificar a tarefa e chegar ao conteúdo; testar títulos longos.",
+    "evidence": "Anthropic; Tuch; NN/g; heurística contextual"
+  },
+  {
+    "id": "LY-02",
+    "name": "Grid modular / cards equivalentes",
+    "area": "layout",
+    "purpose": "Comparar ou navegar itens de importância semelhante.",
+    "requires": [
+      {
+        "fact": "comparable_items",
+        "description": "Itens têm papel e estrutura comparáveis."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "scanning",
+        "weight": 3,
+        "description": "Grade acelera leitura ou comparação."
+      },
+      {
+        "fact": "reusable_data",
+        "weight": 2,
+        "description": "Itens compartilham dados e estados."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "hierarchy_lost",
+        "weight": 3,
+        "description": "A grade esconde prioridades."
+      },
+      {
+        "fact": "chrome_redundant",
+        "weight": 2,
+        "description": "Bordas, fundo e sombra duplicam agrupamento."
+      }
+    ],
+    "do": "Catálogo com imagem, título, preço e ação consistente.",
+    "dont": "Home inteira convertida em doze cards com mesmo peso.",
+    "alternative": "Lista, grade hierárquica ou grupos abertos.",
+    "verify": "Comparar ordem e leitura, testar 0/1/muitos itens e conteúdo variável.",
+    "evidence": "Anthropic; NN/g; heurística contextual"
+  },
+  {
+    "id": "LY-03",
+    "name": "Grid hierárquico / assimétrico",
+    "area": "layout",
+    "purpose": "Expressar diferenças reais de prioridade.",
+    "requires": [
+      {
+        "fact": "priority_exists",
+        "description": "Existe uma diferença editorial/funcional real entre itens."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "scale_encodes_priority",
+        "weight": 3,
+        "description": "Área maior corresponde ao conteúdo mais importante."
+      },
+      {
+        "fact": "rhythm_improves",
+        "weight": 2,
+        "description": "A variação melhora o percurso de leitura."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "arbitrary_spans",
+        "weight": 3,
+        "description": "Tamanhos diferentes não codificam prioridade."
+      },
+      {
+        "fact": "mobile_order_conflict",
+        "weight": 3,
+        "description": "Ordem visual diverge da ordem lógica em mobile."
+      }
+    ],
+    "do": "Reportagem principal maior e duas complementares menores.",
+    "dont": "Destaques aleatórios alternando tamanhos apenas para parecer criativo.",
+    "alternative": "Grid regular com título de seção ou lista ordenada.",
+    "verify": "Verificar leitura em escala de cinza, DOM e rearranjo mobile.",
+    "evidence": "NN/g visual hierarchy; heurística contextual"
+  },
+  {
+    "id": "LY-04",
+    "name": "Bento grid",
+    "area": "layout",
+    "purpose": "Agrupar módulos de dimensões intrínsecas diferentes.",
+    "requires": [
+      {
+        "fact": "distinct_module_needs",
+        "description": "Módulos têm conteúdo ou função que pede tamanhos diferentes."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "efficient_overview",
+        "weight": 3,
+        "description": "A composição facilita visão geral."
+      },
+      {
+        "fact": "spans_meaningful",
+        "weight": 2,
+        "description": "Dimensões codificam prioridade ou função."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "arbitrary_spans",
+        "weight": 3,
+        "description": "Diferenças de tamanho são ornamentais."
+      },
+      {
+        "fact": "forced_truncation",
+        "weight": 3,
+        "description": "Blocos impõem cortes de conteúdo."
+      }
+    ],
+    "do": "Painel com gráfico amplo, estado compacto e lista proporcional.",
+    "dont": "Cinco cards promocionais com spans sorteados e textos comprimidos.",
+    "alternative": "Grid modular, lista ou dashboard por tarefas.",
+    "verify": "Testar conteúdo longo, resize, ordem de teclado e visualização.",
+    "evidence": "NN/g; heurística contextual; associação à IA não estabelecida"
+  },
+  {
+    "id": "LY-05",
+    "name": "Layout de jornal / múltiplas colunas",
+    "area": "layout",
+    "purpose": "Apresentar acervo editorial denso com organização clara.",
+    "requires": [
+      {
+        "fact": "editorial_density",
+        "description": "Acervo real exige apresentar vários conteúdos."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "distinct_sections",
+        "weight": 3,
+        "description": "Colunas refletem seções ou prioridades reais."
+      },
+      {
+        "fact": "reading_paths",
+        "weight": 2,
+        "description": "Leitores conseguem escolher trajetórias."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "lines_too_short",
+        "weight": 3,
+        "description": "Colunas prejudicam comprimento de linha."
+      },
+      {
+        "fact": "ornamental_rules",
+        "weight": 2,
+        "description": "Filetes decoram em vez de organizar."
+      }
+    ],
+    "do": "Portal de notícias com lead e seções distintas.",
+    "dont": "Site de serviço com aparência de jornal só para fugir de SaaS.",
+    "alternative": "Lead e lista ou grid de colunas mais amplo.",
+    "verify": "Testar legibilidade, navegação de leitura e mobile.",
+    "evidence": "Anthropic; NN/g; heurística contextual"
+  },
+  {
+    "id": "LY-06",
+    "name": "Split layout",
+    "area": "layout",
+    "purpose": "Relacionar informação e evidência visual.",
+    "requires": [
+      {
+        "fact": "related_halves",
+        "description": "As duas áreas são complementares."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "visual_explains",
+        "weight": 3,
+        "description": "A imagem/demonstração explica o texto."
+      },
+      {
+        "fact": "task_visible",
+        "weight": 2,
+        "description": "Tarefa principal continua visível."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "stock_decoration",
+        "weight": 3,
+        "description": "Imagem genérica não contribui."
+      },
+      {
+        "fact": "alternation_repeated",
+        "weight": 2,
+        "description": "A repetição de splits cria ritmo mecânico."
+      }
+    ],
+    "do": "Guia com imagem de técnica e explicação correspondente.",
+    "dont": "Seis seções alternadas de imagem stock e texto vago.",
+    "alternative": "Uma coluna, figura com legenda ou conteúdo lado a lado pontual.",
+    "verify": "Testar alinhamento, ordem mobile e significado da imagem.",
+    "evidence": "NN/g; heurística contextual"
+  }
+]

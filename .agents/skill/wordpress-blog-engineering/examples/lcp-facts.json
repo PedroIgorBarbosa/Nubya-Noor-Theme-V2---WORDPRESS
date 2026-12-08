@@ -1,0 +1,9 @@
+{
+  "lcp_image_identified": true,
+  "discoverable_html": true,
+  "lazy_on_lcp": false,
+  "broken_image": false,
+  "priority_delay_measured": true,
+  "single_candidate": true,
+  "competes_with_critical_assets": false
+}

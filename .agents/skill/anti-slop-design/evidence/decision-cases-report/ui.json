@@ -1,0 +1,152 @@
+[
+  {
+    "id": "UI-01-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-01-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-02-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-02-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-03-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-03-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-04-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-04-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-05-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-05-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-06-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-06-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-07-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-07-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-08-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-08-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-09-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-09-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-10-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-10-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-11-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-11-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-12-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-12-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-13-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-13-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-14-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-14-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UI-15-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UI-15-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  }
+]

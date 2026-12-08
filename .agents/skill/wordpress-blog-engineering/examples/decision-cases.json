@@ -1,0 +1,11 @@
+{
+  "parts": [
+    "decision-cases/arch.json",
+    "decision-cases/perf.json",
+    "decision-cases/cache.json",
+    "decision-cases/db.json",
+    "decision-cases/seo.json",
+    "decision-cases/mon.json",
+    "decision-cases/ops.json"
+  ]
+}

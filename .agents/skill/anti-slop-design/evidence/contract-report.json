@@ -1,0 +1,36 @@
+{
+  "valid": true,
+  "errors": [],
+  "decisions": [
+    {
+      "id": "archive-grid",
+      "rule_id": "LY-02",
+      "status": "USE",
+      "known_score": 5,
+      "possible_score": [
+        5,
+        5
+      ],
+      "failed_global": [],
+      "unknown_global": [],
+      "missing_requires": [],
+      "unknown_requires": [],
+      "unknown_weights": [],
+      "reasons": [
+        {
+          "fact": "scanning",
+          "weight": 3,
+          "reason": "Grade acelera leitura ou comparação."
+        },
+        {
+          "fact": "reusable_data",
+          "weight": 2,
+          "reason": "Itens compartilham dados e estados."
+        }
+      ],
+      "alternative": "Lista, grade hierárquica ou grupos abertos.",
+      "verification": "Comparar ordem e leitura, testar 0/1/muitos itens e conteúdo variável.",
+      "note": "Recomendação baseada nas premissas fornecidas; não certifica estética nem conformidade."
+    }
+  ]
+}

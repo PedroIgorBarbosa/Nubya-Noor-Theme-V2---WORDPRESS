@@ -1,0 +1,54 @@
+[
+  {
+    "id": "CACHE-PAGE",
+    "facts": {
+      "public_anonymous": true,
+      "bypass_configured": true,
+      "invalidation_plan": true,
+      "private_cache_leak": false,
+      "repeated_requests": true,
+      "php_db_load": true,
+      "dynamic_variants": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "CACHE-PAGE",
+    "facts": {
+      "public_anonymous": true,
+      "bypass_configured": true,
+      "invalidation_plan": true,
+      "private_cache_leak": true,
+      "repeated_requests": true,
+      "php_db_load": true,
+      "dynamic_variants": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "CACHE-OBJECT",
+    "facts": {
+      "hosting_support": true,
+      "invalidation_plan": true,
+      "shared_private_keys": false,
+      "db_bottleneck_measured": true,
+      "repeat_queries": true,
+      "memory_pressure": false,
+      "budget_pressure": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "CACHE-OBJECT",
+    "facts": {
+      "hosting_support": true,
+      "invalidation_plan": true,
+      "shared_private_keys": true,
+      "db_bottleneck_measured": true,
+      "repeat_queries": true,
+      "memory_pressure": false,
+      "budget_pressure": false
+    },
+    "expected": "BLOCK"
+  }
+]

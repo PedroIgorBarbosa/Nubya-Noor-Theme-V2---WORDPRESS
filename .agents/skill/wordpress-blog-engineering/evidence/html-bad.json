@@ -1,0 +1,18 @@
+{
+  "status": "FAIL",
+  "errors": [
+    "editorial H1 convention: expected one",
+    "missing html lang",
+    "canonical missing, duplicated or mismatched",
+    "unexpected noindex",
+    "image missing alt",
+    "lazy image also has high priority",
+    "declared LCP image lazy loaded",
+    "inert/unsafe anchor: #",
+    "affiliate link missing sponsored (kit policy): https://merchant.example/item",
+    "invalid JSON-LD syntax"
+  ],
+  "warnings": [
+    "image dimensions missing; verify CSS reservation"
+  ]
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "PERF-LCP",
+    "label": "Priorizar imagem LCP",
+    "required": [
+      "lcp_image_identified",
+      "discoverable_html"
+    ],
+    "blockers": [
+      "lazy_on_lcp",
+      "broken_image"
+    ],
+    "weights": {
+      "priority_delay_measured": 3,
+      "single_candidate": 2,
+      "competes_with_critical_assets": -3
+    },
+    "threshold": 2,
+    "alternative": "Corrigir descoberta/TTFB/render antes de preload",
+    "verification": "Trace por viewport, comparar LCP e waterfall",
+    "positive": "Uma imagem crítica sem lazy",
+    "negative": "Lazy em toda imagem ou high em todas"
+  },
+  {
+    "id": "PERF-LAZY",
+    "label": "Lazy loading de mídia",
+    "required": [
+      "offscreen",
+      "space_reserved"
+    ],
+    "blockers": [
+      "is_lcp",
+      "essential_hidden"
+    ],
+    "weights": {
+      "bandwidth_saving": 3,
+      "large_media": 2,
+      "scroll_delay": -3
+    },
+    "threshold": 2,
+    "alternative": "Carregamento normal / otimizar dimensões",
+    "verification": "Scroll, imagem visível, CLS",
+    "positive": "Lazy em fotos abaixo da dobra",
+    "negative": "Lazy no hero"
+  },
+  {
+    "id": "PERF-ASSET",
+    "label": "CSS/JS por bloco ou template",
+    "required": [
+      "dependency_map",
+      "version_compatible"
+    ],
+    "blockers": [
+      "breaks_control"
+    ],
+    "weights": {
+      "unused_bytes_measured": 3,
+      "conditional_use": 2,
+      "duplicates_css": -2
+    },
+    "threshold": 2,
+    "alternative": "Enqueue global pequeno e medido",
+    "verification": "HTML render, editor, waterfall",
+    "positive": "CSS de tabela só no uso",
+    "negative": "Deregister core globalmente"
+  },
+  {
+    "id": "PERF-FONT",
+    "label": "Preload de fonte",
+    "required": [
+      "font_licensed",
+      "above_fold_used"
+    ],
+    "blockers": [
+      "wrong_url_or_cors"
+    ],
+    "weights": {
+      "font_delay_measured": 3,
+      "small_woff2": 2,
+      "competes_with_lcp": -3
+    },
+    "threshold": 2,
+    "alternative": "Fallback métrico e carregamento normal",
+    "verification": "Waterfall, CLS, fonte bloqueada",
+    "positive": "Preload único crítico",
+    "negative": "Preload 12 variantes"
+  },
+  {
+    "id": "PERF-CDN",
+    "label": "CDN",
+    "required": [
+      "invalidation_plan",
+      "cost_known"
+    ],
+    "blockers": [
+      "private_cache_leak"
+    ],
+    "weights": {
+      "distance_latency": 3,
+      "origin_load": 2,
+      "operational_complexity": -2
+    },
+    "threshold": 2,
+    "alternative": "Cache local e ativos otimizados",
+    "verification": "TTFB/regiões, cache HIT/MISS",
+    "positive": "CDN mídia em público remoto",
+    "negative": "Cache edge de sessão"
+  }
+]

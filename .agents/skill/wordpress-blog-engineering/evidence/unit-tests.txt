@@ -1,0 +1,56 @@
+test_bad (test_audit.BudgetTests.test_bad) ... ok
+test_boolean_not_number (test_audit.BudgetTests.test_boolean_not_number) ... ok
+test_boundary (test_audit.BudgetTests.test_boundary) ... ok
+test_good (test_audit.BudgetTests.test_good) ... ok
+test_missing_evidence_source (test_audit.BudgetTests.test_missing_evidence_source) ... ok
+test_nan_invalid (test_audit.BudgetTests.test_nan_invalid) ... ok
+test_negative_invalid (test_audit.BudgetTests.test_negative_invalid) ... ok
+test_profile_mismatch (test_audit.BudgetTests.test_profile_mismatch) ... ok
+test_run_count (test_audit.BudgetTests.test_run_count) ... ok
+test_unknown (test_audit.BudgetTests.test_unknown) ... ok
+test_bad (test_audit.HtmlTests.test_bad) ... ok
+test_good (test_audit.HtmlTests.test_good) ... ok
+test_host_matching (test_audit.HtmlTests.test_host_matching) ... ok
+test_http_404_expected (test_audit.HtmlTests.test_http_404_expected) ... ok
+test_http_404_unexpected (test_audit.HtmlTests.test_http_404_unexpected) ... ok
+test_http_missing (test_audit.HtmlTests.test_http_missing) ... ok
+test_lang_missing (test_audit.HtmlTests.test_lang_missing) ... ok
+test_lazy_high (test_audit.HtmlTests.test_lazy_high) ... ok
+test_lcp_missing (test_audit.HtmlTests.test_lcp_missing) ... ok
+test_missing_dimensions_review (test_audit.HtmlTests.test_missing_dimensions_review) ... ok
+test_optional_noindex_header_review (test_audit.HtmlTests.test_optional_noindex_header_review) ... ok
+test_search_noindex (test_audit.HtmlTests.test_search_noindex) ... ok
+test_critical_na (test_audit.ReleaseTests.test_critical_na) ... ok
+test_critical_not_run (test_audit.ReleaseTests.test_critical_not_run) ... ok
+test_empty_blocked (test_audit.ReleaseTests.test_empty_blocked) ... ok
+test_field_fail_review (test_audit.ReleaseTests.test_field_fail_review) ... ok
+test_field_pass_no_evidence (test_audit.ReleaseTests.test_field_pass_no_evidence) ... ok
+test_gate_pass_no_evidence (test_audit.ReleaseTests.test_gate_pass_no_evidence) ... ok
+test_optional_na_no_evidence (test_audit.ReleaseTests.test_optional_na_no_evidence) ... ok
+test_optional_na_with_evidence (test_audit.ReleaseTests.test_optional_na_with_evidence) ... ok
+test_staging_pass_field_pending (test_audit.ReleaseTests.test_staging_pass_field_pending) ... ok
+test_duplicate_palette (test_audit.ThemeTests.test_duplicate_palette) ... ok
+test_good (test_audit.ThemeTests.test_good) ... ok
+test_invalid_version_type (test_audit.ThemeTests.test_invalid_version_type) ... ok
+test_missing_index (test_audit.ThemeTests.test_missing_index) ... ok
+test_old_wp (test_audit.ThemeTests.test_old_wp) ... ok
+test_php_in_template (test_audit.ThemeTests.test_php_in_template) ... ok
+test_schema_mismatch (test_audit.ThemeTests.test_schema_mismatch) ... ok
+test_trunk_review (test_audit.ThemeTests.test_trunk_review) ... ok
+test_all_cases (test_policy.PolicyTests.test_all_cases) ... ok
+test_avoid_when_no_benefit (test_policy.PolicyTests.test_avoid_when_no_benefit) ... ok
+test_blocker_overrides_unknown (test_policy.PolicyTests.test_blocker_overrides_unknown) ... ok
+test_catalog (test_policy.PolicyTests.test_catalog) ... ok
+test_false_required (test_policy.PolicyTests.test_false_required) ... ok
+test_nonobject_rejected (test_policy.PolicyTests.test_nonobject_rejected) ... ok
+test_numeric_fact_rejected (test_policy.PolicyTests.test_numeric_fact_rejected) ... ok
+test_unknown_blocker (test_policy.PolicyTests.test_unknown_blocker) ... ok
+test_unknown_fact_rejected (test_policy.PolicyTests.test_unknown_fact_rejected) ... ok
+test_unknown_required (test_policy.PolicyTests.test_unknown_required) ... ok
+test_unknown_weight_crosses_threshold (test_policy.PolicyTests.test_unknown_weight_crosses_threshold) ... ok
+test_use_even_uncertain_noncritical (test_policy.PolicyTests.test_use_even_uncertain_noncritical) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 0.012s
+
+OK

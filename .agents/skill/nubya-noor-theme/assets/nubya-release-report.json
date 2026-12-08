@@ -1,0 +1,73 @@
+{
+  "environment": "",
+  "reviewer": "",
+  "ads_state": "disabled",
+  "gates": {
+    "brand_and_typography_approved": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "site_editor_operator_test": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "legacy_content_preserved": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "url_metadata_diff": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "affiliate_integration": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "ads_profile_verified": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "migration_rollback": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "editorial_truthfulness": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    }
+  },
+  "ratings": {
+    "performance": {
+      "score": null,
+      "evidence": ""
+    },
+    "seo": {
+      "score": null,
+      "evidence": ""
+    },
+    "editorial_ux": {
+      "score": null,
+      "evidence": ""
+    },
+    "ui_identity": {
+      "score": null,
+      "evidence": ""
+    },
+    "editability": {
+      "score": null,
+      "evidence": ""
+    },
+    "accessibility": {
+      "score": null,
+      "evidence": ""
+    },
+    "security": {
+      "score": null,
+      "evidence": ""
+    },
+    "maintainability": {
+      "score": null,
+      "evidence": ""
+    }
+  }
+}

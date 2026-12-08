@@ -1,0 +1,19 @@
+{
+  "profile": "initial-mobile-no-ads",
+  "environment": "SYNTHETIC FIXTURE ONLY",
+  "source": "fixture values, not measured",
+  "runs": 3,
+  "aggregation": "median",
+  "metrics": {
+    "html_bytes": 24000,
+    "theme_css_bytes": 14000,
+    "theme_js_bytes": null,
+    "font_bytes": 90000,
+    "lcp_image_bytes": 82000,
+    "initial_transfer_bytes": 340000,
+    "initial_requests": 20,
+    "lcp_ms": 3000,
+    "cls": 0.18,
+    "tbt_ms": 90
+  }
+}

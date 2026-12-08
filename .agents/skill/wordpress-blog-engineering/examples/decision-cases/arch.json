@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ARCH-BLOCK",
+    "facts": {
+      "wp_compatible": true,
+      "integrations_compatible": true,
+      "content_loss": false,
+      "editor_priority": true,
+      "core_blocks_fit": true,
+      "legacy_constraints": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "ARCH-BLOCK",
+    "facts": {
+      "wp_compatible": true,
+      "integrations_compatible": true,
+      "content_loss": true,
+      "editor_priority": true,
+      "core_blocks_fit": true,
+      "legacy_constraints": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "ARCH-HEADLESS",
+    "facts": {
+      "preview_plan": true,
+      "seo_plan": true,
+      "maintainer_available": true,
+      "content_loss": false,
+      "measured_frontend_need": true,
+      "multiple_channels": true,
+      "budget_pressure": false,
+      "editor_friction": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "ARCH-HEADLESS",
+    "facts": {
+      "preview_plan": true,
+      "seo_plan": true,
+      "maintainer_available": true,
+      "content_loss": true,
+      "measured_frontend_need": true,
+      "multiple_channels": true,
+      "budget_pressure": false,
+      "editor_friction": false
+    },
+    "expected": "BLOCK"
+  }
+]

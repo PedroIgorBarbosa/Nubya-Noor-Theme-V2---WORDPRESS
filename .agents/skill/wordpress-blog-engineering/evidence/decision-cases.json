@@ -1,0 +1,222 @@
+{
+  "total": 36,
+  "passed": 36,
+  "results": [
+    {
+      "id": "ARCH-BLOCK",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "ARCH-BLOCK",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "ARCH-HEADLESS",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "ARCH-HEADLESS",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "PERF-LCP",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "PERF-LCP",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "PERF-LAZY",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "PERF-LAZY",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "PERF-ASSET",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "PERF-ASSET",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "PERF-FONT",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "PERF-FONT",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "PERF-CDN",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "PERF-CDN",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "CACHE-PAGE",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "CACHE-PAGE",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "CACHE-OBJECT",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "CACHE-OBJECT",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "DB-QUERY",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "DB-QUERY",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "SEO-OWNER",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "SEO-OWNER",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "SEO-PAGINATION",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "SEO-PAGINATION",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "SEO-SCHEMA",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "SEO-SCHEMA",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "MON-AFFILIATE",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "MON-AFFILIATE",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "MON-ADS",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "MON-ADS",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "MON-NEWSLETTER",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "MON-NEWSLETTER",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "OPS-MIGRATION",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "OPS-MIGRATION",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    },
+    {
+      "id": "OPS-SEARCH",
+      "expected": "USE",
+      "actual": "USE",
+      "pass": true
+    },
+    {
+      "id": "OPS-SEARCH",
+      "expected": "BLOCK",
+      "actual": "BLOCK",
+      "pass": true
+    }
+  ]
+}

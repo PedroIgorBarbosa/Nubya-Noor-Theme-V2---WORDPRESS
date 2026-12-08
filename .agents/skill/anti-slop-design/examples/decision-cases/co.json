@@ -1,0 +1,74 @@
+[
+  {
+    "id": "CO-01-good",
+    "rule_id": "CO-01",
+    "context": "Identidade Ruby fixa; cor de categoria usada junto de nome.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "color_has_function": true,
+      "supports_navigation": true,
+      "neutral_base": true,
+      "palette_noise": false,
+      "brand_confusion": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "CO-01-bad",
+    "rule_id": "CO-01",
+    "context": "Um pastel aleatório para cada card.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "color_has_function": false,
+      "supports_navigation": false,
+      "neutral_base": false,
+      "palette_noise": true,
+      "brand_confusion": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "CO-02-good",
+    "rule_id": "CO-02",
+    "context": "Roxo de identidade já estabelecida ou verde ácido em projeto esportivo deliberado.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "palette_fits_brief": true,
+      "approved_identity": true,
+      "subject_relevance": true,
+      "template_default": false,
+      "media_conflict": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "CO-02-bad",
+    "rule_id": "CO-02",
+    "context": "Trocar roxo por terracota automaticamente em qualquer site.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "palette_fits_brief": false,
+      "approved_identity": false,
+      "subject_relevance": false,
+      "template_default": true,
+      "media_conflict": true
+    },
+    "expected": "REPLACE"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "project": "",
+  "route": "",
+  "audience": "",
+  "primary_task": "",
+  "content_source": "",
+  "direction": "",
+  "layout": "",
+  "identity": "",
+  "test_plan": "",
+  "decisions": [
+    {
+      "id": "",
+      "rule_id": "",
+      "scope": "",
+      "purpose": "",
+      "alternative": "",
+      "justification": "",
+      "verification": "",
+      "choice": "review",
+      "facts": {},
+      "evidence": {}
+    }
+  ]
+}

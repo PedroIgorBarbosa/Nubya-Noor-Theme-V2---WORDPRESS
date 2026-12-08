@@ -1,0 +1,10 @@
+{
+  "status": "FAIL",
+  "errors": [
+    "lcp_ms 3000 exceeds 2500",
+    "cls 0.18 exceeds 0.1"
+  ],
+  "warnings": [
+    "not measured: theme_js_bytes"
+  ]
+}

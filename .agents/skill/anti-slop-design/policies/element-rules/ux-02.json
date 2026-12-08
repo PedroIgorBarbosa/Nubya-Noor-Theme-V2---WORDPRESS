@@ -1,0 +1,43 @@
+[
+  {
+    "id": "UX-07",
+    "name": "Formulário / validação e feedback",
+    "area": "ux",
+    "purpose": "Permitir entrada e ação com recuperação de erros.",
+    "requires": [
+      {
+        "fact": "real_form_need",
+        "description": "Há entrada que precisa ser coletada para tarefa real."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "labels_help",
+        "weight": 3,
+        "description": "Rótulos e restrições orientam entrada."
+      },
+      {
+        "fact": "feedback_clear",
+        "weight": 2,
+        "description": "Estado e recuperação são explícitos."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "fake_success",
+        "weight": 3,
+        "description": "Sucesso é exibido sem confirmação real."
+      },
+      {
+        "fact": "unneeded_fields",
+        "weight": 2,
+        "description": "Coleta dados além do necessário."
+      }
+    ],
+    "do": "Email com rótulo, erro claro, consentimento e retorno do servidor.",
+    "dont": "Newsletter decorativa que sempre diz sucesso.",
+    "alternative": "Link a serviço real ou retirar até existir integração.",
+    "verify": "Testar entrada inválida, rede, envio duplicado, sucesso e erro.",
+    "evidence": "Nielsen; W3C; heurística contextual"
+  }
+]

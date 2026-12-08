@@ -1,0 +1,16 @@
+test_bad_detectable_failures (test_browser_fixtures.BrowserFixtures.test_bad_detectable_failures) ... ok
+test_bad_search_behavior (test_browser_fixtures.BrowserFixtures.test_bad_search_behavior) ... ok
+test_clear_resets (test_browser_fixtures.BrowserFixtures.test_clear_resets) ... ok
+test_content_stress (test_browser_fixtures.BrowserFixtures.test_content_stress) ... ok
+test_filter_and_state (test_browser_fixtures.BrowserFixtures.test_filter_and_state) ... ok
+test_good_layout_all_widths (test_browser_fixtures.BrowserFixtures.test_good_layout_all_widths) ... ok
+test_keyboard_details (test_browser_fixtures.BrowserFixtures.test_keyboard_details) ... ok
+test_keyboard_focus_visible (test_browser_fixtures.BrowserFixtures.test_keyboard_focus_visible) ... ok
+test_links_real (test_browser_fixtures.BrowserFixtures.test_links_real) ... ok
+test_search_empty (test_browser_fixtures.BrowserFixtures.test_search_empty) ... ok
+test_search_real (test_browser_fixtures.BrowserFixtures.test_search_real) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.635s
+
+OK

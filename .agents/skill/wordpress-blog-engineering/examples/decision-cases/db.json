@@ -1,0 +1,28 @@
+[
+  {
+    "id": "DB-QUERY",
+    "facts": {
+      "query_scope_known": true,
+      "reset_postdata_if_needed": true,
+      "breaks_pagination": false,
+      "unbounded_query": false,
+      "bounded_results": true,
+      "uses_native_api": true,
+      "heavy_meta_query": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "DB-QUERY",
+    "facts": {
+      "query_scope_known": true,
+      "reset_postdata_if_needed": true,
+      "breaks_pagination": true,
+      "unbounded_query": false,
+      "bounded_results": true,
+      "uses_native_api": true,
+      "heavy_meta_query": false
+    },
+    "expected": "BLOCK"
+  }
+]

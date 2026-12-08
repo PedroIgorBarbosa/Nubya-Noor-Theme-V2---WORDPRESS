@@ -1,0 +1,248 @@
+[
+  {
+    "id": "UI-01",
+    "name": "Card com superfície/borda",
+    "area": "ui",
+    "purpose": "Isolar unidade acionável ou informação que precisa de delimitação.",
+    "requires": [
+      {
+        "fact": "group_has_meaning",
+        "description": "Limite visual representa unidade real."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "independent_item",
+        "weight": 3,
+        "description": "Item tem ações/estado próprios."
+      },
+      {
+        "fact": "boundary_helps",
+        "weight": 2,
+        "description": "Borda facilita localizar o grupo."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "nested_cards",
+        "weight": 3,
+        "description": "Containers empilhados não adicionam informação."
+      },
+      {
+        "fact": "visual_noise",
+        "weight": 2,
+        "description": "Bordas competem com conteúdo."
+      }
+    ],
+    "do": "Card de reserva com detalhes e ação independente.",
+    "dont": "Parágrafo em card dentro de card dentro de seção.",
+    "alternative": "Agrupar por proximidade, whitespace ou lista.",
+    "verify": "Remover borda e comparar; testar navegação/ações.",
+    "evidence": "Gestalt; Anthropic; heurística contextual"
+  },
+  {
+    "id": "UI-02",
+    "name": "Borda arredondada",
+    "area": "ui",
+    "purpose": "Expressar materialidade, controles ou agrupamentos.",
+    "requires": [
+      {
+        "fact": "radius_has_role",
+        "description": "Raio tem função ou relação clara com linguagem da marca."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "touch_control",
+        "weight": 2,
+        "description": "Forma ajuda a reconhecer controle."
+      },
+      {
+        "fact": "brand_geometry",
+        "weight": 3,
+        "description": "Geometria faz parte da identidade aprovada."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "uniform_radius",
+        "weight": 2,
+        "description": "Mesmo raio em todos os elementos sem escala."
+      },
+      {
+        "fact": "cropping_harms",
+        "weight": 3,
+        "description": "Recorte prejudica conteúdo ou foco."
+      }
+    ],
+    "do": "Controles com raio moderado e fotos retangulares numa revista.",
+    "dont": "Todos os cards, imagens, tabelas e inputs com 24px de raio.",
+    "alternative": "Raio por papel; geometria reta quando adequada.",
+    "verify": "Auditar tokens de raio, recorte e foco.",
+    "evidence": "Anthropic; heurística contextual"
+  },
+  {
+    "id": "UI-03",
+    "name": "Pill / chip",
+    "area": "ui",
+    "purpose": "Representar seleção, filtro, tag curta ou estado compacto.",
+    "requires": [
+      {
+        "fact": "compact_role",
+        "description": "Elemento é filtro, tag curta, estado ou escolha segmentada."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "selection_visible",
+        "weight": 3,
+        "description": "Estado selecionado é reconhecível."
+      },
+      {
+        "fact": "short_labels",
+        "weight": 2,
+        "description": "Rótulos são curtos e estáveis."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "pill_everywhere",
+        "weight": 2,
+        "description": "Ações e textos viram cápsulas indistintamente."
+      },
+      {
+        "fact": "wrapping_breaks",
+        "weight": 3,
+        "description": "Quebra de linha ou truncamento prejudica leitura."
+      }
+    ],
+    "do": "Filtros selecionáveis com aria-pressed e nome claro.",
+    "dont": "Todo link, preço e parágrafo embalado em cápsulas.",
+    "alternative": "Link sublinhado, botão retangular, texto ou checkbox.",
+    "verify": "Testar estado por teclado, sem cor e rótulos longos.",
+    "evidence": "Anthropic; Nielsen; heurística contextual"
+  },
+  {
+    "id": "UI-04",
+    "name": "Badge / etiqueta",
+    "area": "ui",
+    "purpose": "Comunicar estado, classe, restrição ou atributo verificável.",
+    "requires": [
+      {
+        "fact": "meaningful_label",
+        "description": "Etiqueta expressa informação necessária e verdadeira."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "fast_scan",
+        "weight": 3,
+        "description": "Estado precisa ser percebido rapidamente."
+      },
+      {
+        "fact": "consistent_taxonomy",
+        "weight": 2,
+        "description": "Etiqueta pertence a taxonomia estável."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "repeated_label",
+        "weight": 2,
+        "description": "Repete título, descrição ou outra etiqueta."
+      },
+      {
+        "fact": "badge_crowding",
+        "weight": 3,
+        "description": "Muitas etiquetas competem entre si."
+      }
+    ],
+    "do": "Fora de estoque, patrocínio identificado ou categoria útil.",
+    "dont": "PREMIUM, HOT e TOP PICK sem evidência em todos os cards.",
+    "alternative": "Texto comum, metadado discreto ou remover.",
+    "verify": "Verificar origem da informação, contraste e redundância.",
+    "evidence": "Anthropic; Nielsen; heurística contextual"
+  },
+  {
+    "id": "UI-05",
+    "name": "Eyebrow / supertítulo",
+    "area": "ui",
+    "purpose": "Situar conteúdo em uma seção ou taxonomia necessária.",
+    "requires": [
+      {
+        "fact": "adds_context",
+        "description": "Rótulo agrega informação não presente no título."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "disambiguates",
+        "weight": 3,
+        "description": "Ajuda a distinguir assuntos ou locais."
+      },
+      {
+        "fact": "editorial_rubric",
+        "weight": 2,
+        "description": "Faz parte de classificação editorial real."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "all_sections",
+        "weight": 2,
+        "description": "É repetido acima de praticamente todo título."
+      },
+      {
+        "fact": "redundant_copy",
+        "weight": 3,
+        "description": "É genérico ou repete a manchete."
+      }
+    ],
+    "do": "Nome da editoria acima de uma matéria de categoria ambígua.",
+    "dont": "THE EXPERIENCE acima de cada seção institucional.",
+    "alternative": "Título direto ou breadcrumb quando necessário.",
+    "verify": "Ler sem etiqueta; se nada mudar, remover.",
+    "evidence": "Anthropic; heurística contextual"
+  },
+  {
+    "id": "UI-06",
+    "name": "Numeração de itens",
+    "area": "ui",
+    "purpose": "Representar sequência, ranking ou posição de referência.",
+    "requires": [
+      {
+        "fact": "ordered_meaning",
+        "description": "Ordem tem significado real e verificável."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "sequence_needed",
+        "weight": 3,
+        "description": "Usuário precisa seguir etapas."
+      },
+      {
+        "fact": "reference_needed",
+        "weight": 2,
+        "description": "Posição facilita discussão ou comparação."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "ornamental_numbers",
+        "weight": 3,
+        "description": "Números inventam sequência."
+      },
+      {
+        "fact": "ranking_misleading",
+        "weight": 3,
+        "description": "Ordem parece recomendar sem critérios."
+      }
+    ],
+    "do": "Passos de aplicação e ranking com metodologia.",
+    "dont": "01/02/03 em benefícios independentes.",
+    "alternative": "Lista sem ordenação ou subtítulos.",
+    "verify": "Reordenar mentalmente; verificar se significado muda.",
+    "evidence": "Anthropic; HTML semântico; heurística contextual"
+  }
+]

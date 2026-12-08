@@ -1,0 +1,58 @@
+[
+  {
+    "id": "OPS-MIGRATION",
+    "facts": {
+      "backup_verified": true,
+      "staging_validated": true,
+      "rollback_plan": true,
+      "authorization": true,
+      "url_loss": false,
+      "content_loss": false,
+      "editor_gain": true,
+      "regression_tests_pass": true,
+      "unresolved_overrides": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "OPS-MIGRATION",
+    "facts": {
+      "backup_verified": true,
+      "staging_validated": true,
+      "rollback_plan": true,
+      "authorization": true,
+      "url_loss": true,
+      "content_loss": false,
+      "editor_gain": true,
+      "regression_tests_pass": true,
+      "unresolved_overrides": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "OPS-SEARCH",
+    "facts": {
+      "corpus_known": true,
+      "index_sync_plan": true,
+      "private_data_indexed": false,
+      "relevance_problem_measured": true,
+      "latency_problem_measured": true,
+      "budget_pressure": false,
+      "ops_complexity": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "OPS-SEARCH",
+    "facts": {
+      "corpus_known": true,
+      "index_sync_plan": true,
+      "private_data_indexed": true,
+      "relevance_problem_measured": true,
+      "latency_problem_measured": true,
+      "budget_pressure": false,
+      "ops_complexity": false
+    },
+    "expected": "BLOCK"
+  }
+]

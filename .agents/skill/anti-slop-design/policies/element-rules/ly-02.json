@@ -1,0 +1,43 @@
+[
+  {
+    "id": "LY-07",
+    "name": "Hero de tela inteira / grandes vazios",
+    "area": "layout",
+    "purpose": "Criar momento imersivo quando a experiência é o conteúdo.",
+    "requires": [
+      {
+        "fact": "immersion_is_goal",
+        "description": "A imersão é um objetivo explícito."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "visual_story",
+        "weight": 3,
+        "description": "A imagem/momento sustenta narrativa."
+      },
+      {
+        "fact": "clear_next_step",
+        "weight": 2,
+        "description": "Próxima ação está evidente."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "task_delayed",
+        "weight": 3,
+        "description": "Acesso à tarefa principal atrasa."
+      },
+      {
+        "fact": "weak_content",
+        "weight": 3,
+        "description": "Espaço mascara falta de conteúdo."
+      }
+    ],
+    "do": "Exposição digital com obra em destaque e acesso claro ao catálogo.",
+    "dont": "Blog com slogan de 10 palavras ocupando 100vh.",
+    "alternative": "Hero de altura intrínseca e conteúdo visível.",
+    "verify": "Testar viewport baixo, zoom, primeira dobra e scroll.",
+    "evidence": "Tuch; NN/g; heurística contextual"
+  }
+]

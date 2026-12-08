@@ -1,0 +1,48 @@
+{
+  "target": "examples/good.html",
+  "scope": "Triagem parcial DOM/viewport; revisar achados e executar testes manuais/E2E. Não certifica acessibilidade ou estética.",
+  "results": [
+    {
+      "viewport": 320,
+      "scroll_width": 320,
+      "findings": [],
+      "requested_width": 320,
+      "page_errors": []
+    },
+    {
+      "viewport": 375,
+      "scroll_width": 375,
+      "findings": [],
+      "requested_width": 375,
+      "page_errors": []
+    },
+    {
+      "viewport": 768,
+      "scroll_width": 768,
+      "findings": [],
+      "requested_width": 768,
+      "page_errors": []
+    },
+    {
+      "viewport": 1024,
+      "scroll_width": 1024,
+      "findings": [],
+      "requested_width": 1024,
+      "page_errors": []
+    },
+    {
+      "viewport": 1440,
+      "scroll_width": 1440,
+      "findings": [],
+      "requested_width": 1440,
+      "page_errors": []
+    },
+    {
+      "viewport": 1920,
+      "scroll_width": 1920,
+      "findings": [],
+      "requested_width": 1920,
+      "page_errors": []
+    }
+  ]
+}

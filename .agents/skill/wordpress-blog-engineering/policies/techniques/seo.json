@@ -1,0 +1,67 @@
+[
+  {
+    "id": "SEO-OWNER",
+    "label": "Proprietário único de SEO",
+    "required": [
+      "owner_identified",
+      "url_inventory"
+    ],
+    "blockers": [
+      "duplicate_canonical",
+      "blocks_required_indexing"
+    ],
+    "weights": {
+      "plugin_integrates": 3,
+      "metadata_preserved": 2,
+      "migration_complexity": -2
+    },
+    "threshold": 2,
+    "alternative": "Preservar sistema atual e remover duplicidade",
+    "verification": "HTML/status/sitemap antes/depois",
+    "positive": "Plugin único de canonical",
+    "negative": "Tema + plugin com JSON-LD duplicado"
+  },
+  {
+    "id": "SEO-PAGINATION",
+    "label": "Paginação rastreável",
+    "required": [
+      "real_urls",
+      "distinct_content"
+    ],
+    "blockers": [
+      "all_canonical_to_page1"
+    ],
+    "weights": {
+      "large_archive": 3,
+      "navigation_needed": 2,
+      "too_many_thin_pages": -2
+    },
+    "threshold": 2,
+    "alternative": "Arquivo consolidado ou paginação nativa",
+    "verification": "Rota p2/p3, links, canonical/status",
+    "positive": "Links page/2",
+    "negative": "Infinite scroll único sem URL"
+  },
+  {
+    "id": "SEO-SCHEMA",
+    "label": "Article schema",
+    "required": [
+      "truthful_metadata",
+      "owner_identified"
+    ],
+    "blockers": [
+      "invented_ratings",
+      "duplicate_markup"
+    ],
+    "weights": {
+      "article_content": 3,
+      "matches_visible": 2,
+      "unsupported_type": -3
+    },
+    "threshold": 2,
+    "alternative": "Markup simples/omitir schema inadequado",
+    "verification": "JSON-LD e Rich Results",
+    "positive": "BlogPosting com autor real",
+    "negative": "Fake ratings"
+  }
+]

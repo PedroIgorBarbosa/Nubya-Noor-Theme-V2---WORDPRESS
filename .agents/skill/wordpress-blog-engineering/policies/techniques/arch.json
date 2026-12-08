@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ARCH-BLOCK",
+    "label": "Tema de blocos",
+    "required": [
+      "wp_compatible",
+      "integrations_compatible"
+    ],
+    "blockers": [
+      "content_loss"
+    ],
+    "weights": {
+      "editor_priority": 3,
+      "core_blocks_fit": 2,
+      "legacy_constraints": -3
+    },
+    "threshold": 2,
+    "alternative": "Tema clássico/híbrido compatível",
+    "verification": "Salvar/editar/exportar templates no WP real",
+    "positive": "Site Editor com padrões reutilizáveis",
+    "negative": "Forçar blocos sem verificar plugin legado"
+  },
+  {
+    "id": "ARCH-HEADLESS",
+    "label": "Headless",
+    "required": [
+      "preview_plan",
+      "seo_plan",
+      "maintainer_available"
+    ],
+    "blockers": [
+      "content_loss"
+    ],
+    "weights": {
+      "measured_frontend_need": 4,
+      "multiple_channels": 2,
+      "budget_pressure": -3,
+      "editor_friction": -2
+    },
+    "threshold": 2,
+    "alternative": "Tema nativo SSR",
+    "verification": "Preview, SEO, cache e operação ponta a ponta",
+    "positive": "Distribuição multicanal comprovada",
+    "negative": "Headless apenas por moda"
+  }
+]

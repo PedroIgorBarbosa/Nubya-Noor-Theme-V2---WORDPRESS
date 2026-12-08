@@ -1,0 +1,72 @@
+[
+  {
+    "id": "UX-01-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UX-01-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UX-02-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UX-02-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UX-03-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UX-03-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UX-04-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UX-04-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UX-05-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UX-05-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UX-06-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UX-06-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "UX-07-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "UX-07-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  }
+]

@@ -1,0 +1,166 @@
+[
+  {
+    "id": "TY-01",
+    "name": "Fonte comum de interface",
+    "area": "typography",
+    "purpose": "Garantir leitura, familiaridade e compatibilidade.",
+    "requires": [
+      {
+        "fact": "font_fits_role",
+        "description": "Família atende papel tipográfico com licença e suporte."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "legibility_verified",
+        "weight": 3,
+        "description": "Amostra real demonstra legibilidade."
+      },
+      {
+        "fact": "system_consistency",
+        "weight": 2,
+        "description": "Fonte mantém consistência e/ou reduz custo."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "generic_by_default",
+        "weight": 3,
+        "description": "Família foi escolhida sem avaliar alternativas."
+      },
+      {
+        "fact": "brand_mismatch",
+        "weight": 2,
+        "description": "Tipografia não reflete o projeto."
+      }
+    ],
+    "do": "Inter em sistema denso com métricas e consistência já estabelecidas.",
+    "dont": "Inter em toda marca porque é default do gerador.",
+    "alternative": "Comparar famílias sob conteúdo constante ou usar fallback nativo.",
+    "verify": "Checar pesos, licença, acentos, zoom e fonte bloqueada.",
+    "evidence": "Anthropic; evidência de defaults, não blacklist"
+  },
+  {
+    "id": "TY-02",
+    "name": "Fonte serifada expressiva / itálico",
+    "area": "typography",
+    "purpose": "Construir voz editorial ou destacar significado linguístico.",
+    "requires": [
+      {
+        "fact": "typographic_role",
+        "description": "Tratamento tem papel tipográfico ou semântico."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "editorial_fit",
+        "weight": 3,
+        "description": "A família combina com público e leitura."
+      },
+      {
+        "fact": "semantic_emphasis",
+        "weight": 2,
+        "description": "Itálico expressa ênfase real, citação ou título."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "random_word",
+        "weight": 3,
+        "description": "Palavra isolada muda sem motivo."
+      },
+      {
+        "fact": "luxury_formula",
+        "weight": 2,
+        "description": "Serifa + creme/terracota é imitação automática."
+      }
+    ],
+    "do": "Manchete editorial em Source Serif 4; itálico em nome de obra.",
+    "dont": "Um termo abstrato em itálico e vermelho em todo hero.",
+    "alternative": "Uma família e pesos coerentes; ênfase semântica.",
+    "verify": "Testar manchetes, parágrafos, fallback e hierarquia.",
+    "evidence": "Anthropic; heurística contextual"
+  },
+  {
+    "id": "TY-03",
+    "name": "Monoespaçada",
+    "area": "typography",
+    "purpose": "Alinhar caracteres e representar código ou dados apropriados.",
+    "requires": [
+      {
+        "fact": "fixed_width_benefit",
+        "description": "Largura fixa possui benefício funcional ou identidade explícita."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "code_or_ids",
+        "weight": 3,
+        "description": "Conteúdo é código, identificador ou registro técnico."
+      },
+      {
+        "fact": "alignment_needed",
+        "weight": 2,
+        "description": "Alinhamento de caracteres melhora leitura."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "decorative_mono",
+        "weight": 3,
+        "description": "Mono é aplicada a rótulos e datas só por estética."
+      },
+      {
+        "fact": "reading_density",
+        "weight": 2,
+        "description": "Prejudica leitura extensa ou compacta."
+      }
+    ],
+    "do": "Terminal, trecho de código e identificador de commit.",
+    "dont": "Eyebrows mono em maiúsculas em todo blog de beleza.",
+    "alternative": "Sans funcional com números tabulares.",
+    "verify": "Checar legibilidade, alinhamento e motivo do papel.",
+    "evidence": "Anthropic; heurística contextual"
+  },
+  {
+    "id": "TY-04",
+    "name": "Maiúsculas / tracking",
+    "area": "typography",
+    "purpose": "Representar abreviação, marca ou classificação breve.",
+    "requires": [
+      {
+        "fact": "short_justified_label",
+        "description": "Tratamento é curto e tem motivo editorial/funcional."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "acronym_or_brand",
+        "weight": 3,
+        "description": "Sigla ou marca possui grafia definida."
+      },
+      {
+        "fact": "brief_wayfinding",
+        "weight": 2,
+        "description": "Rótulo curto precisa de distinção."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "all_caps_everywhere",
+        "weight": 3,
+        "description": "Tratamento se repete indiscriminadamente."
+      },
+      {
+        "fact": "long_text",
+        "weight": 3,
+        "description": "Texto longo perde fluência."
+      }
+    ],
+    "do": "SKU, sigla e marca com capitalização aprovada.",
+    "dont": "Todo subtítulo em maiúsculas com tracking .3em.",
+    "alternative": "Sentence case e peso tipográfico adequado.",
+    "verify": "Testar leitura, truncamento, zoom e contraste.",
+    "evidence": "Anthropic; heurística contextual"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "required": [
+    "environment_inventory",
+    "compatibility_and_schema",
+    "php_and_static",
+    "wordpress_integration",
+    "editor_roundtrip",
+    "content_stress",
+    "functional_e2e",
+    "responsive_a11y",
+    "seo_http",
+    "security_privacy",
+    "cache_invalidation",
+    "performance_lab",
+    "visual_review",
+    "backup_rollback"
+  ],
+  "optional": [
+    "ads",
+    "newsletter",
+    "affiliate",
+    "analytics"
+  ]
+}

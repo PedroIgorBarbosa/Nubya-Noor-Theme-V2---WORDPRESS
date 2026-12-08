@@ -1,0 +1,78 @@
+[
+  {
+    "id": "SEO-OWNER",
+    "facts": {
+      "owner_identified": true,
+      "url_inventory": true,
+      "duplicate_canonical": false,
+      "blocks_required_indexing": false,
+      "plugin_integrates": true,
+      "metadata_preserved": true,
+      "migration_complexity": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "SEO-OWNER",
+    "facts": {
+      "owner_identified": true,
+      "url_inventory": true,
+      "duplicate_canonical": true,
+      "blocks_required_indexing": false,
+      "plugin_integrates": true,
+      "metadata_preserved": true,
+      "migration_complexity": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "SEO-PAGINATION",
+    "facts": {
+      "real_urls": true,
+      "distinct_content": true,
+      "all_canonical_to_page1": false,
+      "large_archive": true,
+      "navigation_needed": true,
+      "too_many_thin_pages": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "SEO-PAGINATION",
+    "facts": {
+      "real_urls": true,
+      "distinct_content": true,
+      "all_canonical_to_page1": true,
+      "large_archive": true,
+      "navigation_needed": true,
+      "too_many_thin_pages": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "SEO-SCHEMA",
+    "facts": {
+      "truthful_metadata": true,
+      "owner_identified": true,
+      "invented_ratings": false,
+      "duplicate_markup": false,
+      "article_content": true,
+      "matches_visible": true,
+      "unsupported_type": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "SEO-SCHEMA",
+    "facts": {
+      "truthful_metadata": true,
+      "owner_identified": true,
+      "invented_ratings": true,
+      "duplicate_markup": false,
+      "article_content": true,
+      "matches_visible": true,
+      "unsupported_type": false
+    },
+    "expected": "BLOCK"
+  }
+]

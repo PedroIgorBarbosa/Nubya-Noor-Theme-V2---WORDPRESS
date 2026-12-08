@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "errors": [],
+  "warnings": [],
+  "scope": "static profile check only; does not validate WP rendering or editor"
+}

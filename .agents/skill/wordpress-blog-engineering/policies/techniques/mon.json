@@ -1,0 +1,71 @@
+[
+  {
+    "id": "MON-AFFILIATE",
+    "label": "Link afiliado",
+    "required": [
+      "real_destination",
+      "disclosure",
+      "network_terms_checked"
+    ],
+    "blockers": [
+      "misleading_price",
+      "unqualified_paid_link"
+    ],
+    "weights": {
+      "commercial_intent": 3,
+      "useful_comparison": 2,
+      "distracts_reading": -2
+    },
+    "threshold": 2,
+    "alternative": "Link editorial/omitir preço",
+    "verification": "Links, sponsored, disclosure, data e fonte",
+    "positive": "Produto com rel sponsored",
+    "negative": "Preço e desconto fabricados"
+  },
+  {
+    "id": "MON-ADS",
+    "label": "Slots de anúncio",
+    "required": [
+      "integration_active",
+      "consent_configured",
+      "space_reserved"
+    ],
+    "blockers": [
+      "covers_content",
+      "unauthorized_ads"
+    ],
+    "weights": {
+      "monetization_needed": 3,
+      "placement_validated": 2,
+      "cwv_regression": -4,
+      "interrupts_task": -3
+    },
+    "threshold": 2,
+    "alternative": "Adiar anúncio/posição abaixo da dobra",
+    "verification": "Fill/no-fill, consent, CLS, UX",
+    "positive": "Slot reservado abaixo da leitura inicial",
+    "negative": "Ads em overlay antes do texto"
+  },
+  {
+    "id": "MON-NEWSLETTER",
+    "label": "Newsletter",
+    "required": [
+      "handler_verified",
+      "privacy_configured"
+    ],
+    "blockers": [
+      "fake_success",
+      "pii_leak"
+    ],
+    "weights": {
+      "retention_goal": 3,
+      "valid_consent": 2,
+      "interrupts_reading": -2
+    },
+    "threshold": 2,
+    "alternative": "Omitir até integração real",
+    "verification": "Sucesso/erro reais, opt-out, cache",
+    "positive": "Form com backend e consentimento",
+    "negative": "Form sempre retorna sucesso"
+  }
+]

@@ -1,0 +1,10 @@
+# Monetização sem destruir a experiência
+
+## Afiliados
+Componentes de apresentação (cards, listas, tabelas) no tema; identidade dos produtos, links e regras de preço em core/plugin/serviço ou blocos persistentes. Nunca mostrar disponibilidade, preço, desconto, estrelas ou teste inventado. Siga termos da rede (incluindo regras de exibição de preço/imagem e data de atualização); se não houver fonte autorizada, omita preço e mostre ação apropriada. A declaração de afiliados deve ser clara e visível perto da recomendação, não só no rodapé; verificar normas aplicáveis ao mercado. Link patrocinado com rel sponsored, sem atributo duplicado e com nome compreensível. Em target blank use noopener; não forçar nova aba por padrão.
+
+## Publicidade
+Ads desativados: sem script, chamadas ou slots vazios. Ads ativos: integrar por serviço/plugin; consentimento conforme público/lei e configuração; posição não encobre conteúdo nem ação; reservar dimensões antes de carregamento, escolher tamanhos por breakpoint e testar fill/no-fill. Ad density/políticas da rede devem ser verificadas na data de implementação. Evitar anúncios antes da resposta principal ou intersticiais intrusivos. Não carregar tag sem autorização/integracão. Teste efeitos sobre LCP/CLS/INP, leitura, navegação, consentimento, cancelamento e erro. Nunca clicar em anúncios para teste; use sandbox/fixtures permitidas.
+
+## Newsletter e analytics
+Formulário só se handler real disponível; validar e sanitizar server-side, consentimento quando necessário, anti-spam/rate-limit, nonce quando aplicável, erro, retry seguro, mensagem real, privacidade e unsubscribe. Não armazenar endereços em logs ou tema. Integração não verificada = omitir componente, ou declarar pendente sem simular sucesso. Analytics apenas com configuração/consentimento apropriados; medir clique em afiliado, descoberta, scroll, leitura e retorno sem dados pessoais desnecessários. Receita por sessão, cliques e conversão não justificam regressões graves. Não atribuir causalidade a layout sem experimento adequado.

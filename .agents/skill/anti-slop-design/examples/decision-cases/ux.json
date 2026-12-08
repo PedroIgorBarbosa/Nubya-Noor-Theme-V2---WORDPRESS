@@ -1,0 +1,254 @@
+[
+  {
+    "id": "UX-01-good",
+    "rule_id": "UX-01",
+    "context": "Galeria de fotos do mesmo produto, operável por teclado.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "related_items": true,
+      "user_controls": true,
+      "space_benefit": true,
+      "content_hidden": false,
+      "autoplay": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UX-01-bad",
+    "rule_id": "UX-01",
+    "context": "Homepage com destaques essenciais em slides automáticos.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "related_items": false,
+      "user_controls": false,
+      "space_benefit": false,
+      "content_hidden": true,
+      "autoplay": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UX-02-good",
+    "rule_id": "UX-02",
+    "context": "Confirmação de ação destrutiva com cancelar e foco restaurado.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "context_needed": true,
+      "short_task": true,
+      "focus_protects": true,
+      "blocks_content": false,
+      "complex_form": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UX-02-bad",
+    "rule_id": "UX-02",
+    "context": "Popup de newsletter imediatamente após abrir artigo.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "context_needed": false,
+      "short_task": false,
+      "focus_protects": false,
+      "blocks_content": true,
+      "complex_form": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UX-03-good",
+    "rule_id": "UX-03",
+    "context": "FAQ com details/summary ou abas de configurações distintas.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "grouped_content": true,
+      "progressive_disclosure": true,
+      "many_related_sections": true,
+      "essential_hidden": false,
+      "labels_ambiguous": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UX-03-bad",
+    "rule_id": "UX-03",
+    "context": "Preço e contraindicações escondidos em abas sem indicação.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "grouped_content": false,
+      "progressive_disclosure": false,
+      "many_related_sections": false,
+      "essential_hidden": true,
+      "labels_ambiguous": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UX-04-good",
+    "rule_id": "UX-04",
+    "context": "Sumário compacto em guia longo, com scroll-margin.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "frequent_action": true,
+      "long_page": true,
+      "small_footprint": true,
+      "viewport_loss": false,
+      "obscured_focus": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UX-04-bad",
+    "rule_id": "UX-04",
+    "context": "Três barras fixas e CTA em tela mobile.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "frequent_action": false,
+      "long_page": false,
+      "small_footprint": false,
+      "viewport_loss": true,
+      "obscured_focus": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UX-05-good",
+    "rule_id": "UX-05",
+    "context": "Busca WordPress real, filtros com estado, limpar e vazio útil.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "searchable_collection": true,
+      "known_item": true,
+      "many_items": true,
+      "false_affordance": false,
+      "unnecessary_complexity": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UX-05-bad",
+    "rule_id": "UX-05",
+    "context": "Chips que apenas mudam cor e resultados sempre iguais.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "searchable_collection": false,
+      "known_item": false,
+      "many_items": false,
+      "false_affordance": true,
+      "unnecessary_complexity": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UX-06-good",
+    "rule_id": "UX-06",
+    "context": "Ver guia de compra, salvar alterações, assinar com consentimento.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "real_action": true,
+      "primary_action": true,
+      "clear_label": true,
+      "competing_ctas": false,
+      "interruptive": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UX-06-bad",
+    "rule_id": "UX-06",
+    "context": "Get started / Discover more em cada seção sem destino específico.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "real_action": false,
+      "primary_action": false,
+      "clear_label": false,
+      "competing_ctas": true,
+      "interruptive": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "UX-07-good",
+    "rule_id": "UX-07",
+    "context": "Email com rótulo, erro claro, consentimento e retorno do servidor.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "real_form_need": true,
+      "labels_help": true,
+      "feedback_clear": true,
+      "fake_success": false,
+      "unneeded_fields": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "UX-07-bad",
+    "rule_id": "UX-07",
+    "context": "Newsletter decorativa que sempre diz sucesso.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "real_form_need": false,
+      "labels_help": false,
+      "feedback_clear": false,
+      "fake_success": true,
+      "unneeded_fields": true
+    },
+    "expected": "REPLACE"
+  }
+]

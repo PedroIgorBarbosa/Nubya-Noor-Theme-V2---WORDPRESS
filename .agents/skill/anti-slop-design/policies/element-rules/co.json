@@ -1,0 +1,84 @@
+[
+  {
+    "id": "CO-01",
+    "name": "Cor adicional / categoria",
+    "area": "color",
+    "purpose": "Distinguir taxonomia, estados ou contexto visual.",
+    "requires": [
+      {
+        "fact": "color_has_function",
+        "description": "Cor extra possui papel definido no sistema."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "supports_navigation",
+        "weight": 3,
+        "description": "Ajuda a reconhecer categoria/estado recorrente."
+      },
+      {
+        "fact": "neutral_base",
+        "weight": 2,
+        "description": "Coexiste com base neutra e mídia variada."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "palette_noise",
+        "weight": 3,
+        "description": "Cria arco-íris sem significado."
+      },
+      {
+        "fact": "brand_confusion",
+        "weight": 2,
+        "description": "Compete com assinatura da marca."
+      }
+    ],
+    "do": "Identidade Ruby fixa; cor de categoria usada junto de nome.",
+    "dont": "Um pastel aleatório para cada card.",
+    "alternative": "Token neutro, rótulo textual ou cor semântica dedicada.",
+    "verify": "Verificar contraste, uso sem cor, consistência e amostras.",
+    "evidence": "Schloss/Palmer; WCAG; heurística contextual"
+  },
+  {
+    "id": "CO-02",
+    "name": "Paleta de risco / defaults cromáticos",
+    "area": "color",
+    "purpose": "Usar combinações frequentes apenas se específicas ao briefing.",
+    "requires": [
+      {
+        "fact": "palette_fits_brief",
+        "description": "Combinação tem relação real com o produto e marca."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "approved_identity",
+        "weight": 3,
+        "description": "Paleta faz parte da identidade aprovada."
+      },
+      {
+        "fact": "subject_relevance",
+        "weight": 2,
+        "description": "Cores refletem conteúdo e público."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "template_default",
+        "weight": 3,
+        "description": "Escolha reproduz pacote roxo/creme/ácido sem razão."
+      },
+      {
+        "fact": "media_conflict",
+        "weight": 2,
+        "description": "Paleta compete com imagens e categorias."
+      }
+    ],
+    "do": "Roxo de identidade já estabelecida ou verde ácido em projeto esportivo deliberado.",
+    "dont": "Trocar roxo por terracota automaticamente em qualquer site.",
+    "alternative": "Explorar paletas com mesmo layout, imagem e texto.",
+    "verify": "Teste de compatibilidade, contraste e genericidade.",
+    "evidence": "Anthropic; Schloss/Palmer; heurística contextual"
+  }
+]

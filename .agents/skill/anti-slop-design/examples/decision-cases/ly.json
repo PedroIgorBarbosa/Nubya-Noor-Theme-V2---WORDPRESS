@@ -1,0 +1,254 @@
+[
+  {
+    "id": "LY-01-good",
+    "rule_id": "LY-01",
+    "context": "Página de lançamento com uma manchete clara e ação específica.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "single_message": true,
+      "short_copy": true,
+      "presentation_context": true,
+      "competing_items": false,
+      "pushes_content": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "LY-01-bad",
+    "rule_id": "LY-01",
+    "context": "Home editorial com frase abstrata, dois botões e tela inteira antes dos artigos.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "single_message": false,
+      "short_copy": false,
+      "presentation_context": false,
+      "competing_items": true,
+      "pushes_content": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "LY-02-good",
+    "rule_id": "LY-02",
+    "context": "Catálogo com imagem, título, preço e ação consistente.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "comparable_items": true,
+      "scanning": true,
+      "reusable_data": true,
+      "hierarchy_lost": false,
+      "chrome_redundant": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "LY-02-bad",
+    "rule_id": "LY-02",
+    "context": "Home inteira convertida em doze cards com mesmo peso.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "comparable_items": false,
+      "scanning": false,
+      "reusable_data": false,
+      "hierarchy_lost": true,
+      "chrome_redundant": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "LY-03-good",
+    "rule_id": "LY-03",
+    "context": "Reportagem principal maior e duas complementares menores.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "priority_exists": true,
+      "scale_encodes_priority": true,
+      "rhythm_improves": true,
+      "arbitrary_spans": false,
+      "mobile_order_conflict": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "LY-03-bad",
+    "rule_id": "LY-03",
+    "context": "Destaques aleatórios alternando tamanhos apenas para parecer criativo.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "priority_exists": false,
+      "scale_encodes_priority": false,
+      "rhythm_improves": false,
+      "arbitrary_spans": true,
+      "mobile_order_conflict": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "LY-04-good",
+    "rule_id": "LY-04",
+    "context": "Painel com gráfico amplo, estado compacto e lista proporcional.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "distinct_module_needs": true,
+      "efficient_overview": true,
+      "spans_meaningful": true,
+      "arbitrary_spans": false,
+      "forced_truncation": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "LY-04-bad",
+    "rule_id": "LY-04",
+    "context": "Cinco cards promocionais com spans sorteados e textos comprimidos.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "distinct_module_needs": false,
+      "efficient_overview": false,
+      "spans_meaningful": false,
+      "arbitrary_spans": true,
+      "forced_truncation": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "LY-05-good",
+    "rule_id": "LY-05",
+    "context": "Portal de notícias com lead e seções distintas.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "editorial_density": true,
+      "distinct_sections": true,
+      "reading_paths": true,
+      "lines_too_short": false,
+      "ornamental_rules": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "LY-05-bad",
+    "rule_id": "LY-05",
+    "context": "Site de serviço com aparência de jornal só para fugir de SaaS.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "editorial_density": false,
+      "distinct_sections": false,
+      "reading_paths": false,
+      "lines_too_short": true,
+      "ornamental_rules": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "LY-06-good",
+    "rule_id": "LY-06",
+    "context": "Guia com imagem de técnica e explicação correspondente.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "related_halves": true,
+      "visual_explains": true,
+      "task_visible": true,
+      "stock_decoration": false,
+      "alternation_repeated": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "LY-06-bad",
+    "rule_id": "LY-06",
+    "context": "Seis seções alternadas de imagem stock e texto vago.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "related_halves": false,
+      "visual_explains": false,
+      "task_visible": false,
+      "stock_decoration": true,
+      "alternation_repeated": true
+    },
+    "expected": "REPLACE"
+  },
+  {
+    "id": "LY-07-good",
+    "rule_id": "LY-07",
+    "context": "Exposição digital com obra em destaque e acesso claro ao catálogo.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "immersion_is_goal": true,
+      "visual_story": true,
+      "clear_next_step": true,
+      "task_delayed": false,
+      "weak_content": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "LY-07-bad",
+    "rule_id": "LY-07",
+    "context": "Blog com slogan de 10 palavras ocupando 100vh.",
+    "facts": {
+      "accessible": true,
+      "functional": true,
+      "truthful": true,
+      "brand_compatible": true,
+      "responsive": true,
+      "immersion_is_goal": false,
+      "visual_story": false,
+      "clear_next_step": false,
+      "task_delayed": true,
+      "weak_content": true
+    },
+    "expected": "REPLACE"
+  }
+]

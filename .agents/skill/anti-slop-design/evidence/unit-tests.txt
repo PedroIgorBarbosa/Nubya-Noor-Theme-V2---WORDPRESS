@@ -1,0 +1,55 @@
+test_aesthetic_exception_only (test_unit_policy.Contract.test_aesthetic_exception_only) ... ok
+test_bad_decision_type (test_unit_policy.Contract.test_bad_decision_type) ... ok
+test_duplicate_id (test_unit_policy.Contract.test_duplicate_id) ... ok
+test_empty_contract (test_unit_policy.Contract.test_empty_contract) ... ok
+test_invalid_contract_type (test_unit_policy.Contract.test_invalid_contract_type) ... ok
+test_malformed_facts (test_unit_policy.Contract.test_malformed_facts) ... ok
+test_missing_evidence (test_unit_policy.Contract.test_missing_evidence) ... ok
+test_no_choice (test_unit_policy.Contract.test_no_choice) ... ok
+test_pending_review (test_unit_policy.Contract.test_pending_review) ... ok
+test_replace_is_valid_resolution (test_unit_policy.Contract.test_replace_is_valid_resolution) ... ok
+test_unknown_exception_rejected (test_unit_policy.Contract.test_unknown_exception_rejected) ... ok
+test_valid_example (test_unit_policy.Contract.test_valid_example) ... ok
+test_black_white (test_unit_policy.Contrast.test_black_white) ... ok
+test_brand_pairs (test_unit_policy.Contrast.test_brand_pairs) ... ok
+test_invalid_hex (test_unit_policy.Contrast.test_invalid_hex) ... ok
+test_same (test_unit_policy.Contrast.test_same) ... ok
+test_symmetry (test_unit_policy.Contrast.test_symmetry) ... ok
+test_accessibility_overrides (test_unit_policy.Decisions.test_accessibility_overrides) ... ok
+test_all_context_examples (test_unit_policy.Decisions.test_all_context_examples) ... ok
+test_block_beats_replace (test_unit_policy.Decisions.test_block_beats_replace) ... ok
+test_brand_overrides (test_unit_policy.Decisions.test_brand_overrides) ... ok
+test_catalog_complete (test_unit_policy.Decisions.test_catalog_complete) ... ok
+test_competing_risks (test_unit_policy.Decisions.test_competing_risks) ... ok
+test_context_changes_cards (test_unit_policy.Decisions.test_context_changes_cards) ... ok
+test_context_changes_mono (test_unit_policy.Decisions.test_context_changes_mono) ... ok
+test_function_overrides (test_unit_policy.Decisions.test_function_overrides) ... ok
+test_missing_facts (test_unit_policy.Decisions.test_missing_facts) ... ok
+test_missing_purpose (test_unit_policy.Decisions.test_missing_purpose) ... ok
+test_non_bool_fact (test_unit_policy.Decisions.test_non_bool_fact) ... ok
+test_non_object_facts (test_unit_policy.Decisions.test_non_object_facts) ... ok
+test_positive_hero (test_unit_policy.Decisions.test_positive_hero) ... ok
+test_threshold_inclusive (test_unit_policy.Decisions.test_threshold_inclusive) ... ok
+test_typo_fact (test_unit_policy.Decisions.test_typo_fact) ... ok
+test_unknown_avoid_interval (test_unit_policy.Decisions.test_unknown_avoid_interval) ... ok
+test_unknown_global (test_unit_policy.Decisions.test_unknown_global) ... ok
+test_unknown_not_false (test_unit_policy.Decisions.test_unknown_not_false) ... ok
+test_unknown_required (test_unit_policy.Decisions.test_unknown_required) ... ok
+test_unknown_rule (test_unit_policy.Decisions.test_unknown_rule) ... ok
+test_unknown_safe_interval (test_unit_policy.Decisions.test_unknown_safe_interval) ... ok
+test_all_four_insufficient (test_unit_policy.Release.test_all_four_insufficient) ... ok
+test_boolean_not_score (test_unit_policy.Release.test_boolean_not_score) ... ok
+test_critical_gate_cannot_compensate (test_unit_policy.Release.test_critical_gate_cannot_compensate) ... ok
+test_empty_report (test_unit_policy.Release.test_empty_report) ... ok
+test_exact_85 (test_unit_policy.Release.test_exact_85) ... ok
+test_low_dimension (test_unit_policy.Release.test_low_dimension) ... ok
+test_missing_evidence_cannot_pass (test_unit_policy.Release.test_missing_evidence_cannot_pass) ... ok
+test_missing_score (test_unit_policy.Release.test_missing_score) ... ok
+test_perfect (test_unit_policy.Release.test_perfect) ... ok
+test_unexecuted_cannot_pass (test_unit_policy.Release.test_unexecuted_cannot_pass) ... ok
+test_unfilled_template_rejected (test_unit_policy.Release.test_unfilled_template_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 0.037s
+
+OK

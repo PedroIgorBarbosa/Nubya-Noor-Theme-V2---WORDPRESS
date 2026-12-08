@@ -1,0 +1,7 @@
+# Origem das decisões
+
+Perfil construído a partir das pesquisas anteriores da conversa: harmonia/identidade cromática, tipografia anti-slop, composição/UI/UX e otimização WordPress. Consulte `anti-slop-design/references/research.md` para pesquisa visual e `wordpress-blog-engineering/references/research.md` para referências técnicas. A decisão explícita do usuário foi Paper + Ink + Ruby Red; as famílias tipográficas continuam candidatas. Grid, prioridades, orçamento de performance, arquitetura de blocos e pesos são propostas aplicadas à Nubya Noor, sujeitas a compatibilidade e medição.
+
+A documentação WordPress confirma v3 de theme.json desde 6.6 e precedência dos templates salvos pelo Site Editor: https://developer.wordpress.org/block-editor/how-to-guides/themes/global-settings-and-styles/ e https://developer.wordpress.org/themes/templates/templates/. Performance e cache: https://developer.wordpress.org/advanced-administration/performance/optimization/. LCP: https://web.dev/articles/optimize-lcp/. Publicidade/CLS: https://developers.google.com/publisher-tag/guides/minimize-layout-shift. Conteúdo em escala e afiliados: https://developers.google.com/search/docs/essentials/spam-policies. Acessibilidade: https://www.w3.org/TR/WCAG22/.
+
+Nenhum dado de infraestrutura, plugins, tráfego ou desempenho real foi auditado na criação desta skill. Não confundir as decisões de design com observação do site em produção.

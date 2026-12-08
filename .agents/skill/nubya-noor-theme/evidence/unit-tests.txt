@@ -1,0 +1,28 @@
+test_ads_off_requires_na (test_nubya.ReleaseTests.test_ads_off_requires_na) ... ok
+test_ads_on_requires_pass (test_nubya.ReleaseTests.test_ads_on_requires_pass) ... ok
+test_ads_on_valid (test_nubya.ReleaseTests.test_ads_on_valid) ... ok
+test_affiliate_required (test_nubya.ReleaseTests.test_affiliate_required) ... ok
+test_design_failure_blocks (test_nubya.ReleaseTests.test_design_failure_blocks) ... ok
+test_empty_blocked (test_nubya.ReleaseTests.test_empty_blocked) ... ok
+test_environment_mismatch (test_nubya.ReleaseTests.test_environment_mismatch) ... ok
+test_good (test_nubya.ReleaseTests.test_good) ... ok
+test_low_rating_blocks_high_score (test_nubya.ReleaseTests.test_low_rating_blocks_high_score) ... ok
+test_missing_evidence (test_nubya.ReleaseTests.test_missing_evidence) ... ok
+test_score_below_90 (test_nubya.ReleaseTests.test_score_below_90) ... ok
+test_typography_pending_blocks (test_nubya.ReleaseTests.test_typography_pending_blocks) ... ok
+test_wp_failure_blocks (test_nubya.ReleaseTests.test_wp_failure_blocks) ... ok
+test_approved_extension (test_nubya.ThemeTests.test_approved_extension) ... ok
+test_default_gradients (test_nubya.ThemeTests.test_default_gradients) ... ok
+test_extra_color (test_nubya.ThemeTests.test_extra_color) ... ok
+test_fonts_pending (test_nubya.ThemeTests.test_fonts_pending) ... ok
+test_missing_footer (test_nubya.ThemeTests.test_missing_footer) ... ok
+test_static_contract (test_nubya.ThemeTests.test_static_contract) ... ok
+test_wrong_button (test_nubya.ThemeTests.test_wrong_button) ... ok
+test_wrong_layout_review (test_nubya.ThemeTests.test_wrong_layout_review) ... ok
+test_wrong_ruby (test_nubya.ThemeTests.test_wrong_ruby) ... ok
+test_wrong_version (test_nubya.ThemeTests.test_wrong_version) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.140s
+
+OK

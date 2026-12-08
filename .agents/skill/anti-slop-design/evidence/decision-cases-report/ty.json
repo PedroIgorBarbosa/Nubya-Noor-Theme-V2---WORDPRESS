@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TY-01-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "TY-01-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "TY-02-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "TY-02-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "TY-03-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "TY-03-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  },
+  {
+    "id": "TY-04-good",
+    "expected": "USE",
+    "actual": "USE"
+  },
+  {
+    "id": "TY-04-bad",
+    "expected": "REPLACE",
+    "actual": "REPLACE"
+  }
+]

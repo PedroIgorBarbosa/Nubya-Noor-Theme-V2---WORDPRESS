@@ -1,0 +1,107 @@
+{
+  "target": "examples/bad.html",
+  "scope": "Triagem parcial DOM/viewport; revisar achados e executar testes manuais/E2E. Não certifica acessibilidade ou estética.",
+  "results": [
+    {
+      "viewport": 375,
+      "scroll_width": 880,
+      "findings": [
+        {
+          "code": "PAGE_OVERFLOW",
+          "details": "880px > 375px",
+          "severity": "error"
+        },
+        {
+          "code": "PLACEHOLDER_LINK",
+          "details": "a: <a href=\"#\">Nubya Noor ✦</a>",
+          "severity": "review"
+        },
+        {
+          "code": "PLACEHOLDER_LINK",
+          "details": "a: <a class=\"pill\" href=\"#\">Discover more →</a>",
+          "severity": "review"
+        },
+        {
+          "code": "BROKEN_FRAGMENT",
+          "details": "#missing",
+          "severity": "error"
+        },
+        {
+          "code": "NAME_HEURISTIC",
+          "details": "input#query",
+          "severity": "review"
+        },
+        {
+          "code": "PLACEHOLDER_LINK",
+          "details": "a: <a href=\"#\">Explore →</a>",
+          "severity": "review"
+        },
+        {
+          "code": "PLACEHOLDER_LINK",
+          "details": "a: <a href=\"#\">Explore →</a>",
+          "severity": "review"
+        },
+        {
+          "code": "PLACEHOLDER_LINK",
+          "details": "a: <a href=\"#\">Explore →</a>",
+          "severity": "review"
+        },
+        {
+          "code": "ALT_MISSING",
+          "details": "img: <img src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='20'%20height='20'/%3E\" width=\"20\" heig",
+          "severity": "error"
+        }
+      ],
+      "requested_width": 375,
+      "page_errors": []
+    },
+    {
+      "viewport": 1440,
+      "scroll_width": 1440,
+      "findings": [
+        {
+          "code": "PLACEHOLDER_LINK",
+          "details": "a: <a href=\"#\">Nubya Noor ✦</a>",
+          "severity": "review"
+        },
+        {
+          "code": "PLACEHOLDER_LINK",
+          "details": "a: <a class=\"pill\" href=\"#\">Discover more →</a>",
+          "severity": "review"
+        },
+        {
+          "code": "BROKEN_FRAGMENT",
+          "details": "#missing",
+          "severity": "error"
+        },
+        {
+          "code": "NAME_HEURISTIC",
+          "details": "input#query",
+          "severity": "review"
+        },
+        {
+          "code": "PLACEHOLDER_LINK",
+          "details": "a: <a href=\"#\">Explore →</a>",
+          "severity": "review"
+        },
+        {
+          "code": "PLACEHOLDER_LINK",
+          "details": "a: <a href=\"#\">Explore →</a>",
+          "severity": "review"
+        },
+        {
+          "code": "PLACEHOLDER_LINK",
+          "details": "a: <a href=\"#\">Explore →</a>",
+          "severity": "review"
+        },
+        {
+          "code": "ALT_MISSING",
+          "details": "img: <img src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='20'%20height='20'/%3E\" width=\"20\" heig",
+          "severity": "error"
+        }
+      ],
+      "requested_width": 1440,
+      "page_errors": []
+    }
+  ]
+}

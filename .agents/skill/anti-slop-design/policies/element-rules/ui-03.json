@@ -1,0 +1,125 @@
+[
+  {
+    "id": "UI-13",
+    "name": "Tabela de comparação",
+    "area": "ui",
+    "purpose": "Permitir comparação precisa de atributos alinhados.",
+    "requires": [
+      {
+        "fact": "tabular_relationship",
+        "description": "Informações têm relação linha/coluna real."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "comparison_needed",
+        "weight": 3,
+        "description": "Usuário compara múltiplos atributos."
+      },
+      {
+        "fact": "structured_data",
+        "weight": 2,
+        "description": "Dados possuem unidade e cabeçalho comuns."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "too_many_columns",
+        "weight": 2,
+        "description": "Excesso de colunas não ajuda a decisão."
+      },
+      {
+        "fact": "mobile_unusable",
+        "weight": 3,
+        "description": "A tabela perde contexto em tela estreita."
+      }
+    ],
+    "do": "Produtos com imagem, preço, volume e indicação comparáveis.",
+    "dont": "Tabela usada para posicionar toda a página.",
+    "alternative": "Lista de atributos, resumo ou tabela com scroll localizado.",
+    "verify": "Verificar th/scope, unidades, zoom e overflow localizado.",
+    "evidence": "W3C; Nielsen; heurística contextual"
+  },
+  {
+    "id": "UI-14",
+    "name": "Gráfico / KPI",
+    "area": "ui",
+    "purpose": "Apoiar decisão com dados reais e contexto.",
+    "requires": [
+      {
+        "fact": "decision_supported",
+        "description": "Há pergunta ou decisão específica sustentada por dados."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "trend_matters",
+        "weight": 3,
+        "description": "Tendência, proporção ou relação importa."
+      },
+      {
+        "fact": "units_clear",
+        "weight": 2,
+        "description": "Unidade, período e fonte são explícitos."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "ornamental_chart",
+        "weight": 3,
+        "description": "Gráfico não sustenta decisão."
+      },
+      {
+        "fact": "misleading_scale",
+        "weight": 3,
+        "description": "Escala ou agregação induz erro."
+      }
+    ],
+    "do": "Dashboard de estoque com tendência e período selecionável.",
+    "dont": "Home com números 180+ guias e gráfico decorativo sem fonte.",
+    "alternative": "Número contextualizado, tabela ou texto.",
+    "verify": "Conferir dados, legenda, unidade, alternativa textual.",
+    "evidence": "Nielsen; W3C; heurística contextual"
+  },
+  {
+    "id": "UI-15",
+    "name": "Imagem / ilustração decorativa",
+    "area": "ui",
+    "purpose": "Comunicar assunto, contexto, prova ou emoção de marca.",
+    "requires": [
+      {
+        "fact": "visual_role",
+        "description": "Imagem possui papel informativo ou direção artística específica."
+      }
+    ],
+    "benefits": [
+      {
+        "fact": "relevant_subject",
+        "weight": 3,
+        "description": "Representa o assunto real."
+      },
+      {
+        "fact": "brand_story",
+        "weight": 2,
+        "description": "Contribui para narrativa visual própria."
+      }
+    ],
+    "risks": [
+      {
+        "fact": "generic_stock",
+        "weight": 3,
+        "description": "Imagem intercambiável entre setores."
+      },
+      {
+        "fact": "duplicate_photo",
+        "weight": 2,
+        "description": "Foto repetida sem razão em seções concorrentes."
+      }
+    ],
+    "do": "Fotografia editorial de produto/contexto relevante, com licença.",
+    "dont": "Esferas abstratas flutuantes sem relação com a página.",
+    "alternative": "Conteúdo sem imagem, foto contextual ou diagrama.",
+    "verify": "Checar direitos, alt, recorte, proporção e peso.",
+    "evidence": "Anthropic; W3C; heurística contextual"
+  }
+]

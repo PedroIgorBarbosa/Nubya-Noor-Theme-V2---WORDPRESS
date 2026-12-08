@@ -1,0 +1,126 @@
+[
+  {
+    "id": "PERF-LCP",
+    "facts": {
+      "lcp_image_identified": true,
+      "discoverable_html": true,
+      "lazy_on_lcp": false,
+      "broken_image": false,
+      "priority_delay_measured": true,
+      "single_candidate": true,
+      "competes_with_critical_assets": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "PERF-LCP",
+    "facts": {
+      "lcp_image_identified": true,
+      "discoverable_html": true,
+      "lazy_on_lcp": true,
+      "broken_image": false,
+      "priority_delay_measured": true,
+      "single_candidate": true,
+      "competes_with_critical_assets": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "PERF-LAZY",
+    "facts": {
+      "offscreen": true,
+      "space_reserved": true,
+      "is_lcp": false,
+      "essential_hidden": false,
+      "bandwidth_saving": true,
+      "large_media": true,
+      "scroll_delay": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "PERF-LAZY",
+    "facts": {
+      "offscreen": true,
+      "space_reserved": true,
+      "is_lcp": true,
+      "essential_hidden": false,
+      "bandwidth_saving": true,
+      "large_media": true,
+      "scroll_delay": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "PERF-ASSET",
+    "facts": {
+      "dependency_map": true,
+      "version_compatible": true,
+      "breaks_control": false,
+      "unused_bytes_measured": true,
+      "conditional_use": true,
+      "duplicates_css": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "PERF-ASSET",
+    "facts": {
+      "dependency_map": true,
+      "version_compatible": true,
+      "breaks_control": true,
+      "unused_bytes_measured": true,
+      "conditional_use": true,
+      "duplicates_css": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "PERF-FONT",
+    "facts": {
+      "font_licensed": true,
+      "above_fold_used": true,
+      "wrong_url_or_cors": false,
+      "font_delay_measured": true,
+      "small_woff2": true,
+      "competes_with_lcp": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "PERF-FONT",
+    "facts": {
+      "font_licensed": true,
+      "above_fold_used": true,
+      "wrong_url_or_cors": true,
+      "font_delay_measured": true,
+      "small_woff2": true,
+      "competes_with_lcp": false
+    },
+    "expected": "BLOCK"
+  },
+  {
+    "id": "PERF-CDN",
+    "facts": {
+      "invalidation_plan": true,
+      "cost_known": true,
+      "private_cache_leak": false,
+      "distance_latency": true,
+      "origin_load": true,
+      "operational_complexity": false
+    },
+    "expected": "USE"
+  },
+  {
+    "id": "PERF-CDN",
+    "facts": {
+      "invalidation_plan": true,
+      "cost_known": true,
+      "private_cache_leak": true,
+      "distance_latency": true,
+      "origin_load": true,
+      "operational_complexity": false
+    },
+    "expected": "BLOCK"
+  }
+]

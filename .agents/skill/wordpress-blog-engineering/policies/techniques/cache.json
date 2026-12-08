@@ -1,0 +1,46 @@
+[
+  {
+    "id": "CACHE-PAGE",
+    "label": "Page cache",
+    "required": [
+      "public_anonymous",
+      "bypass_configured",
+      "invalidation_plan"
+    ],
+    "blockers": [
+      "private_cache_leak"
+    ],
+    "weights": {
+      "repeated_requests": 3,
+      "php_db_load": 2,
+      "dynamic_variants": -2
+    },
+    "threshold": 2,
+    "alternative": "Cache seletivo/assets",
+    "verification": "Dois usuários, publicação, HIT/MISS",
+    "positive": "HTML público com purge",
+    "negative": "Cache respostas autenticadas"
+  },
+  {
+    "id": "CACHE-OBJECT",
+    "label": "Redis/object cache",
+    "required": [
+      "hosting_support",
+      "invalidation_plan"
+    ],
+    "blockers": [
+      "shared_private_keys"
+    ],
+    "weights": {
+      "db_bottleneck_measured": 4,
+      "repeat_queries": 2,
+      "memory_pressure": -3,
+      "budget_pressure": -2
+    },
+    "threshold": 2,
+    "alternative": "Otimizar consultas e page cache primeiro",
+    "verification": "Hit rate, tempo de queries, memória, falha",
+    "positive": "Cache persistente com benchmark",
+    "negative": "Instalar Redis sem medida"
+  }
+]
