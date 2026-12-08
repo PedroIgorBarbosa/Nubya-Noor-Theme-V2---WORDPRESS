@@ -1,0 +1,12 @@
+name: package theme (planned)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pending:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::Gate not implemented; no release approval."
+          exit 1

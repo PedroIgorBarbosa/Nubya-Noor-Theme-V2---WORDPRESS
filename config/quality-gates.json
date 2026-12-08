@@ -1,0 +1,21 @@
+{
+  "status": "scaffold",
+  "implemented": [
+    "line-limit",
+    "required-theme-structure",
+    "theme-json-baseline"
+  ],
+  "pending": [
+    "php-quality",
+    "unit-tests",
+    "integration-tests",
+    "frontend-tests",
+    "accessibility",
+    "seo",
+    "performance",
+    "anti-slop-review",
+    "release-packaging"
+  ],
+  "releaseAllowed": false,
+  "minimumReleaseScore": 90
+}

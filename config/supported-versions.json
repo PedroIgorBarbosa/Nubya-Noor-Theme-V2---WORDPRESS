@@ -1,0 +1,6 @@
+{
+  "status": "proposed; verify installation",
+  "wordpressMinimum": "6.6",
+  "themeJsonVersion": 3,
+  "php": "pending compatibility verification"
+}

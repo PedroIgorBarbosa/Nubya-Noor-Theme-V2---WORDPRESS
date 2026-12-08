@@ -1,0 +1,16 @@
+{
+  "status": "planned; not tested",
+  "engines": [
+    "Chromium",
+    "Firefox",
+    "WebKit"
+  ],
+  "viewportWidths": [
+    320,
+    375,
+    768,
+    1024,
+    1440,
+    1920
+  ]
+}

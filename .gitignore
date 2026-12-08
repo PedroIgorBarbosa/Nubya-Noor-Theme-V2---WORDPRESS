@@ -1,0 +1,14 @@
+node_modules/
+vendor/
+dist/
+build/
+coverage/
+.playwright/
+playwright-report/
+test-results/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.DS_Store

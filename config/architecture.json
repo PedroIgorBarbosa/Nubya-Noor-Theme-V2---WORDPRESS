@@ -1,0 +1,19 @@
+{
+  "status": "scaffold",
+  "themeRoot": "theme/nubya-noor",
+  "type": "block-theme",
+  "required": [
+    "style.css",
+    "theme.json",
+    "functions.php",
+    "templates/index.html",
+    "templates/front-page.html",
+    "parts/header.html",
+    "parts/footer.html",
+    "patterns",
+    "assets/css",
+    "inc"
+  ],
+  "lineLimit": 300,
+  "packaging": "blocked until all release gates pass"
+}

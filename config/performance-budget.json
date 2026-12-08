@@ -1,0 +1,19 @@
+{
+  "status": "proposed; not measured",
+  "fieldTargets": {
+    "percentile": 75,
+    "LCP_ms": 1800,
+    "INP_ms": 150,
+    "CLS": 0.05
+  },
+  "compressedKB": {
+    "html": 50,
+    "themeCSS": 25,
+    "themeJS": 20,
+    "initialFonts": 150,
+    "mobileLCPImage": 120,
+    "desktopLCPImage": 250,
+    "initialMobileTransfer": 500
+  },
+  "initialRequestsWithoutAds": 30
+}

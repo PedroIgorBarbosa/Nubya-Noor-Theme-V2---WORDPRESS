@@ -1,0 +1,20 @@
+{
+  "maximumLines": 300,
+  "scope": "tracked authored text files, including comments and blank lines",
+  "binaryExtensions": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".webp",
+    ".avif",
+    ".gif",
+    ".woff",
+    ".woff2",
+    ".ttf",
+    ".otf",
+    ".ico",
+    ".pdf",
+    ".zip"
+  ],
+  "policy": "No minification, artificial wrapping or file splitting to evade the limit. Split by responsibility."
+}
