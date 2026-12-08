@@ -1,1 +1,5 @@
-/* masthead: planned. No implementation or test coverage yet. */
+.nn-masthead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .75rem 1rem; }
+.nn-masthead .wp-block-site-title { margin: 0; }
+.nn-masthead .wp-block-site-title a { color: var(--nn-ink); text-decoration: none; }
+.nn-masthead .wp-block-site-title a:hover { color: var(--nn-ruby); }
+.nn-masthead .wp-block-search { margin: 0; max-inline-size: 100%; }

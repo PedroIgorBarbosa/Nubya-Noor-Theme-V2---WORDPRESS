@@ -1,1 +1,3 @@
-/* header: planned. No implementation or test coverage yet. */
+.nn-header { border-block-end: 1px solid var(--nn-border); padding-block: .75rem 0; }
+.nn-header .wp-block-template-part { margin: 0; }
+.nn-header .nn-wrap { display: flow-root; }

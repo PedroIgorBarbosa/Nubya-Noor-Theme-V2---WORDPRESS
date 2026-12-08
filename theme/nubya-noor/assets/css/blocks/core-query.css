@@ -1,1 +1,2 @@
-/* core query: planned. No implementation or test coverage yet. */
+.wp-block-query { min-inline-size: 0; }
+.wp-block-query .wp-block-query-no-results { margin-block: 2rem; }

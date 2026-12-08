@@ -1,3 +1,3 @@
 # Grid
 
-Use a hierarchical grid for editorial priorities, a modular grid for comparable items and a manuscript grid for reading. Choose composition by task; verify DOM reading order and reflow.
+Wide 1320px; editorial 760px; target prose 65–75ch. Use a manuscript grid on articles, modular grid for equal entries and hierarchical grid for homepage prioritization. First item may span two columns only when the content hierarchy justifies it. Collapse to natural DOM order on small widths. Sidebar is optional and not used by default.

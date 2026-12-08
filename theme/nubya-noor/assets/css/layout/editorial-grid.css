@@ -1,1 +1,14 @@
-/* editorial grid: planned. No implementation or test coverage yet. */
+.nn-editorial-grid > .wp-block-post-template {
+  display: grid; gap: 2rem;
+  grid-template-columns: minmax(0, 1fr);
+  list-style: none; padding: 0;
+}
+.nn-editorial-grid > .wp-block-post-template > li { min-width: 0; }
+@media (min-width: 50rem) {
+  .nn-editorial-grid > .wp-block-post-template {
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    column-gap: clamp(1.5rem, 3vw, 2.5rem);
+  }
+  .nn-editorial-grid > .wp-block-post-template > li:first-child { grid-column: span 2; grid-row: span 2; }
+}
+.nn-editorial-grid > .wp-block-post-template > li:first-child .wp-block-post-title { font-size: var(--wp--preset--font-size--headline); }

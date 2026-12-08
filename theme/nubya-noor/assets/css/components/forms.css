@@ -1,1 +1,5 @@
-/* forms: planned. No implementation or test coverage yet. */
+:where(.nn-theme) :is(input:not([type=checkbox]):not([type=radio]), textarea,select) {
+  max-inline-size: 100%; border: 1px solid var(--nn-border); border-radius: 0; padding: .65rem; color: var(--nn-ink); background: var(--nn-paper);
+}
+:where(.nn-theme) :is(input,button,select,textarea) { min-block-size: 44px; }
+:where(.nn-theme) :is(input[type=checkbox],input[type=radio]) { min-block-size: auto; accent-color: var(--nn-ruby); }

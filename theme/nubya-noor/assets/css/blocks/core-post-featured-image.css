@@ -1,1 +1,2 @@
-/* core post featured image: planned. No implementation or test coverage yet. */
+.wp-block-post-featured-image img { max-inline-size: 100%; block-size: auto; display: block; }
+.wp-block-post-featured-image { margin-block: 0; }

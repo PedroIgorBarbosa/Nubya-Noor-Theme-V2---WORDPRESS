@@ -1,1 +1,2 @@
-/* core gallery: planned. No implementation or test coverage yet. */
+.wp-block-gallery { gap: .75rem; }
+.wp-block-gallery .wp-block-image { min-inline-size: 0; }

@@ -1,9 +1,10 @@
 <?php
 /**
- * Theme entry point. Keep business logic outside the theme.
+ * Nubya Noor theme entry point.
+ *
+ * @package NubyaNoor
  */
 if ( ! defined( 'ABSPATH' ) ) {
-    exit;
+	exit;
 }
-
 require_once __DIR__ . '/inc/bootstrap.php';

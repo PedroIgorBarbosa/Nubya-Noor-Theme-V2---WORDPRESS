@@ -1,1 +1,3 @@
-/* editor overrides: planned. No implementation or test coverage yet. */
+/* Only editor canvas differences; never restyle the admin chrome. */
+.editor-styles-wrapper .nn-wrap, .editor-styles-wrapper .nn-content { max-inline-size: 100%; }
+.editor-styles-wrapper .nn-header .wp-block-site-title { overflow-wrap: anywhere; }

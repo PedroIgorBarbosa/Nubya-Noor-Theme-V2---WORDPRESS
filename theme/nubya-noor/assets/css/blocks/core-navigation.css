@@ -1,1 +1,3 @@
-/* core navigation: planned. No implementation or test coverage yet. */
+.wp-block-navigation__responsive-container-open,
+.wp-block-navigation__responsive-container-close { min-inline-size: 44px; min-block-size: 44px; }
+.wp-block-navigation__responsive-container.is-menu-open { padding: var(--nn-gutter); }

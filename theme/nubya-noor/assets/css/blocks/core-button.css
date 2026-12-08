@@ -1,1 +1,1 @@
-/* core button: planned. No implementation or test coverage yet. */
+.wp-block-button__link { border-radius: 0; font-family: var(--nn-interface); min-block-size: 44px; }

@@ -1,1 +1,6 @@
-/* buttons: planned. No implementation or test coverage yet. */
+:where(.wp-block-button__link,.wp-block-search__button,.nn-button) {
+  display: inline-flex; align-items: center; justify-content: center; min-block-size: 44px;
+  border: 1px solid transparent; border-radius: 0; text-decoration: none;
+}
+:where(.wp-block-button__link,.wp-block-search__button,.nn-button):hover { filter: brightness(.92); }
+:where(button,input[type=submit]):disabled { cursor: not-allowed; opacity: .65; }

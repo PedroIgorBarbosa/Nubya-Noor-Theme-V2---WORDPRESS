@@ -1,1 +1,2 @@
-/* editor: planned. No implementation or test coverage yet. */
+.editor-styles-wrapper { color: var(--nn-ink); background: var(--nn-paper); }
+.editor-styles-wrapper .nn-prose { font-family: var(--nn-editorial); }

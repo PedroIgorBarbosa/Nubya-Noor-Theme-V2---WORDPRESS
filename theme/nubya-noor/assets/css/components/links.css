@@ -1,1 +1,3 @@
-/* links: planned. No implementation or test coverage yet. */
+:where(.nn-prose,.nn-content) a { text-decoration: underline; text-underline-offset: .15em; }
+:where(.wp-block-post-title,.wp-block-site-title) a { text-decoration: none; color: inherit; }
+:where(.wp-block-post-title,.wp-block-site-title) a:hover { color: var(--nn-ruby); text-decoration: underline; }

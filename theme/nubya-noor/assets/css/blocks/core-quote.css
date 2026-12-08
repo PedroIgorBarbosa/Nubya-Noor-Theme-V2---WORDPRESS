@@ -1,1 +1,2 @@
-/* core quote: planned. No implementation or test coverage yet. */
+.wp-block-quote { border-inline-start: 3px solid var(--nn-ruby); padding-inline-start: 1.25rem; }
+.wp-block-quote cite { color: var(--nn-muted); font-size: .875rem; }

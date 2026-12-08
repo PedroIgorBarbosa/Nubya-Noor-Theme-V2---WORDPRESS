@@ -1,1 +1,2 @@
-/* core post title: planned. No implementation or test coverage yet. */
+.wp-block-post-title a { color: inherit; }
+.wp-block-post-title a:hover { color: var(--nn-ruby); text-decoration: underline; }

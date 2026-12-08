@@ -1,1 +1,5 @@
-/* navigation: planned. No implementation or test coverage yet. */
+.nn-navigation { border-block-start: 1px solid var(--nn-border); padding-block: .5rem; }
+.nn-navigation .wp-block-navigation { font-size: var(--wp--preset--font-size--small); min-height: 44px; }
+.nn-navigation .wp-block-navigation-item__content { color: var(--nn-ink); text-decoration: none; padding-block: .5rem; }
+.nn-navigation .wp-block-navigation-item__content:hover,
+.nn-navigation .current-menu-item > a { color: var(--nn-ruby); text-decoration: underline; text-underline-offset: .25em; }
