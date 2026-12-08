@@ -21,6 +21,9 @@ $nubya_noor_modules = array(
 	'assets/enqueue-templates.php',
 	'assets/enqueue-editor.php',
 	'editor/block-styles.php',
+	'rendering/editorial-queries.php',
+	'rendering/image-attributes.php',
+	'integrations/affiliate-presentation.php',
 );
 foreach ( $nubya_noor_modules as $nubya_noor_module ) {
 	require_once __DIR__ . '/' . $nubya_noor_module;

@@ -260,11 +260,11 @@ Nubya-Noor-Theme-V2---WORDPRESS/
         │   ├── article-conclusion.php, article-faq.php, article-introduction.php, article-key-takeaways.php, article-methodology.php
         │   ├── article-references.php, article-related-posts.php, article-summary.php, article-table-of-contents.php, editorial-grid.php
         │   ├── editorial-highlight.php, editorial-lead.php, editorial-list.php, editorial-split.php, error-404.php
-        │   ├── home-buying-guides.php, home-category-section.php, home-editorial-grid.php, home-featured.php, home-latest-articles.php
-        │   ├── home-newsletter.php, home-secondary-stories.php, hub-article-list.php, hub-introduction.php, hub-topic-grid.php
+        │   ├── home-buying-guides.md, home-category-section.php, home-editorial-grid.php, home-featured.php, home-latest-articles.php
+        │   ├── home-newsletter.md, home-secondary-stories.md, hub-article-list.php, hub-introduction.php, hub-topic-grid.php
         │   ├── institutional-about.php, institutional-contact.php, institutional-editorial-policy.php, layout-buying-guide.php, layout-comparison.php
         │   ├── layout-informational.php, layout-product-review.php, layout-scientific.php, layout-tutorial.php, media-image-caption.php
-        │   ├── media-image-comparison.php, media-image-gallery.php, media-medical-illustration.php, media-video.php, post-card-compact.php
+        │   ├── media-image-comparison.php, media-image-gallery.md, media-medical-illustration.php, media-video.md, post-card-compact.php
         │   ├── post-card-horizontal.php, post-card.php, product-card-horizontal.php, product-card.php, product-comparison-table.php
         │   ├── product-pros-cons.php, product-recommendation.php, product-shortlist.php, product-specifications.php, search-empty.php
         │   └── search-results.php

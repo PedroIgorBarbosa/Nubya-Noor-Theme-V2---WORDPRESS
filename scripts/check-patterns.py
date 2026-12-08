@@ -8,6 +8,7 @@ for path in sorted((theme / "patterns").glob("*.php")):
     source = path.read_text(encoding="utf-8")
     slug = re.search(r"^\s*\*\s*Slug:\s*(\S+)", source, re.M)
     if not slug:
+        errors.append(f"PHP pattern has no Slug header: {path.name}")
         continue
     name = slug.group(1)
     if name in registered or not name.startswith("nubya-noor/"):
