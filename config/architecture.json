@@ -1,5 +1,5 @@
 {
-  "status": "scaffold",
+  "status": "implementation-in-progress",
   "themeRoot": "theme/nubya-noor",
   "type": "block-theme",
   "required": [
@@ -15,5 +15,9 @@
     "inc"
   ],
   "lineLimit": 300,
-  "packaging": "blocked until all release gates pass"
+  "ownership": {
+    "theme": "presentation; native blocks and WordPress hooks",
+    "plugins": "persistent data, SEO, subscriptions, analytics and ads"
+  },
+  "packaging": "blocked until independently verified release gates pass"
 }

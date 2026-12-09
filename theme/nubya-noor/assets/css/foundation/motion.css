@@ -1,1 +1,8 @@
-/* motion: planned. No implementation or test coverage yet. */
+@media (prefers-reduced-motion: reduce) {
+  .nn-theme *, .nn-theme *::before, .nn-theme *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+:where(.nn-theme) { scroll-behavior: auto; }

@@ -1,7 +1,21 @@
 <?php
 /**
- * Title: editorial highlight (planned)
+ * Title: Editorial highlight
  * Slug: nubya-noor/editorial-highlight
- * Inserter: no
+ * Categories: nubya-editorial
+ * Inserter: yes
+ *
+ * @package NubyaNoor
  */
-// Reserved for implementation. Do not reference until reviewed and tested.
+
+?>
+<!-- wp:group {"className":"nn-editorial-highlight","layout":{"type":"default"}} -->
+<div class="wp-block-group nn-editorial-highlight">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Key finding</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->

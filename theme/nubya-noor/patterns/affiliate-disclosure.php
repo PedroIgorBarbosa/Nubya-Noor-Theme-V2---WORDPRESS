@@ -1,7 +1,18 @@
 <?php
 /**
- * Title: affiliate disclosure (planned)
+ * Title: Affiliate disclosure
  * Slug: nubya-noor/affiliate-disclosure
- * Inserter: no
+ * Categories: nubya-commerce
+ * Inserter: yes
+ *
+ * @package NubyaNoor
  */
-// Reserved for implementation. Do not reference until reviewed and tested.
+
+?>
+<!-- wp:group {"className":"nn-disclosure","layout":{"type":"default"}} -->
+<div class="wp-block-group nn-disclosure">
+<!-- wp:paragraph -->
+<p>We may earn a commission from qualifying purchases made through links in this article.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->

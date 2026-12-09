@@ -1,7 +1,25 @@
 <?php
 /**
- * Title: article key takeaways (planned)
+ * Title: Key takeaways
  * Slug: nubya-noor/article-key-takeaways
- * Inserter: no
+ * Categories: nubya-editorial
+ * Inserter: yes
+ *
+ * @package NubyaNoor
  */
-// Reserved for implementation. Do not reference until reviewed and tested.
+
+?>
+<!-- wp:group {"className":"nn-takeaways","layout":{"type":"default"}} -->
+<div class="wp-block-group nn-takeaways">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Key takeaways</h2>
+<!-- /wp:heading -->
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li></li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</div>
+<!-- /wp:group -->

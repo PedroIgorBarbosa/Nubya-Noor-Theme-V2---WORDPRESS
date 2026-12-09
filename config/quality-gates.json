@@ -1,11 +1,11 @@
 {
-  "status": "scaffold",
-  "implemented": [
-    "line-limit",
-    "required-theme-structure",
-    "theme-json-baseline"
-  ],
-  "pending": [
+  "status": "implementation-in-progress",
+  "releaseAllowed": false,
+  "minimumReleaseScore": 90,
+  "minimumDesignScore": 85,
+  "minimumDimensionScore": 4,
+  "required": [
+    "architecture",
     "php-quality",
     "unit-tests",
     "integration-tests",
@@ -14,8 +14,25 @@
     "seo",
     "performance",
     "anti-slop-review",
-    "release-packaging"
+    "editor-workflow",
+    "plugin-compatibility",
+    "migration-rollback",
+    "font-approval"
   ],
-  "releaseAllowed": false,
-  "minimumReleaseScore": 90
+  "states": [
+    "PASS",
+    "FAIL",
+    "NOT_RUN",
+    "REVIEW"
+  ],
+  "note": "This configuration is a policy, not evidence of execution. All required gates must have verified evidence.",
+  "development": {
+    "manualWorkflows": [
+      "frontend-tests",
+      "performance"
+    ],
+    "reason": "Owner requested continuing implementation without repeating the failed suites.",
+    "previewAllowed": true,
+    "releaseEffect": "none; production releaseAllowed remains false"
+  }
 }

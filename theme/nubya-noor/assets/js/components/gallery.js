@@ -1,1 +1,1 @@
-/* gallery: planned. No implementation or test coverage yet. */
+/* Not loaded. Contextual decision: native gallery/lightbox. */

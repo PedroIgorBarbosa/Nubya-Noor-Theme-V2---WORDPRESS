@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/wp-env.json",
+  "core": "https://wordpress.org/wordpress-6.6.2.zip",
+  "phpVersion": "8.3",
+  "themes": [
+    "./theme/nubya-noor"
+  ],
+  "port": 8888,
+  "config": {
+    "WP_ENVIRONMENT_TYPE": "local",
+    "WP_DEBUG": true,
+    "WP_DEBUG_DISPLAY": false,
+    "SCRIPT_DEBUG": false
+  },
+  "mappings": {
+    "wp-content/nn-tests": "./tests",
+    "wp-content/nn-scripts": "./scripts"
+  }
+}

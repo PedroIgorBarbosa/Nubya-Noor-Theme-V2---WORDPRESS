@@ -1,1 +1,2 @@
-/* stack: planned. No implementation or test coverage yet. */
+.nn-stack > * + * { margin-block-start: var(--wp--preset--spacing--50); }
+.nn-stack--compact > * + * { margin-block-start: var(--wp--preset--spacing--30); }

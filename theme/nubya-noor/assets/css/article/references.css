@@ -1,1 +1,3 @@
-/* references: planned. No implementation or test coverage yet. */
+.nn-references { border-block-start: 1px solid var(--nn-border); padding-block-start: 1rem; }
+.nn-references :where(a,li) { overflow-wrap: anywhere; }
+.nn-references { font-size: .92em; }

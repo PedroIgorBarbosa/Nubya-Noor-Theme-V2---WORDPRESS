@@ -1,8 +1,13 @@
-"""Planned test: pattern registration test. No coverage is claimed."""
+import subprocess
+import sys
 import unittest
+from pathlib import Path
 
+ROOT = Path(__file__).resolve().parents[2]
 
-class PlannedTest(unittest.TestCase):
-    @unittest.skip("Not implemented")
-    def test_pending(self):
-        pass
+class GateTest(unittest.TestCase):
+    def test_repository_contract(self):
+        subprocess.run([sys.executable, str(ROOT / "scripts/check-patterns.py")], check=True, cwd=ROOT)
+
+if __name__ == "__main__":
+    unittest.main()

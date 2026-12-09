@@ -1,7 +1,21 @@
 <?php
 /**
- * Title: article summary (planned)
+ * Title: Article summary
  * Slug: nubya-noor/article-summary
- * Inserter: no
+ * Categories: nubya-editorial
+ * Inserter: yes
+ *
+ * @package NubyaNoor
  */
-// Reserved for implementation. Do not reference until reviewed and tested.
+
+?>
+<!-- wp:group {"className":"nn-article-summary","layout":{"type":"default"}} -->
+<div class="wp-block-group nn-article-summary">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">In brief</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->

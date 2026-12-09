@@ -1,1 +1,11 @@
-/* semantic tokens: planned. No implementation or test coverage yet. */
+:root {
+  --nn-paper: var(--wp--preset--color--paper);
+  --nn-ink: var(--wp--preset--color--ink);
+  --nn-ruby: var(--wp--preset--color--ruby-red);
+  --nn-border: color-mix(in srgb, var(--nn-ink) 18%, var(--nn-paper));
+  --nn-subtle: color-mix(in srgb, var(--nn-ink) 4%, var(--nn-paper));
+  --nn-muted: color-mix(in srgb, var(--nn-ink) 75%, var(--nn-paper));
+  --nn-gutter: clamp(1rem, 3vw, 2rem);
+  --nn-editorial: var(--wp--preset--font-family--editorial);
+  --nn-interface: var(--wp--preset--font-family--interface);
+}

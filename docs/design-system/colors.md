@@ -1,3 +1,3 @@
-# Color tokens
+# Color
 
-Source of truth: theme/nubya-noor/theme.json. Paper for surface, Ink for text, Ruby Red for signature and primary actions. Verify contrast per use, including links, focus and states. Extend with semantic tokens only for justified functions.
+Paper #FFFFFF, Ink #181615, Ruby Red #9B111E are the only brand presets. Ruby on Paper and Ink on Paper meet text contrast; do not use Ruby on Ink for normal text. Derive borders and subtle backgrounds from Ink/Paper using semantic CSS aliases, not new brand colors. Links are distinguished by underline where context requires. Dark footer uses Paper text. Do not add decorative gradients or color states without function and approval.

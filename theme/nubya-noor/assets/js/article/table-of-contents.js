@@ -1,1 +1,1 @@
-/* table of contents: planned. No implementation or test coverage yet. */
+/* Not loaded. Contextual decision: manual linked contents use native anchors. */

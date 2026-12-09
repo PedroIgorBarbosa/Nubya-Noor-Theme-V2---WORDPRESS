@@ -1,0 +1,1 @@
+Only isolated local WordPress. Seed through scripts/seed-test-content.php. Do not run with real user credentials or production content. The seed refuses non-local environment and does not delete or modify unmarked posts.

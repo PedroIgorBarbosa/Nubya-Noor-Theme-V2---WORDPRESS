@@ -1,1 +1,21 @@
-/* navigation: planned. No implementation or test coverage yet. */
+.nn-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem 1.5rem;
+  border-block-start: 1px solid var(--nn-border);
+  padding-block: .35rem;
+}
+.nn-navigation > * { margin-block: 0; }
+.nn-navigation .wp-block-navigation { font-size: var(--wp--preset--font-size--small); min-height: 44px; }
+.nn-navigation .wp-block-navigation-item__content,
+.nn-navigation .nn-nav-topics a { color: var(--nn-ink); text-decoration: none; display: inline-flex; align-items: center; min-block-size: 44px; }
+.nn-navigation .wp-block-navigation-item__content:hover,
+.nn-navigation .nn-nav-topics a:hover,
+.nn-navigation .current-menu-item > a { color: var(--nn-ruby); text-decoration: underline; text-underline-offset: .25em; }
+.nn-nav-topics { display: flex; flex-wrap: wrap; gap: 0 1.5rem; padding: 0; list-style: none; font-size: var(--wp--preset--font-size--small); }
+.nn-nav-topics li { margin: 0; }
+@media (max-width: 35rem) {
+  .nn-navigation { gap: 0 .8rem; }
+  .nn-nav-topics { gap: 0 1rem; }
+}

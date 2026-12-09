@@ -1,7 +1,18 @@
 <?php
 /**
- * Title: hub introduction (planned)
+ * Title: Topic hub introduction
  * Slug: nubya-noor/hub-introduction
- * Inserter: no
+ * Categories: nubya-editorial
+ * Inserter: yes
+ *
+ * @package NubyaNoor
  */
-// Reserved for implementation. Do not reference until reviewed and tested.
+
+?>
+<!-- wp:group {"className":"nn-hub-introduction","layout":{"type":"default"}} -->
+<div class="wp-block-group nn-hub-introduction">
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->

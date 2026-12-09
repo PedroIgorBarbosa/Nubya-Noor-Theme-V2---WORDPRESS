@@ -1,5 +1,6 @@
 <?php
 /**
- * seo presentation.
- * Status: planned. Implement and validate before enabling this module.
+ * Reserved: Core and a single configured plugin own SEO.
+ *
+ * @package NubyaNoor
  */

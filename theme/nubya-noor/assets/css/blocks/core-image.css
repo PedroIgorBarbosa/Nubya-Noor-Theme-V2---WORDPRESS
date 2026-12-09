@@ -1,1 +1,2 @@
-/* core image: planned. No implementation or test coverage yet. */
+.wp-block-image img { max-inline-size: 100%; block-size: auto; }
+.wp-block-image figcaption { text-align: start; color: var(--nn-muted); font-size: .875rem; }

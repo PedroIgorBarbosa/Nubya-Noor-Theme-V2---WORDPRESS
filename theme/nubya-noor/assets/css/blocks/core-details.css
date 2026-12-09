@@ -1,1 +1,2 @@
-/* core details: planned. No implementation or test coverage yet. */
+.wp-block-details { border-block-end: 1px solid var(--nn-border); padding-block: .65rem; }
+.wp-block-details summary { cursor: pointer; padding-block: .5rem; min-block-size: 44px; font-weight: 700; }

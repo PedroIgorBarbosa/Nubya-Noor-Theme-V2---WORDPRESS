@@ -1,3 +1,3 @@
 # Test strategy
 
-The architecture checks are implemented. Unit, integration, E2E, visual, accessibility, SEO and performance coverage remain planned. Do not count skipped or unimplemented cases as passing evidence.
+Static checks: python scripts/validate.py; pytest for architecture and tokens. PHP quality: php -l and Composer PHPCS. Unit: composer test (pure functions). Integration: wp-env CLI with real Core and local seed, run each integration file separately. Browser: npm run test:frontend after seed and activation only in the isolated fixture; use three engines and six viewport widths. Visual, accessibility, HTTP SEO and resource budgets are independent gates. Record commands, environment, commit, output, screenshots and failures. Never count missing, skipped or placeholder tests as PASS.

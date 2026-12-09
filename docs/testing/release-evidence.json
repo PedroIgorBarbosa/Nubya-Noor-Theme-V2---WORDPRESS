@@ -1,0 +1,62 @@
+{
+  "status": "NOT_APPROVED",
+  "commit": null,
+  "approvedBy": null,
+  "releaseScore": 0,
+  "designScore": 0,
+  "dimensionScores": {},
+  "gates": {
+    "architecture": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "php-quality": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "unit-tests": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "integration-tests": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "frontend-tests": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "accessibility": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "seo": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "performance": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "anti-slop-review": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "editor-workflow": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "plugin-compatibility": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "migration-rollback": {
+      "status": "REVIEW",
+      "evidence": []
+    },
+    "font-approval": {
+      "status": "REVIEW",
+      "evidence": []
+    }
+  }
+}

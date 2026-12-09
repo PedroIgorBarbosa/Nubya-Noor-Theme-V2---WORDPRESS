@@ -1,1 +1,7 @@
-/* manuscript: planned. No implementation or test coverage yet. */
+.nn-prose { min-inline-size: 0; }
+.nn-prose :where(p,ul,ol,blockquote) { margin-block: 0 1.2em; }
+.nn-prose :where(h2,h3,h4) { margin-block: 1.7em .6em; }
+.nn-prose :where(pre) { max-inline-size: 100%; overflow: auto; }
+.nn-prose :where(iframe) { max-inline-size: 100%; }
+.nn-prose :where(.alignwide) { max-inline-size: var(--wp--style--global--wide-size, 1320px); }
+.nn-prose a { text-underline-offset: .15em; }

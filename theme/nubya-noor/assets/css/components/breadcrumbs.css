@@ -1,1 +1,2 @@
-/* breadcrumbs: planned. No implementation or test coverage yet. */
+.nn-breadcrumbs { font-size: var(--wp--preset--font-size--small); line-height: 1.5; }
+.nn-breadcrumbs ol { display: flex; flex-wrap: wrap; gap: .35rem .75rem; list-style: none; padding: 0; }

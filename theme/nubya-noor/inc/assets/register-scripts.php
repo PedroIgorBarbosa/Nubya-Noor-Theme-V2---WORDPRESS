@@ -1,5 +1,6 @@
 <?php
 /**
- * register scripts.
- * Status: planned. Implement and validate before enabling this module.
+ * Reserved: Native controls meet current requirements; no custom scripts registered.
+ *
+ * @package NubyaNoor
  */

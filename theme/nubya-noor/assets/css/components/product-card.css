@@ -1,1 +1,19 @@
-/* product card: planned. No implementation or test coverage yet. */
+.nn-product-card {
+  border-block-start: 1px solid var(--nn-border);
+  padding-block: 1.5rem;
+  font-family: var(--nn-interface);
+}
+.nn-product-card > :first-child { margin-block-start: 0; }
+.nn-product-card :is(h2,h3) { margin-block: 0 .75rem; }
+.nn-product-card p { margin-block: .55rem; }
+.nn-product-card img { display: block; object-fit: contain; max-block-size: 16rem; max-inline-size: 100%; }
+.nn-product-card-horizontal { display: grid; gap: 1.5rem; align-items: start; }
+.nn-product-card-horizontal > * { min-width: 0; }
+.nn-product-media figure { margin-block: 0; }
+.nn-product-action { margin-block-start: 1rem; }
+.nn-product-action .wp-block-button__link { min-block-size: 44px; padding-inline: 1.25rem; }
+@media (min-width: 38rem) {
+  .nn-product-card-horizontal:has(.nn-product-media img) { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+}
+body.nn-theme .nn-product-card-horizontal .nn-product-media:not(:has(img)) { display: none; }
+.editor-styles-wrapper .nn-product-media { display: block; }

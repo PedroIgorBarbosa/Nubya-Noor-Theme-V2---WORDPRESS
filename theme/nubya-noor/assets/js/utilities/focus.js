@@ -1,1 +1,1 @@
-/* focus: planned. No implementation or test coverage yet. */
+/* Not loaded. Contextual decision: native controls own focus. */

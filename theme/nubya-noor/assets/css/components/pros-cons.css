@@ -1,1 +1,3 @@
-/* pros cons: planned. No implementation or test coverage yet. */
+.nn-pros-cons { display: grid; gap: 1.25rem; }
+.nn-pros-cons > * { border-block-start: 2px solid var(--nn-ink); padding-block-start: .5rem; }
+@media(min-width: 36rem) { .nn-pros-cons { grid-template-columns: repeat(2,minmax(0,1fr)); } }

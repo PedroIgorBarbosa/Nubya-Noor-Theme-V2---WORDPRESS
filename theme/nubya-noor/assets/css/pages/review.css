@@ -1,1 +1,2 @@
-/* review: planned. No implementation or test coverage yet. */
+.nn-review .nn-pros-cons { margin-block: 1.75rem; }
+.nn-review .nn-recommendation { border-block-start: 2px solid var(--nn-ink); padding-block-start: 1rem; }

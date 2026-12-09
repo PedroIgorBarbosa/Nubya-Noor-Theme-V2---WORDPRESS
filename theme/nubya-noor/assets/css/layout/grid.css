@@ -1,1 +1,7 @@
-/* grid: planned. No implementation or test coverage yet. */
+.nn-grid, .nn-grid > .wp-block-post-template {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+}
+.nn-grid > .wp-block-post-template { grid-column: 1 / -1; }
+:where(.nn-grid) > * { min-inline-size: 0; }

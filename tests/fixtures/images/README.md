@@ -1,0 +1,1 @@
+Fixture media must be self-generated or licensed and marked QA only. Generate raster images at 640×480, 960×540 and 480×640 for integration tests; include alt text and a post with no image. No production media was imported.

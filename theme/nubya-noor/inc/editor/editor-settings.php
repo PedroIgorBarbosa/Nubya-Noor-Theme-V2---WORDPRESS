@@ -1,5 +1,6 @@
 <?php
 /**
- * editor settings.
- * Status: planned. Implement and validate before enabling this module.
+ * Reserved: Native Site Editor settings are preserved.
+ *
+ * @package NubyaNoor
  */

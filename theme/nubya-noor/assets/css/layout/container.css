@@ -1,1 +1,9 @@
-/* container: planned. No implementation or test coverage yet. */
+.nn-wrap {
+  width: min(calc(100% - 2 * var(--nn-gutter)), var(--wp--style--global--wide-size, 1320px));
+  margin-inline: auto;
+}
+.nn-content {
+  width: min(calc(100% - 2 * var(--nn-gutter)), var(--wp--style--global--content-size, 760px));
+  margin-inline: auto;
+}
+:where(.nn-wrap,.nn-content) > * { min-inline-size: 0; }

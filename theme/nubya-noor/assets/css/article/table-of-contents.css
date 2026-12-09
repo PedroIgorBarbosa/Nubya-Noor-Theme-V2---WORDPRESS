@@ -1,1 +1,15 @@
-/* table of contents: planned. No implementation or test coverage yet. */
+.nn-toc { background: var(--nn-subtle); padding: var(--wp--preset--spacing--50); }
+.nn-toc > :first-child { margin-block-start: 0; }
+.nn-toc :where(ul,ol) { margin-block-end: 0; }
+.nn-toc a { text-decoration: underline; }
+
+.nn-prose .nn-skincare101 .article-toc {
+  padding-block: 1.25rem;
+  margin-block: 2rem;
+  border-block: 1px solid var(--nn-border);
+  font-family: var(--nn-interface);
+  font-size: var(--wp--preset--font-size--body);
+}
+.nn-prose .nn-skincare101 .article-toc h2 { margin-block-start: 0; }
+.nn-prose .nn-skincare101 .article-toc ul { padding-inline-start: 1.25em; margin-block-end: 0; }
+.nn-prose .nn-skincare101 .article-toc a { display: inline-block; padding-block: .3rem; text-underline-offset: .2em; }

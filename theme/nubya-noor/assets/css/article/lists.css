@@ -1,1 +1,3 @@
-/* lists: planned. No implementation or test coverage yet. */
+.nn-prose :where(ul,ol) { padding-inline-start: 1.5em; }
+.nn-prose li + li { margin-block-start: .35em; }
+.nn-takeaways { border-inline-start: 3px solid var(--nn-ruby); padding-inline-start: 1rem; }

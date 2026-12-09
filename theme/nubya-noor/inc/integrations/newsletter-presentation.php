@@ -1,5 +1,6 @@
 <?php
 /**
- * newsletter presentation.
- * Status: planned. Implement and validate before enabling this module.
+ * Reserved: Newsletter provider unverified.
+ *
+ * @package NubyaNoor
  */

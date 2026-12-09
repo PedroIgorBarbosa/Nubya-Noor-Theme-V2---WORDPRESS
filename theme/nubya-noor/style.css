@@ -1,9 +1,12 @@
 /*
 Theme Name: Nubya Noor
 Description: Editorial block theme for Nubya Noor.
-Version: 0.1.0
+Version: 0.3.0
 Requires at least: 6.6
+Requires PHP: 8.1
 Text Domain: nubya-noor
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 */
 
-/* Global design presets live in theme.json. Component styles will be registered as needed. */
+/* Global presets are in theme.json; selective modules live in assets/css. */

@@ -1,1 +1,2 @@
-/* author: planned. No implementation or test coverage yet. */
+.nn-article-author .wp-block-post-author-name { margin-block: 0; font-weight: 700; }
+.nn-article-author a { color: inherit; }

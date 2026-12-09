@@ -1,0 +1,16 @@
+{
+  "notice": "Synthetic QA; no real commercial data",
+  "products": [
+    {
+      "name": "QA sample A",
+      "price": null,
+      "url": "https://example.test/qa-a"
+    },
+    {
+      "name": "QA sample B",
+      "price": "10.00",
+      "currency": "USD",
+      "url": "https://example.test/qa-b"
+    }
+  ]
+}

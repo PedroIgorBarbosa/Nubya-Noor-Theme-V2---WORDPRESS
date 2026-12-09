@@ -1,1 +1,3 @@
-/* split: planned. No implementation or test coverage yet. */
+.nn-split { display: grid; grid-template-columns: minmax(0,1fr); align-items: start; gap: clamp(1.25rem,3vw,2.5rem); }
+.nn-split > * { min-width: 0; }
+@media (min-width: 48rem) { .nn-split { grid-template-columns: minmax(0,1fr) minmax(0,1fr); } }

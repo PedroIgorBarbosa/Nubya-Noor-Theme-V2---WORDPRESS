@@ -1,1 +1,4 @@
-/* core table: planned. No implementation or test coverage yet. */
+.wp-block-table { max-inline-size: 100%; overflow-x: auto; }
+.wp-block-table table { width: 100%; border-collapse: collapse; }
+.wp-block-table :is(th,td) { padding: .65rem; border: 1px solid var(--nn-border); text-align: start; vertical-align: top; }
+.wp-block-table th { background: var(--nn-subtle); }

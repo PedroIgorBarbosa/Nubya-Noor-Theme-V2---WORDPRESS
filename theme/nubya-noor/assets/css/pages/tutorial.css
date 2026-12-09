@@ -1,1 +1,2 @@
-/* tutorial: planned. No implementation or test coverage yet. */
+.nn-tutorial .nn-prose ol { padding-inline-start: 1.8em; }
+.nn-tutorial .nn-prose ol > li::marker { font-weight: 700; color: var(--nn-ruby); }

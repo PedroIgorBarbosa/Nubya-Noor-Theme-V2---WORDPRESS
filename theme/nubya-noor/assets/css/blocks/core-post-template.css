@@ -1,1 +1,2 @@
-/* core post template: planned. No implementation or test coverage yet. */
+.wp-block-post-template { padding: 0; margin-inline: 0; list-style: none; }
+.wp-block-post-template > li { min-inline-size: 0; }

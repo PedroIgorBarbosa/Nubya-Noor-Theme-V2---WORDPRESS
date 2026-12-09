@@ -1,1 +1,6 @@
-/* typography: planned. No implementation or test coverage yet. */
+body { text-rendering: optimizeLegibility; }
+:where(h1,h2,h3,h4,h5,h6) { text-wrap: balance; }
+:where(.nn-prose) p { max-inline-size: 70ch; }
+:where(.nn-prose) :is(h2,h3,h4) { scroll-margin-block-start: 1.5rem; }
+:where(.nn-prose) :is(table,button,form,figcaption) { font-family: var(--nn-interface); }
+.nn-meta { font-family: var(--nn-interface); font-size: var(--wp--preset--font-size--small); color: var(--nn-muted); }

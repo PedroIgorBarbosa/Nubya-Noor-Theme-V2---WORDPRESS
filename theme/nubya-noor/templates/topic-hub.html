@@ -1,11 +1,14 @@
-<!-- Planned specialized template; registration and distinct layout pending. -->
 <!-- wp:template-part {"slug":"header","tagName":"header"} /-->
 
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
-<main class="wp-block-group">
+<!-- wp:group {"tagName":"main","className":"nn-wrap nn-topic-hub","layout":{"type":"default"}} -->
+<main class="wp-block-group nn-wrap nn-topic-hub">
 <!-- wp:post-title {"level":1} /-->
-<!-- wp:post-featured-image /-->
-<!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+<!-- wp:group {"className":"nn-content","layout":{"type":"default"}} -->
+<div class="wp-block-group nn-content">
+<!-- wp:post-content {"className":"nn-prose","layout":{"type":"default"}} /-->
+</div>
+<!-- /wp:group -->
+<!-- wp:pattern {"slug":"nubya-noor/hub-topic-grid"} /-->
 </main>
 <!-- /wp:group -->
 

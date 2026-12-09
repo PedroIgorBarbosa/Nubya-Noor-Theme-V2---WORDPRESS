@@ -1,7 +1,19 @@
 <?php
 /**
- * Title: media image caption (planned)
+ * Title: Image with caption
  * Slug: nubya-noor/media-image-caption
- * Inserter: no
+ * Categories: nubya-media
+ * Inserter: yes
+ *
+ * @package NubyaNoor
  */
-// Reserved for implementation. Do not reference until reviewed and tested.
+
+?>
+<!-- wp:group {"className":"nn-figure","layout":{"type":"default"}} -->
+<div class="wp-block-group nn-figure">
+<!-- wp:image /-->
+<!-- wp:paragraph -->
+<p>Image caption and credit</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->

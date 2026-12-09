@@ -1,7 +1,22 @@
 <?php
 /**
- * Title: media medical illustration (planned)
+ * Title: Medical illustration and explanation
  * Slug: nubya-noor/media-medical-illustration
- * Inserter: no
+ * Categories: nubya-media
+ * Inserter: yes
+ *
+ * @package NubyaNoor
  */
-// Reserved for implementation. Do not reference until reviewed and tested.
+
+?>
+<!-- wp:group {"className":"nn-illustration","layout":{"type":"default"}} -->
+<div class="wp-block-group nn-illustration">
+<!-- wp:image /-->
+<!-- wp:paragraph -->
+<p>Illustration caption</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->

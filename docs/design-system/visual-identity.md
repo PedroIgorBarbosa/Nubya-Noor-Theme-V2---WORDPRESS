@@ -1,3 +1,3 @@
-# Visual identity
+# Identity
 
-Paper #FFFFFF, Ink #181615, Ruby Red #9B111E. Editorial contemporary, with identity derived from content and visual hierarchy. Use the anti-slop-design skill to evaluate elements contextually, not as a blanket prohibition.
+Editorial, multisection publication. Paper is canvas, Ink structure, Ruby action/signature. Use real imagery, restrained typography and varied hierarchy based on relevance. Avoid promotional hero, fake credibility metrics, repeated eyebrow/badge/card decoration and template effects. The current foundation is provisional until rendered in WP and evaluated with the anti-slop rubric.

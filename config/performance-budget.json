@@ -1,5 +1,5 @@
 {
-  "status": "proposed; not measured",
+  "status": "proposed; field data unavailable",
   "fieldTargets": {
     "percentile": 75,
     "LCP_ms": 1800,
@@ -15,5 +15,13 @@
     "desktopLCPImage": 250,
     "initialMobileTransfer": 500
   },
-  "initialRequestsWithoutAds": 30
+  "initialRequestsWithoutAds": 30,
+  "unit": "decimal kB (1000 bytes)",
+  "profiles": [
+    "mobile-cold-ads-off",
+    "desktop-cold-ads-off",
+    "mobile-warm-ads-off",
+    "mobile-cold-ads-on-if-configured"
+  ],
+  "scope": "initial navigation; measured compressed network transfer; report third-party separately"
 }

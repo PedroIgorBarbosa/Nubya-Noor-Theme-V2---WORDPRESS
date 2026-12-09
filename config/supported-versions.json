@@ -1,6 +1,9 @@
 {
-  "status": "proposed; verify installation",
+  "status": "test target only; production inventory pending",
   "wordpressMinimum": "6.6",
+  "wordpressFixture": "6.6.2",
   "themeJsonVersion": 3,
-  "php": "pending compatibility verification"
+  "phpFixture": "8.3",
+  "node": "22",
+  "python": "3.12"
 }

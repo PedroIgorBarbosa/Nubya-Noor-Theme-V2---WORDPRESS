@@ -1,1 +1,2 @@
-/* core embed: planned. No implementation or test coverage yet. */
+.wp-block-embed iframe { max-inline-size: 100%; }
+.wp-block-embed .wp-block-embed__wrapper { min-inline-size: 0; }

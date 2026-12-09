@@ -1,9 +1,15 @@
-Nubya Noor — theme development scaffold
+Nubya Noor — Editorial WordPress Block Theme
 
-Native WordPress block theme.
-Requires WordPress 6.6+ for theme.json v3; target versions must be verified.
+Development version 0.3.0. Requires WordPress 6.6+ and PHP 8.1+.
 Paper #FFFFFF, Ink #181615, Ruby Red #9B111E.
-Typography candidates remain subject to visual approval.
-screenshot.png is a valid 1 × 1 placeholder, not a screenshot of a finished theme.
-Planned patterns, integrations and tests are not implemented.
-Do not activate in production or package for release before the full gates pass.
+Native editable templates, patterns, Site Editor and Global Styles.
+Homepage uses real published posts. Listing cards can use a local inline
+attachment when the post has no featured image. Original content is retained.
+Insert commercial patterns from the block editor; finish every field and set
+the real destination URL before publishing. Empty marked purchase buttons
+are not rendered to visitors.
+The newsletter and ads require configured external providers; no fake forms.
+Typography uses provisional local system fallbacks. Final fonts need approval.
+The preview build uses a separate directory slug to protect the previous theme.
+Not a production release. Do not replace or activate the live theme without
+reviewing migration, plugins, existing navigation and the remaining gates.

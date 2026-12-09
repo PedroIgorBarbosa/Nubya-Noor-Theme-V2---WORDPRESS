@@ -1,1 +1,2 @@
-/* core search: planned. No implementation or test coverage yet. */
+.wp-block-search__button { border-radius: 0; }
+.wp-block-search__label { display: inline-block; margin-block-end: .25rem; font-size: .875rem; }

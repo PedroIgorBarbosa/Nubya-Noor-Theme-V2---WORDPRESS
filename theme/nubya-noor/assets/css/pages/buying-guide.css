@@ -1,1 +1,2 @@
-/* buying guide: planned. No implementation or test coverage yet. */
+.nn-buying-guide .nn-product-shortlist { margin-block: 2rem; }
+.nn-buying-guide .nn-methodology { border-block-start: 1px solid var(--nn-border); padding-block-start: 1rem; }

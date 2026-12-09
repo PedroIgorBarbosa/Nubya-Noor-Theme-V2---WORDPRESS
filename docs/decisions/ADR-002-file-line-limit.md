@@ -1,4 +1,3 @@
-# ADR-002: 300-line limit
+# ADR-002: File size
 
-Status: accepted.
-All authored text files, including docs, tests and configs, must have <= 300 lines counting comments and blanks. Refactor by responsibility. Binary assets have no line count. Do not compress source to evade the rule.
+Maximum 300 lines per tracked authored text file, comments and blank lines included. Prefer 50–150 lines where cohesive. Binary media are exempt via config. Never minify or artificially wrap to bypass the rule. Generated dependency lockfiles often exceed 300 lines; no exception has been authorized. Generate them normally in development and document the policy decision required before tracking them. Until pinned transitive dependencies are approved and committed, reproducibility is not a release claim.

@@ -1,1 +1,5 @@
-/* related posts: planned. No implementation or test coverage yet. */
+.nn-related-query, .nn-article-footer { border-block-start: 1px solid var(--nn-border); margin-block-start: 2.5rem; padding-block-start: 1.25rem; }
+.nn-related-items { list-style: none; padding: 0; }
+.nn-related-items .nn-post-card { padding-block: .75rem; }
+.nn-article-navigation { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; }
+.nn-article-navigation > * { max-inline-size: min(100%, 24rem); }

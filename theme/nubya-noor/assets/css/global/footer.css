@@ -1,1 +1,8 @@
-/* footer: planned. No implementation or test coverage yet. */
+.nn-footer { background: var(--nn-ink); color: var(--nn-paper); padding-block: clamp(2rem, 5vw, 4rem); }
+.nn-footer :where(a,.wp-block-site-title a) { color: var(--nn-paper); }
+.nn-footer a:hover { color: var(--nn-paper); text-decoration: underline; }
+.nn-footer .wp-block-site-title { font-size: var(--wp--preset--font-size--section); margin: 0; }
+.nn-footer .wp-block-site-title a { text-decoration: none; }
+.nn-footer .wp-block-page-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .75rem 2rem; padding: 0; margin-block: 1.5rem 0; list-style: none; }
+.nn-footer .wp-block-page-list a { font-size: var(--wp--preset--font-size--small); line-height: 1.6; text-underline-offset: .2em; }
+.nn-footer :focus-visible { outline-color: var(--nn-paper); }

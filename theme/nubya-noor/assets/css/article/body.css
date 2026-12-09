@@ -1,1 +1,32 @@
-/* body: planned. No implementation or test coverage yet. */
+.nn-article { padding-block-end: clamp(2rem,5vw,4rem); }
+.nn-prose { font-family: var(--nn-editorial); font-size: var(--wp--preset--font-size--reading); line-height: 1.7; }
+.nn-prose > * { min-inline-size: 0; }
+.nn-prose > table { display: block; overflow-x: auto; max-inline-size: 100%; }
+
+/* Compatibility with the published long-form guide; preserve all original HTML. */
+.nn-prose .nn-skincare101,
+.nn-prose .nn-skincare101 .nn-preview-main,
+.nn-prose .nn-skincare101 .article-layout,
+.nn-prose .nn-skincare101 article { min-inline-size: 0; max-inline-size: 100%; }
+.nn-prose .nn-skincare101 .dek { font-size: 1.16em; line-height: 1.5; }
+.nn-prose .nn-skincare101 .decision-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  margin-block: 1.8rem;
+}
+.nn-prose .nn-skincare101 .decision-split > * { min-inline-size: 0; }
+.nn-prose .nn-skincare101 .decision-split figure { margin-block-start: 0; }
+.nn-prose .nn-skincare101 .decision-prose > :first-child { margin-block-start: 0; }
+.nn-prose .nn-skincare101 .editorial-module,
+.nn-prose .nn-skincare101 .semantic-visual-note {
+  border-inline-start: 2px solid var(--nn-ruby);
+  padding-inline-start: 1rem;
+  margin-block: 1.4rem;
+}
+.nn-prose .nn-skincare101 .editorial-module > :first-child { margin-block-start: 0; }
+.nn-prose .nn-skincare101 [id] { scroll-margin-block-start: 1.5rem; }
+@media (min-width: 43rem) {
+  .nn-prose .nn-skincare101 .decision-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1.75rem; }
+}

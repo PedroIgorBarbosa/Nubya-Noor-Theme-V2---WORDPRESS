@@ -1,1 +1,4 @@
-/* headings: planned. No implementation or test coverage yet. */
+.nn-prose h2 { font-size: var(--wp--preset--font-size--section); }
+.nn-prose h3 { font-size: clamp(1.25rem,2vw,1.6rem); }
+.nn-prose h4 { font-size: 1.15em; }
+.nn-prose :is(h2,h3,h4,h5) { font-weight: 700; line-height: 1.25; }

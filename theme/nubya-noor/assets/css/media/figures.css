@@ -1,1 +1,5 @@
-/* figures: planned. No implementation or test coverage yet. */
+.nn-figure, .nn-prose figure { margin-block: 1.5rem; }
+.nn-prose figcaption, .nn-figure figcaption { margin-block-start: .5rem; color: var(--nn-muted); font: .875rem/1.5 var(--nn-interface); }
+
+.nn-prose .nn-skincare101 :is(.hero-figure,.editorial-figure) img { display: block; max-inline-size: 100%; block-size: auto; }
+.nn-prose .nn-skincare101 .hero-figure { margin-block-start: 0; }

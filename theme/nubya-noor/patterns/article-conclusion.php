@@ -1,7 +1,21 @@
 <?php
 /**
- * Title: article conclusion (planned)
+ * Title: Article conclusion
  * Slug: nubya-noor/article-conclusion
- * Inserter: no
+ * Categories: nubya-editorial
+ * Inserter: yes
+ *
+ * @package NubyaNoor
  */
-// Reserved for implementation. Do not reference until reviewed and tested.
+
+?>
+<!-- wp:group {"className":"nn-conclusion","layout":{"type":"default"}} -->
+<div class="wp-block-group nn-conclusion">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Conclusion</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
